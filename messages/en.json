@@ -6,7 +6,9 @@
     "quiz": "Quiz",
     "contact": "Contact",
     "getStarted": "Get Started",
-    "observer": "The Observer"
+    "observer": "The Observer",
+    "subscribe": "Subscribe",
+    "learn": "Learn"
   },
   "home": {
     "observerLabel": "Every Sunday",
@@ -2591,5 +2593,19 @@
     "sent": "Check your inbox: we have sent you a link to confirm. Nothing is sent until you click it.",
     "error": "Something went wrong. Please try again.",
     "privacy": "We keep only your email address, with our email provider Resend, to send The Observer and the blog round-up. Every email has a one-click unsubscribe link."
+  },
+  "newsletter": {
+    "label": "Free · every Sunday",
+    "title": "The week in the economy, in one email",
+    "intro": "Every Sunday: The Observer, our short read on the US, euro area and Asian economies (with audio), plus any new FinancePlots articles. One email a week, free, and one click to leave.",
+    "popoverIntro": "The Observer, our weekly read on the world economy, plus any new articles. One email each Sunday, free.",
+    "seeLatest": "See the latest edition →"
+  },
+  "footer": {
+    "learn": "Learn",
+    "site": "FinancePlots",
+    "about": "About",
+    "contact": "Contact",
+    "allTools": "All tools"
   }
 }

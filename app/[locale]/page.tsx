@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/page-metadata";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
 import { formatDuration, formatEditionDate, listEditions, MOODS } from "@/lib/observer";
 import { toolCount } from "@/lib/audiences";
@@ -11,6 +11,7 @@ import HeroSearch from "@/components/HeroSearch";
 import HeroSnowflake from "@/components/HeroSnowflake";
 import ToolFinderChat from "@/components/ToolFinderChat";
 import ContactLink from "@/components/ContactLink";
+import ObserverSignup from "@/components/ObserverSignup";
 
 // The homepage, laid out as a landing page (2026-10-03): one promise and one
 // action above the fold, then proof, then the two audiences, then what makes
@@ -251,12 +252,11 @@ export default async function Home() {
               </div>
             </Link>
 
-            <div className="mt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-              <p className="text-gray-600 text-xs">{t("observerDisclaimer")}</p>
-              <Link href="/observer#subscribe" className="text-blue-400 hover:text-blue-300 text-sm font-semibold transition shrink-0">
-                {t("observerEmail")}
-              </Link>
-            </div>
+            <p className="mt-4 text-gray-600 text-xs">{t("observerDisclaimer")}</p>
+
+            {/* The sign-up right under the edition it sends (it used to be a
+                small link to /observer#subscribe, one click further away). */}
+            <ObserverSignup variant="newsletter" placement="home" id="subscribe" className="mt-8" />
           </div>
         </section>
       )}
@@ -309,31 +309,6 @@ export default async function Home() {
           </ContactLink>
         </div>
       </section>
-
-      {/* ── Footer ── */}
-      <footer className="border-t border-gray-800 py-10 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-            <div>
-              <div className="text-white font-bold text-xl mb-1">
-                Finance<span className="text-blue-400">Plots</span>
-              </div>
-              <p className="text-gray-500 text-xs">{t("footerTagline")}</p>
-            </div>
-            <div className="flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-gray-500">
-              <Link href="/tools" className="hover:text-gray-300 transition">Tools</Link>
-              <Link href="/tools/stocks" className="hover:text-gray-300 transition">Stocks</Link>
-              <Link href="/observer" className="hover:text-gray-300 transition">The Observer</Link>
-              <Link href="/blog" className="hover:text-gray-300 transition">Blog</Link>
-              <Link href="/mcp" className="hover:text-gray-300 transition">Claude connector</Link>
-              <Link href="/about" className="hover:text-gray-300 transition">About</Link>
-            </div>
-          </div>
-          <div className="border-t border-gray-800 mt-8 pt-6 text-center text-gray-600 text-xs">
-            {t("footerCopyright")}
-          </div>
-        </div>
-      </footer>
 
       <ToolFinderChat />
     </main>

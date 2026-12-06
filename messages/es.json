@@ -6,7 +6,9 @@
     "quiz": "Quiz",
     "contact": "Contacto",
     "getStarted": "Comenzar",
-    "observer": "The Observer"
+    "observer": "The Observer",
+    "subscribe": "Suscríbete",
+    "learn": "Aprende"
   },
   "home": {
     "observerLabel": "Cada domingo",
@@ -2577,5 +2579,19 @@
     "sent": "Revisa tu correo: te hemos enviado un enlace para confirmar. No te enviaremos nada hasta que hagas clic.",
     "error": "Algo salió mal. Inténtalo de nuevo.",
     "privacy": "Solo guardamos tu dirección de email, en nuestro proveedor de correo Resend, para enviarte The Observer y los artículos del blog. Cada email lleva un enlace para darte de baja con un clic."
+  },
+  "newsletter": {
+    "label": "Gratis · cada domingo",
+    "title": "La semana económica, en un email",
+    "intro": "Cada domingo: The Observer, nuestra lectura breve de las economías de EE. UU., la zona euro y Asia (en inglés, con audio), y los artículos nuevos de FinancePlots. Un email a la semana, gratis, y te das de baja con un clic.",
+    "popoverIntro": "The Observer, nuestra lectura semanal de la economía mundial (en inglés), y los artículos nuevos. Un email cada domingo, gratis.",
+    "seeLatest": "Ver la última edición →"
+  },
+  "footer": {
+    "learn": "Aprende",
+    "site": "FinancePlots",
+    "about": "Sobre nosotros",
+    "contact": "Contacto",
+    "allTools": "Todas las herramientas"
   }
 }

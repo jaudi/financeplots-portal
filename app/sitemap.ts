@@ -101,6 +101,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     url: `${BASE}/observer/${e.slug}`,
     priority: 0.7,
     changeFrequency: "yearly" as const,
+    lastModified: new Date(e.date),
   }));
 
   // Company pages for US-listed index members: the ones that can carry ten years
@@ -137,9 +138,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...salaryPages,
     ...mortgagePages,
     ...companyPages,
-  ].map((page) => ({
+  ].map((page: { url: string; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"]; priority: number; lastModified?: Date }) => ({
     url: page.url,
-    lastModified: new Date(),
+    // Only a real date: every page used to say "changed now" on every crawl,
+    // which teaches Google to ignore lastmod for the whole site.
+    ...(page.lastModified && { lastModified: page.lastModified }),
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }));
