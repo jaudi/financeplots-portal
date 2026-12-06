@@ -14,8 +14,9 @@ import ContactLink from "@/components/ContactLink";
 import ObserverSignup from "@/components/ObserverSignup";
 
 // The homepage, laid out as a landing page (2026-10-03): one promise and one
-// action above the fold, then proof, then the two audiences, then what makes
-// the site different, then the weekly writing. Copy lives in the `home`
+// action above the fold, then proof, then the two audiences, then the weekly
+// writing with its sign-up (moved up 2026-12-06), then what makes the site
+// different. Copy lives in the `home`
 // namespace of the message files.
 //
 // UK MAR (CLAUDE.md): the homepage names no share. The hero snowflake is an
@@ -132,68 +133,9 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* ── A break: the Bull or Bear game ── */}
-      <section className="px-4 sm:px-6 pb-16">
-        <Link
-          href="/tools/bull-or-bear"
-          className="group max-w-4xl mx-auto flex flex-col sm:flex-row items-center gap-5 sm:gap-8 bg-gradient-to-r from-emerald-900/30 via-[#0d1426] to-rose-900/30 border border-gray-800 hover:border-amber-500/60 rounded-2xl px-6 py-7 sm:px-10 transition"
-        >
-          <div className="text-5xl shrink-0 group-hover:scale-110 transition" aria-hidden>🐂🐻</div>
-          <div className="flex-1 text-center sm:text-left">
-            <p className="text-amber-400 text-xs font-bold uppercase tracking-widest mb-1">{t("gameLabel")}</p>
-            <h2 className="text-xl md:text-2xl font-extrabold mb-1">{t("gameTitle")}</h2>
-            <p className="text-gray-400 text-sm">{t("gameDesc")}</p>
-          </div>
-          <span className="shrink-0 bg-amber-500 group-hover:bg-amber-400 text-[#0a0f1e] font-bold px-6 py-3 rounded-xl transition">{t("gameCta")}</span>
-        </Link>
-      </section>
-
-      {/* ── What makes it different ── */}
-      <section className="px-4 sm:px-6 py-16 bg-[#0d1426] border-y border-gray-800/60">
-        <div className="max-w-6xl mx-auto">
-          <p className="text-blue-400 text-xs font-bold uppercase tracking-widest text-center mb-3">{t("whyLabel")}</p>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-center mb-12">{t("whyTitle")}</h2>
-          <div className="grid md:grid-cols-3 gap-5">
-            {features.map((f) => (
-              <Link key={f.title} href={f.href} className="group flex flex-col bg-[#0a0f1e] border border-gray-800 hover:border-blue-600/60 rounded-2xl p-7 transition">
-                <span className="text-3xl mb-4">{f.icon}</span>
-                <h3 className="text-xl font-bold mb-2 group-hover:text-blue-300 transition">{f.title}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed mb-6">{f.desc}</p>
-                <span className="mt-auto text-blue-400 text-sm font-semibold">{f.cta}</span>
-              </Link>
-            ))}
-          </div>
-
-          {/* Inside Claude: the connector, shown as a conversation */}
-          <div className="mt-12 grid lg:grid-cols-2 gap-8 items-center bg-gradient-to-br from-orange-500/10 to-blue-600/5 border border-orange-500/20 rounded-2xl p-7 md:p-10">
-            <div>
-              <p className="text-orange-300 text-xs font-bold uppercase tracking-widest mb-3">{t("mcpLabel")}</p>
-              <h2 className="text-2xl md:text-3xl font-extrabold mb-3">{t("mcpTitle")}</h2>
-              <p className="text-gray-400 leading-relaxed mb-6">{t("mcpDesc")}</p>
-              <Link href="/mcp" className="inline-block bg-white text-[#0a0f1e] hover:bg-gray-200 font-bold px-6 py-3 rounded-xl transition">
-                {t("mcpCta")}
-              </Link>
-            </div>
-            <div className="bg-[#0a0f1e] border border-gray-800 rounded-2xl p-5 space-y-3 text-sm" aria-hidden="true">
-              <div className="ml-auto max-w-[85%] bg-blue-600/20 border border-blue-500/30 rounded-2xl rounded-br-sm px-4 py-2.5 text-gray-100">
-                {t("mcpChatUser")}
-              </div>
-              <div className="max-w-[90%] bg-[#111827] border border-gray-800 rounded-2xl rounded-bl-sm px-4 py-3 text-gray-300">
-                <p className="text-[11px] text-orange-300 font-semibold mb-1.5">⚙ {t("mcpChatTool")}</p>
-                {t("mcpChatReply")}
-              </div>
-              <div className="flex flex-wrap gap-1.5 pt-1">
-                {MCP_SHOWN.map((name) => (
-                  <span key={name} className="font-mono text-[11px] text-gray-400 bg-black/30 border border-gray-800 rounded-md px-2 py-0.5">{name}</span>
-                ))}
-                <span className="text-[11px] text-gray-500 px-1 py-0.5">{t("mcpChatMore", { count: MCP_TOOL_NAMES.length - MCP_SHOWN.length })}</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── The Observer: latest weekly edition ── */}
+      {/* ── The Observer: latest weekly edition, and the sign-up ──
+          Moved up under the two doors (2026-12-06): it sat six screens down,
+          below the game and the features, where few visitors scroll. */}
       {observer && (
         <section className="px-4 sm:px-6 py-16">
           <div className="max-w-6xl mx-auto">
@@ -261,8 +203,69 @@ export default async function Home() {
         </section>
       )}
 
-      {/* ── Latest articles ── */}
+      {/* ── A break: the Bull or Bear game ── */}
       <section className="px-4 sm:px-6 pb-16">
+        <Link
+          href="/tools/bull-or-bear"
+          className="group max-w-4xl mx-auto flex flex-col sm:flex-row items-center gap-5 sm:gap-8 bg-gradient-to-r from-emerald-900/30 via-[#0d1426] to-rose-900/30 border border-gray-800 hover:border-amber-500/60 rounded-2xl px-6 py-7 sm:px-10 transition"
+        >
+          <div className="text-5xl shrink-0 group-hover:scale-110 transition" aria-hidden>🐂🐻</div>
+          <div className="flex-1 text-center sm:text-left">
+            <p className="text-amber-400 text-xs font-bold uppercase tracking-widest mb-1">{t("gameLabel")}</p>
+            <h2 className="text-xl md:text-2xl font-extrabold mb-1">{t("gameTitle")}</h2>
+            <p className="text-gray-400 text-sm">{t("gameDesc")}</p>
+          </div>
+          <span className="shrink-0 bg-amber-500 group-hover:bg-amber-400 text-[#0a0f1e] font-bold px-6 py-3 rounded-xl transition">{t("gameCta")}</span>
+        </Link>
+      </section>
+
+      {/* ── What makes it different ── */}
+      <section className="px-4 sm:px-6 py-16 bg-[#0d1426] border-y border-gray-800/60">
+        <div className="max-w-6xl mx-auto">
+          <p className="text-blue-400 text-xs font-bold uppercase tracking-widest text-center mb-3">{t("whyLabel")}</p>
+          <h2 className="text-3xl md:text-4xl font-extrabold text-center mb-12">{t("whyTitle")}</h2>
+          <div className="grid md:grid-cols-3 gap-5">
+            {features.map((f) => (
+              <Link key={f.title} href={f.href} className="group flex flex-col bg-[#0a0f1e] border border-gray-800 hover:border-blue-600/60 rounded-2xl p-7 transition">
+                <span className="text-3xl mb-4">{f.icon}</span>
+                <h3 className="text-xl font-bold mb-2 group-hover:text-blue-300 transition">{f.title}</h3>
+                <p className="text-gray-400 text-sm leading-relaxed mb-6">{f.desc}</p>
+                <span className="mt-auto text-blue-400 text-sm font-semibold">{f.cta}</span>
+              </Link>
+            ))}
+          </div>
+
+          {/* Inside Claude: the connector, shown as a conversation */}
+          <div className="mt-12 grid lg:grid-cols-2 gap-8 items-center bg-gradient-to-br from-orange-500/10 to-blue-600/5 border border-orange-500/20 rounded-2xl p-7 md:p-10">
+            <div>
+              <p className="text-orange-300 text-xs font-bold uppercase tracking-widest mb-3">{t("mcpLabel")}</p>
+              <h2 className="text-2xl md:text-3xl font-extrabold mb-3">{t("mcpTitle")}</h2>
+              <p className="text-gray-400 leading-relaxed mb-6">{t("mcpDesc")}</p>
+              <Link href="/mcp" className="inline-block bg-white text-[#0a0f1e] hover:bg-gray-200 font-bold px-6 py-3 rounded-xl transition">
+                {t("mcpCta")}
+              </Link>
+            </div>
+            <div className="bg-[#0a0f1e] border border-gray-800 rounded-2xl p-5 space-y-3 text-sm" aria-hidden="true">
+              <div className="ml-auto max-w-[85%] bg-blue-600/20 border border-blue-500/30 rounded-2xl rounded-br-sm px-4 py-2.5 text-gray-100">
+                {t("mcpChatUser")}
+              </div>
+              <div className="max-w-[90%] bg-[#111827] border border-gray-800 rounded-2xl rounded-bl-sm px-4 py-3 text-gray-300">
+                <p className="text-[11px] text-orange-300 font-semibold mb-1.5">⚙ {t("mcpChatTool")}</p>
+                {t("mcpChatReply")}
+              </div>
+              <div className="flex flex-wrap gap-1.5 pt-1">
+                {MCP_SHOWN.map((name) => (
+                  <span key={name} className="font-mono text-[11px] text-gray-400 bg-black/30 border border-gray-800 rounded-md px-2 py-0.5">{name}</span>
+                ))}
+                <span className="text-[11px] text-gray-500 px-1 py-0.5">{t("mcpChatMore", { count: MCP_TOOL_NAMES.length - MCP_SHOWN.length })}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Latest articles ── */}
+      <section className="px-4 sm:px-6 py-16">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-end justify-between mb-8 flex-wrap gap-4">
             <div>
