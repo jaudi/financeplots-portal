@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useSyncExternalStore } from "react";
 import { MAX_VS } from "@/lib/stock-metrics";
 import { tabHref } from "@/components/StocksNav";
@@ -91,7 +91,6 @@ export function AddToListButton({ ticker, compact = false }: { ticker: string; c
 export function MyListPanel() {
   const { list, remove, clear } = useMyList();
   if (list.length === 0) return null;
-  const locale = typeof window !== "undefined" && window.location.pathname.startsWith("/es/") ? "/es" : "";
   const [first, ...rest] = list;
   const action = "px-4 py-2 rounded-lg text-sm font-semibold transition";
   return (
@@ -103,7 +102,7 @@ export function MyListPanel() {
       <div className="flex flex-wrap gap-2 mb-4">
         {list.map((t) => (
           <span key={t} className="inline-flex items-center gap-1 bg-[#111827] border border-gray-700 rounded-lg pl-3 pr-1 py-1 text-sm">
-            <Link href={`${locale}/tools/stocks/${encodeURIComponent(t)}`} className="font-mono text-gray-200 hover:text-blue-300">{t}</Link>
+            <Link href={`/tools/stocks/${encodeURIComponent(t)}`} className="font-mono text-gray-200 hover:text-blue-300">{t}</Link>
             <button onClick={() => remove(t)} aria-label={`Remove ${t}`} className="text-gray-500 hover:text-white px-1.5">×</button>
           </span>
         ))}
@@ -111,18 +110,18 @@ export function MyListPanel() {
       <div className="flex flex-wrap gap-2">
         {list.length > 1 && (
           <Link
-            href={`${locale}/tools/stocks/${encodeURIComponent(first)}?vs=${rest.slice(0, MAX_VS).map(encodeURIComponent).join(",")}`}
+            href={`/tools/stocks/${encodeURIComponent(first)}?vs=${rest.slice(0, MAX_VS).map(encodeURIComponent).join(",")}`}
             className={`${action} bg-blue-600 hover:bg-blue-500 text-white`}
           >
             Compare figures{list.length > 2 ? " (first 2)" : ""}
           </Link>
         )}
         {list.length > 1 && (
-          <Link href={locale + tabHref("compare", list, null)} className={`${action} bg-[#111827] border border-gray-700 text-gray-200 hover:text-white`}>
+          <Link href={tabHref("compare", list, null)} className={`${action} bg-[#111827] border border-gray-700 text-gray-200 hover:text-white`}>
             Compare prices
           </Link>
         )}
-        <Link href={locale + tabHref("portfolio", list, null)} className={`${action} bg-[#111827] border border-gray-700 text-gray-200 hover:text-white`}>
+        <Link href={tabHref("portfolio", list, null)} className={`${action} bg-[#111827] border border-gray-700 text-gray-200 hover:text-white`}>
           Analyse as a portfolio
         </Link>
       </div>

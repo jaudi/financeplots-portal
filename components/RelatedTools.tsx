@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import ToolFeedback from "@/components/ToolFeedback";
 
 const ALL_TOOLS: { slug: string; icon: string; name: string }[] = [

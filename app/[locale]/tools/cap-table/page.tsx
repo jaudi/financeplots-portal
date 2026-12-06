@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import CapTable from "@/components/CapTable";
 import RelatedTools from "@/components/RelatedTools";
 import { pageMetadata } from "@/lib/page-metadata";

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import RelatedTools from "@/components/RelatedTools";
 import EmbedCode from "@/components/EmbedCode";
 import { embedSnippet, mortgageEmbed } from "@/lib/embeds";

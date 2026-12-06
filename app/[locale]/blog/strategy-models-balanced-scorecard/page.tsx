@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
 import BlogArticleShell from "@/components/BlogArticleShell";
 import RevisionCards from "@/components/RevisionCards";

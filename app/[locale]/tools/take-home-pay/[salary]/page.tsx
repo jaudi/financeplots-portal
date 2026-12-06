@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import RelatedTools from "@/components/RelatedTools";
 import { TAX_YEAR } from "@/lib/calculators";
 import { BASE, pageMetadata } from "@/lib/page-metadata";

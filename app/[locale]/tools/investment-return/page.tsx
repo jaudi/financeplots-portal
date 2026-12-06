@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import InvestmentReturn from "@/components/InvestmentReturn";
 import RelatedTools from "@/components/RelatedTools";
 import { decodeFlows, isIsoDate, type DatedFlow } from "@/lib/investment-return";

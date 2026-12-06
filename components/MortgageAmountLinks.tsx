@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { HEADLINE_RATE_PCT, HEADLINE_YEARS, MORTGAGE_PAGES, mortgagePath } from "@/lib/mortgage-pages";
 
 // Every "£200,000 mortgage" page, linked from the Lending Calculator: how

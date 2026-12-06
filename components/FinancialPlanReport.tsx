@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useCallback, useMemo, useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 import { layoutChart, THEMES, type Theme } from "@/lib/charts/layout";

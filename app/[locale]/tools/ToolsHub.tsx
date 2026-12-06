@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import AudienceDoors from "@/components/AudienceDoors";
 import ToolFinderChat from "@/components/ToolFinderChat";

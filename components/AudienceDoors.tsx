@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { AUDIENCE_KEYS, AUDIENCES, audienceSlugs, type Audience, type CatalogEntry } from "@/lib/audiences";
 

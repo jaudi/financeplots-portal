@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { TAX_YEAR } from "@/lib/calculators";
 import { gbp, SALARY_PAGES, salaryPath } from "@/lib/salary-pages";
 

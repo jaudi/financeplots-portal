@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import ObserverSignup from "@/components/ObserverSignup";
 import { editionKicker, formatDuration, formatEditionDate, listEditions, MOODS } from "@/lib/observer";
 import { pageMetadata } from "@/lib/page-metadata";

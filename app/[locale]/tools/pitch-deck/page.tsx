@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useRef, useMemo } from "react";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import PitchChat from "./PitchChat";
 import RelatedTools from "@/components/RelatedTools";
 import CurrencyPicker, { useCurrency } from "@/components/CurrencyPicker";

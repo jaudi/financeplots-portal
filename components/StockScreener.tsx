@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { AddToListButton } from "@/components/MyList";
 import { useEffect, useMemo, useState } from "react";
 import NeutralSnowflake from "@/components/NeutralSnowflake";

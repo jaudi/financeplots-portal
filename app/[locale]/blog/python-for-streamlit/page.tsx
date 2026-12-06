@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
 import ShareButtons from "@/components/ShareButtons";
 import BlogArticleShell from "@/components/BlogArticleShell";
@@ -435,9 +435,9 @@ st.download_button("⬇ Download CSV", df.to_csv(index=False), "margin.csv", "te
             </p>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="/tools" className="text-blue-400 hover:text-blue-300 transition">
+                <Link href="/tools" className="text-blue-400 hover:text-blue-300 transition">
                   {es ? "→ Ver las herramientas financieras en producción (todas construidas con Streamlit)" : "→ See the finance tools in production (all built with Streamlit)"}
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

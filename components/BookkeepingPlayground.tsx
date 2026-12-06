@@ -8,7 +8,7 @@
 // fallback), read through useSyncExternalStore. Nothing is sent anywhere.
 
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { trackEvent } from "@/lib/analytics";
 import {
