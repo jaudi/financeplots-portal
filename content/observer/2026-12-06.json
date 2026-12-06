@@ -1,0 +1,772 @@
+{
+  "slug": "2026-12-06",
+  "date": "2026-12-06",
+  "title": "Central banks are raising rates into a stalling jobs market",
+  "dek": "US payrolls unexpectedly fell in November, yet the Fed is still expected to hike next week; India already has, Japan is close, and bitcoin fell 23% on encryption fears.",
+  "mood": {
+    "label": "Nervous",
+    "explanation": "The VIX closed Friday at 21.67, down about 9% on the week but still above the levels that go with calm markets, and CNN's Fear & Greed index sits at 40, in 'fear', though up from 29 a week earlier. Reddit chatter has shrunk fast and clustered around chipmakers and crypto proxies rather than index funds, which fits a market that is twitchy rather than panicked."
+  },
+  "regions": [
+    {
+      "region": "US",
+      "headline": "Payrolls fall 6,000, and the Fed still looks set to hike",
+      "summary": "The US economy shed 6,000 jobs in November against forecasts of a 90,000 gain, yet unemployment slipped to 4.0% and CPI inflation was 4.08% in October. Markets still expect a rate rise at next week's Fed meeting. The 10-year Treasury yield ended Friday at 5.02% and the average 30-year mortgage was 7.21% on 3 December."
+    },
+    {
+      "region": "Euro",
+      "headline": "Inflation cools to 3.7%, but a hike is still on the table",
+      "summary": "Euro-area inflation slowed more than expected in November, to 3.7%, while the composite PMI hit 53.0, a 54-month high. The ECB's deposit rate is 2.5% and its chief economist has signalled support for a December increase. Equities liked the mix: the DAX rose almost 2% on the week and the FTSE 100 2.6%."
+    },
+    {
+      "region": "Asia",
+      "headline": "India hikes 50bp, Japan edges towards defending the yen",
+      "summary": "The Reserve Bank of India raised its repo rate by 50 basis points to 6.00%, more than the 25 expected. The yen sat at 160.93 per dollar, with the Bank of Japan reported to be preparing a move to 1.5%. China is the outlier: November's manufacturing PMI of 49.4 marked a second month of contraction, with deflation worries attached."
+    }
+  ],
+  "watchNextWeek": [
+    "US Federal Reserve decision, Wednesday",
+    "US CPI for November, the day after the FOMC",
+    "US federal funding deadline, 11 December",
+    "China CPI and PPI for November",
+    "Bank of Canada, Reserve Bank of Australia, RBNZ and Swiss National Bank decisions",
+    "IEA monthly oil market report"
+  ],
+  "body": "The American economy lost jobs last month. The Federal Reserve is expected to raise interest rates anyway. That combination tells you most of what you need to know about the end of 2026: inflation has become the problem policymakers are judged on, and growth is the thing they are prepared to risk. India has already hiked, the euro area is leaning the same way, and Japan is close. Running underneath all of it, a strange new worry about whether the maths protecting digital money still holds.\n\n## United States\n\nFriday's payrolls report was the kind that makes forecasters wince. Employers cut 6,000 jobs in November against expectations of a 90,000 gain, with wage growth weak and the weakness spread widely, [an outcome CNBC called shocking](https://news.google.com/rss/articles/CBMicEFVX3lxTE5uNFQ2b081aWRTVU0wQldTN0tHZmthMTdWRXd1N0dRbjczelgxNnRjUFZndTE0ZXdibFZUY3A1UFd5TWRTWEVDVHV5WXdUdTFLVDJrQWhUb2phVExLaUdodGN1OUlIQUNLUmZhdlRLNkPSAXZBVV95cUxQdEFGVDMzRVJXUTlZeUdBZU1fOEVFbXVaZmdydkhPR3lMbEdCV3podG43ZS12cHM2LXRGRGcxSVVIaGlMRl9NOEFxeXlwT0piTkJCSmlxdnVlbWNjakVEMmw1TVhiVEZmMVNITzc4WUxwRGtvOWl3?oc=5) and which [defied forecasts across the board](https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1FUSVMxeTMxSEdlZURpUEo4Z0ZweWc0NEVHZi1wZFRlX0Z3R09kZE4tM242WEFuMU01b0Z6NkRqV0VEZnJkZUJLdTNVRXRaOElUTVIyR0R1RFh4NGVScW0xZnI2OFlFTDRuVjdiMi1CU0VVR3E5dUNILUo0d2FkQWJrVHI?oc=5). Reuters noted that the labour market is cooling rather than unravelling, since [unemployment still slipped to 4.0%](https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5). Private payroll data earlier in the week had already come in soft, [with October revised lower](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmFWMXVCYXhfcHo2ZjNjY2FXbVIwd1l6RU02SGlXZWhfWThFQ0xNQ1FLRzNkTnFKdnJpR0dZN21XUEQxZWlRa281QUxUTC1pTzg5TGlfZTVLTWF4UThQWlgzZ3h5bHZtZDVjYXJMWVRVSnk1cTlybzY2WXc1NmpuSmRxdGRBREM4MTc1TG5wSm1LME1haG5rY3kwdWJzc2V0dHJSMw?oc=5).\n\nNone of it has changed the direction of travel on rates. A hike [is seen next week, with two more pencilled in for 2027](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5), the OECD expects [moves in December and early 2027](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWw3RjR3MGxrYWlWUjdhTFh1ZUFncElRcENhM0Q3eGo3V2FmTHloa3A3STVocWRIM3lDRUs4OU5VQXVMd19OaGZCYi1QQkJpcmY1Wm94MXBBaUNtNXdpWm9jdi1LbXVLcmJVb011Mk56WlNxVDVacUZrTkhqZTFodkdGZGlEOHBVdU9wWHgxRFRyd1BvY0NYWFRQdjhHbHM?oc=5), and one governor has floated [a half-point move](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5). Not everyone is comfortable: Apollo's chief economist has warned the Fed risks [a \"big mistake\"](https://news.google.com/rss/articles/CBMirwFBVV95cUxQODJuWnozZ043VGNoSEx2ZlNLXzVYY3FZMTlFb0Y0TURkS3o3NkVJcW1PNmN6R0VZWk1aTzRPRHpKYmxvNXNWN29FSjV5dDlwdU1kdlMxYk9TcUVST016SFQ1ZjRRM0U4RXdKakVGdjVkS1YwdDlVdS15SExKX1BEUHdRb3czMElhUC1BY0lSMXk2SnJENDdBNmhJSFRwbHl4dnFCMkdseHJCcHNjbC1N?oc=5). The case for tightening sits in the price data. CPI inflation was 4.08% in the year to October, up from 4.02%, and core 2.87%.\n\nHere is where it lands on you. The 10-year Treasury yield closed Friday at 5.02%, and the average 30-year mortgage was 7.21% on 3 December. That is the number a lender starts from, and it explains why so many American households [will do almost anything to keep a 3% mortgage](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjlxaHBRRkgtUUhSZHU1Q3lHWEwzZ1YzRmJwY2FJUDNQUWMxaG5jTG9aY1BMZGVjU2lxSkd2eGU2VUJUVFYyUlgyZ2IzdHE4RlpsMjM2Tlk0TnlYRWpLNmRFaG5RYVk1ZldFZkVJM25BYlY1UVJEb0lRVDd3OGFaUzdJelBLSlRPc0d6bURxWjBuV0EzXzEzRFA1THBtNHVHZ3VrZXo0YXhtRWVobG9DWnRmcFQzMlZxOTR4cncwd0JGTHBsS0NN?oc=5) rather than move.\n\n## Euro area\n\nEurope had the better week of the two. Inflation [slowed more than expected](https://news.google.com/rss/articles/CBMitwFBVV95cUxPd1ZpVjZlV0tMbE9VR1I2U0pyR2std1hYODJGTDFzOHJVZzdQclQ5ZERyTFBSekpmOTNqOXRlRlRwVzZJZ1BNWjlGQkdhaFhLZlF4YVF1b3FGd1ZXSzdWYkpwV2tuTV9GTmM0TE5Ga1ZrazZ5dlNpcC1DRzVsd3NwOWRZeXhmaThGcjFaMXhJYVBxNkhjNXlQeWN6N1ViYVBRSVZWOVhEb3F1WGdOQ3NVS1ZNSXZ5a3c?oc=5) to 3.7% in November, from 4.01% in the year to October, though [energy costs are still doing the work in the wrong direction](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rNklSR0FtUF9TR1MxY2xMU1BVbUJTVEY5R2c3SVZtQng4WDlMNGtqZWZHR2tERFUzYXNfSTMxbG53YzNPbnhTa3daSE1NbmlOaXA1bmRMMFRqYzAzaXZ6eGJsdUhVcTFWOU51Y0tab19pT01LanJz?oc=5). Activity surveys were firmer: the composite PMI, a survey of purchasing managers where anything above 50 means growth, reached 53.0, [a 54-month high](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUNfOURKeFN6Q1ZfMTlYUlp6S3pTRGl0V2NodWZpSHhSVklEWUduUVJma2dxMUxkQTA2SWZvNEtTZktEdHpsWElwek5PR0NxNUc0SmcwNDZqdUNZV181SnhHa2JsQzVjNGZQR1oyT0NJeTZuMzVTVy15NW1yLWp0YW1DdjRLYVJQTVh0NGdaczVGc1dnWE9NbXU3RUh3cnM?oc=5). The deposit rate is 2.5%, and the ECB's chief economist has [signalled support for a December rise](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdHZKZDc3MzRMa1o3aHI2dmJLeEp2MGRkZmtpaXpBTktEcXg0RXFTOTdPbUIydkg3ZTlZYnNJR0F3S1ozZGdhZHhKWHJfVVQ3VllkUHFEWWlnblJtOWVlWl90czJGN2liUWhfWGFHV0lnUko3SUJHdjJOMjBYVEMzVjFyNU5vRndGZ1o5WGxRREhEdjRaaTdpSURHbjdjLTQ?oc=5), with one governing council member putting [high odds on it](https://news.google.com/rss/articles/CBMigAFBVV95cUxONkxBZ1M3WHhMVWFVTm8ybmhmVlNDMkFmaTN1N0ZpVk5tTkxfNlRjdkFWVGRsRGpYQUltU2FCQmNGMDVaYVVObFQxM09RakVRUHhJcnZHdk5MN2ExLXZUZ2VheGpVLTF6bGJ0SFNjVURERWZYaENHZjJHazlHUklCUg?oc=5). Markets took that calmly — the CAC 40 gained 2.4% on the week — while the euro slipped to $1.08.\n\nBritain sits in a similar bind. The OECD [upgraded UK growth but flagged inflation risks](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IV05ZV0ZYV2dLRzZGSGd6VE1FSGJmcmJVYV80Z1gtWDZoWTZzR3YzdDE3WUp1dDBaUy02RFY2aU1CM3VSbTh6VU05WXpDZmRtVUl6bWRneDlvNUE?oc=5), the Bank of England reported that [firms' pay expectations are holding steady](https://news.google.com/rss/articles/CBMingFBVV95cUxOT0xtZHhyTU51S1FsN0JNcWFMZEpCTVhzYkVQU192QnlLeTFWaFdxVXdSTlBHcS1Gc2JmdU5XODJyNGdBTk9pcFBfX0lvWWJldE0ycnlCaHB3YmppUkgydjVUU0Z3N1JfY09XNjMzcU8zTGt1STRtTUhQU2lqWl9wSXhLQnNyaU1mY1RtR201elhnSEI0X1B5eWN0YjlGUQ?oc=5), and a survey showed [the public's inflation expectations rising in November](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHJsS29CUlBLTnpuaVZnOGZldTFPclFTdkgtWkpBSXgzbmloRDNGVUtMbEJ2Yk5UZl9McWw1S1BtOEdYcl9UczRwdlJmUFdBb2ZfZFhPaUQyS3p5cGgzZjNOcHp2aWtYeFd1X1hGNnVhS092bnFITy1YYm54UE1DWHNCYWRtaC1fYURtbXY4cXJ5all1NjNiMEJQal9iOE9kMjVlZzZR?oc=5). Steady pay plans with rising price expectations is the squeeze households actually feel.\n\n## Asia\n\nIndia moved first and moved hard: the Reserve Bank raised its repo rate by 50 basis points to 6.00%, [double what most expected](https://news.google.com/rss/articles/CBMirwFBVV95cUxQUldWLUswaXV2RV8zTkJkUDc5TDBqTGlOQ1JrN0huQTJySjBPTld3Mm9leUI3NXNCeWg1aTNsTUVadW9uaVlCR2Uta1pQVGFrVVB1TXVpYjRnQS15SjhYbXVjbkY0RVUybHRvS0ZKUGFQdWZZVVhfWFdDSHNjSGgzZW1kWUFyd21DWXV2M0xCdV9Qbm1UbFJtV19Rc09McWxnT2RnMmtGQ2phVGU1UG1B?oc=5), after lenders had spent the week [building liquidity buffers in case of an outsized hike](https://news.google.com/rss/articles/CBMiugFBVV95cUxNY2VrZ3p5SnFyRDVtQzNZclpTWlFuYVZ3cUlRdWlqdzVZWHVKY3AxSTM1bGZIY2dmYWE5NE4xaDZ0TGdEbmJjdnU4V0tOVWV4SW5XMTBEYVczT1NocjRndTY1NEQ0S2ZHTlYxYy1Ic2N5N3NVUGJraTRWdXR5ajVQVm9jRW1lYm1PWU5NaTZMVk5tcWR0ci1lMzloV0dBWW1qXzdBNEIxYm5FdFk3LWFBSjJFYnp3UUpfakE?oc=5). For an Indian borrower, that is the second straight increase feeding into home and car loan rates.\n\nJapan is the week's slow-motion story. The yen slid past 160 to the dollar, [putting traders on intervention watch](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5), and the Bank of Japan is reported to have told the government it will [take rates to 1.5%](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGZ6YmpxVWJmWU9ZMUJsSmhkSEVid3A0aFNQamZzTmlWcVJtaW9LNl9aQ0pzaE5DRmZzTk50QS1UM0ltbk1CYzh2bTdlUTlmbjU1NDE1OWxfZ3AzNjlPaThyTDhwWkI3XzM0WWw0RjBLYXBrZEVpUl9OazloNlRkQTB6cEFDNUJGLUp3QUlxejlVZldvbDJwSUtKM2V3Y2c?oc=5) — a hike [increasingly aimed at defending the currency](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfWVg4SGlhWmt1ZjlXUmV4d1ZKWWc4eW1zOU1BM0laOFRuTFJ3c1dDbEJJMXRRUkM0LVYydWF3MXROdFhyWDJ1eEswSHZzbnhDbzhvblQ0Z3d2Zw?oc=5) rather than cooling demand. A weak yen makes imported fuel and food dearer in Tokyo; it also flatters exporters, and the Nikkei added 2.1%. China went the other way. November's manufacturing PMI of 49.4 marked [a second month of contraction](https://news.google.com/rss/articles/CBMicEFVX3lxTFBITG5HSzZWQ3JoQWRJZGVRRHVBRE5XNTRJbk5YZW1qR0lGZU91UVlORTlBYjYtb2FSUFZ1OHYyM2FBRHNXOVN1R09NN1N3OFBLR3RjblJCWHdweFVJYkJVbndpdHlWdWF6U0h0NmV2bmnSAXZBVV95cUxON0g2NkVDUERYWWh4a1ZtQjRUYjF5OGlfMHlmdGVHVmtLMDhyekJVT2JmbnNObUF2ZVJVMFNOamF6SGlWQjNJNjdkcEtXQm54NVdnV0d0TEVVd3RrVlpHY2lYVi1oMnA1WE5uNHQyYWtRcmdGVkNR?oc=5), with exports strong but domestic spending weak and [deflation fears attached](https://news.google.com/rss/articles/CBMitAFBVV95cUxQclBJTnBRd3hfd1lVYUMwczRJaGpSVFIzWUVoeUd1UEUxMEVrLWZURVF3TUk2cTByUXRoNzlONUV2UTB6V05xSDRXbC1YUE5NVkRtcFNpUVdhbDlyc0h2ZElwcV9OOEJpa0RORkd4SXJWdGZ0QjlDT2UxQWlKVVlWVi1HYnU5R01tMHVwNGVxZTY4N05pSXZIVGN1NDdjelBPSkY0cFpqdDVmc2FyYS1VeHI4dTQ?oc=5). The Hang Seng fell 1.9% on the week and is down 9% in a month.\n\n## Debt and politics\n\nWashington has a hard date. Government funding runs out on 11 December, and lawmakers are [weighing broad versus narrow options](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMUV5R0h4NTlHd0NZYUZmck1GSDNabElUM3J6VUpxck9iZWRESWtLVFZGTzdEUFU1Q2xVMUZqSjViWGV2d3lVaWtpdUtoWXpXaDFVdnlRa1o4Z0VtNHJwSkVFY0picHp0NjY5RWlaY1FQMktzUHZqOFVMa1FqQk04aDRJWVFEMTVZVmfSAY8BQVVfeXFMTlpZSVVwWDliRmNRRnNVSldBV2tRZTJROHZvaDNYMnlBeDlRRW83a2ZGV1EyUEc2ZXNRai1KaE9DTVBZYlRkOTJSbjQ2Mkd5dDh5b0M1ZDgtTFN0cE9kRHFBMmZaQ0VHZ0pCS3Z2Z3hxV3lXdmh1LTJ5SmJyV0hvMjNsbEhidVphLWJQc2RSb2c?oc=5) with [Congress exploring two paths](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDg0ZllWV3FpQ0hFZlMyaUlPVkJQbmVTX3l1OV84YjdJdmRibEVJaWNBS3gzb1JxR2t4Nl94U09qTnYzUVY3bVZaVnF1VVBNenNXU1Y2U3dVdUF0LW5aaWJfTE9UN1MyVzNCbWljcDVDbjBZTkllbHFkTThVZWQ0R2Q1TFpBWjNaeDRRRXlwMll2VXYwTGl5bEw2OFRTWFV5cHZsVk44NW9hSHA5aUV4bmhTRnU4UQ?oc=5) to avoid a shutdown. The sticking points are unusual: a [dispute over Iran war funding](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1U4d05HQXk4ZFgxYzNFbjRuWGJkUml1WVFOM2lXc1JBYXRYSFFXT2VUSGlya1pMY20ycHQwbjNNWWFmbjdHcEFQa2RPSGxmaEgzaFVUem9DRUxsTnFZS1llVWE4TWhiOGE3WXQtVnRuRVJEaUtkdkJLeUE1YlNEbTI0VXdJUUdld1pSV3hfTDg3SDBLc05SUE1ZM1RsQWhnRmhjLXh6SFVtYi1uUXJVdHN6MXVjc3RhNVY1YTQ1X1RLNExBZG5QY3A3Wml6ZFBvajA0U1VDdUd0cWYtMFVCVXpvaWtZMUs5ZHI1VlF1X3VtdTNEb2c?oc=5) and, improbably, [a hemp ban some Republicans are prepared to fight over](https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmMyYkN5MXRyT1dYQnRyRlAtNXpvbWFvVVFmclJkZHZoamhySFBSSDUwX2lqNnpxdEI2VXJwd0x4UXJpWFZOTnpEQTk2dThkWGJGOFhOUnlMUWg2eGNnOURFNHdRTnJSa3hESG9EUjUwVVo3OUlTZGtadkVLUGlEeHpR?oc=5). All this while Treasury's borrowing room [shrinks by roughly $8 billion a day](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZlJkZF9sUlhWOUNQdXBJUy04Nk9LR0tXdFVXUjBSVFc0SmF2YlVFMl9oQzVhNlR2SVB2QTlaRXdmT3dGS1J5a1FNeGlSLWNHQXRrYVczRUl3Z0F4dTVfVG1oMUJlU0EyYV9LTGczZDU4bEVnMDBuYm8xbkZxQVBmRFdWQ0JOMGpmdmVUTVVn?oc=5) and federal debt stands at 121% of GDP.\n\nEurope's fiscal strains are quieter but visible in bond markets: French 10-year yields averaged 4.89% in October against Germany's 3.42%, a gap that reflects politics as much as economics. Marine Le Pen is in Rome to meet Giorgia Meloni [with an eye on new European alliances](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWY5RHY2aWRCTTU3N0RaM0FmMjhjNmZsZjN4blZpWExFQXNpZ1o2ZkNqVENONGhqbVdDTTNwSi16ckdmTzFVRm9hXzBrbm92dFRPWlpjamVObHRmLTJGN0hFWGo4ZlJoc1l2QkRWZXVMQnBLQmVvZzV4cVlfSDV5M0I2Nk9UdU8zZWw4TG5RRFVJcDJTVk56bkdLcktNYzlIVk9haFlSTDQzZEhKT3dDQjk2U1V4enRj?oc=5). In Israel, Gadi Eisenkot [had until midnight to form a government](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5).\n\n## AI and technology\n\nThe week's defining tech moment was a hearing, not a product launch. Nvidia's Jensen Huang spent three hours [being rebuked by senators of both parties](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjc5N2M0Sm9MVE5MQVRzYnhxT2pXTGdvbXoybnJHdGt6TzltWVJFbzZxSmhoUnFtUlVGYWIzWldoYkJoal9vdUt3eFM2NnZuX1RXSldwbjNpWmM2QzlmVTB5RURHS0pkMVhiV2tZeXJfeUhGMnJVU2RRQ0JmbHJva0VqV3h3OUJUZk5ua1h3?oc=5) and [acknowledged chips had been smuggled to China](https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5), a session the BBC reckons is [a preview of what big tech faces](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3eENTQnJvdnAtNGpha3JrQWZRR2N3bmpraGNjQmR2THJPWFd1Wm1Bai15aW9mR2N6ZE5TdTRQU0lnbl9LWmt1Ui1kN1ZNcUEwX0Y2Q0JiVzFiZzg?oc=5). Separately, OpenAI's annualised revenue [is reported at about $50 billion](https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjd2NmxZREpRMDZmRGJzOU52S1JxUkpUOUZxWThFX0dnTkxJelN3aF9zQkE2b1J1ZlNUWWZlVHVPSUZscHFyVHpfQWlYeXZ5MWhIdmtpekxmMmJvTDNxY2JvaE8tZ0c4Sl9lQzhuU2dDbUpBdVJ6X0VjNENvaVRudTZCdjgxeUdQbnlzMzJfNA?oc=5), TSMC said it [has not increased its Arizona investment](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5), and the FBI warned that hackers are [using autonomous AI against critical infrastructure](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUMxR1FiemVYRzl6UXZhcy0zT3JzaGtWUUowN19SX25xRjhrVzh4TWJOT0hRYk1FTzdxN1JFZGROdmlPZ2REQk5mNWFYZ1pRempycXM4TTFDOVpRdUJDWUdoWU9INHJGRk9CZUE1TlJGUXloeWhjaTM3cFJ4SG9sX3d2NA?oc=5). Capability and accountability are now arriving at the same speed.\n\n## Company news and results\n\nTwo sets of official numbers worth knowing. Kroger reported third-quarter sales of $34.9 billion against $33.9 billion a year earlier, with identical sales excluding fuel up 0.1% versus 2.6% a year ago, adjusted earnings of $1.23 a share against $1.05, and full-year adjusted EPS guidance raised to $5.20–$5.35 from $5.10–$5.30, [according to its SEC filing](https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm). Grocery volumes barely growing while profit per share rises 17% is a useful snapshot of how American consumer pricing works right now.\n\nMarvell reported quarterly revenue of $3.155 billion, up 52% year on year, with data-centre revenue growth of 75% and non-GAAP earnings of $1.11 a share, and guided to $3.9 billion for the current quarter, [per its filing](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm). It also updated on its agreed all-stock acquisition of Lumentum.\n\n## Market mood\n\nNervous, but less so than a week ago. The VIX ended Friday at 21.67, down about 9% over the week, and CNN's Fear & Greed index rose to 40 from 29 — still \"fear\", just a less acute version. Credit markets are the reassuring bit: the high-yield spread, the extra interest riskier companies pay to borrow, was 3.48 percentage points on 3 December, barely moved. The drama was in crypto. Bitcoin fell 23% in a week and 39% in a month after [warnings about AI and quantum threats to encryption](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5), with officials and AI labs then [coordinating to calm things down](https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5). Reddit chatter thinned sharply and concentrated in chip and crypto-linked names.\n\n## What to watch next week\n\nWednesday's Fed decision is the pivot, and the November CPI print lands the day after it — an awkward order that means policymakers commit before the public sees the latest inflation number, as [one week-ahead preview notes](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUhZVmZPQmJCMUloVm9rS29ubnlVMk1LbnZINm40NndlU3BLMHhic0lRZVNfNFVURU5EdEJfNjNaejJpOEt1bVN0aThhaVR3SW1tdjAxMUVIS1kwcEI4eF9QZDVfOTBMR3dRQ1JFQ2ZNN3pjcHZxRks1N1BPLUxTOVZlTWc1Q1pROTFhVnQ0bkVXUmVjTElHTWJUTkxvU0FGZ1doMllqUUQ1VmNQUkVYWjJEejg4cHM5bXo1cFdwR1lET25vaFJOY0dwOHlTUWZ1?oc=5). Then 11 December, when US government funding expires. A shutdown would delay the very data everyone is using to argue about rates, which is the part that tends to matter for weeks afterwards.",
+  "sources": [
+    {
+      "title": "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu - AP News",
+      "publisher": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5"
+    },
+    {
+      "title": "France's Le Pen to meet Meloni in Rome with eye on new European alliances - France 24",
+      "publisher": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWY5RHY2aWRCTTU3N0RaM0FmMjhjNmZsZjN4blZpWExFQXNpZ1o2ZkNqVENONGhqbVdDTTNwSi16ckdmTzFVRm9hXzBrbm92dFRPWlpjamVObHRmLTJGN0hFWGo4ZlJoc1l2QkRWZXVMQnBLQmVvZzV4cVlfSDV5M0I2Nk9UdU8zZWw4TG5RRFVJcDJTVk56bkdLcktNYzlIVk9haFlSTDQzZEhKT3dDQjk2U1V4enRj?oc=5"
+    },
+    {
+      "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears - Axios",
+      "publisher": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5"
+    },
+    {
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming - BBC",
+      "publisher": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3eENTQnJvdnAtNGpha3JrQWZRR2N3bmpraGNjQmR2THJPWFd1Wm1Bai15aW9mR2N6ZE5TdTRQU0lnbl9LWmt1Ui1kN1ZNcUEwX0Y2Q0JiVzFiZzg?oc=5"
+    },
+    {
+      "title": "Hill Republicans are furious Trump wants to thwart a hemp ban. They could shut down the government over it. - Politico",
+      "publisher": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmMyYkN5MXRyT1dYQnRyRlAtNXpvbWFvVVFmclJkZHZoamhySFBSSDUwX2lqNnpxdEI2VXJwd0x4UXJpWFZOTnpEQTk2dThkWGJGOFhOUnlMUWg2eGNnOURFNHdRTnJSa3hESG9EUjUwVVo3OUlTZGtadkVLUGlEeHpR?oc=5"
+    },
+    {
+      "title": "They'll do anything to keep their 3% mortgage - USA Today",
+      "publisher": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjlxaHBRRkgtUUhSZHU1Q3lHWEwzZ1YzRmJwY2FJUDNQUWMxaG5jTG9aY1BMZGVjU2lxSkd2eGU2VUJUVFYyUlgyZ2IzdHE4RlpsMjM2Tlk0TnlYRWpLNmRFaG5RYVk1ZldFZkVJM25BYlY1UVJEb0lRVDd3OGFaUzdJelBLSlRPc0d6bURxWjBuV0EzXzEzRFA1THBtNHVHZ3VrZXo0YXhtRWVobG9DWnRmcFQzMlZxOTR4cncwd0JGTHBsS0NN?oc=5"
+    },
+    {
+      "title": "TSMC says it has not increased investment in Arizona factory - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure - The Hacker News",
+      "publisher": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUMxR1FiemVYRzl6UXZhcy0zT3JzaGtWUUowN19SX25xRjhrVzh4TWJOT0hRYk1FTzdxN1JFZGROdmlPZ2REQk5mNWFYZ1pRempycXM4TTFDOVpRdUJDWUdoWU9INHJGRk9CZUE1TlJGUXloeWhjaTM3cFJ4SG9sX3d2NA?oc=5"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B - TechCrunch",
+      "publisher": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjd2NmxZREpRMDZmRGJzOU52S1JxUkpUOUZxWThFX0dnTkxJelN3aF9zQkE2b1J1ZlNUWWZlVHVPSUZscHFyVHpfQWlYeXZ5MWhIdmtpekxmMmJvTDNxY2JvaE8tZ0c4Sl9lQzhuU2dDbUpBdVJ6X0VjNENvaVRudTZCdjgxeUdQbnlzMzJfNA?oc=5"
+    },
+    {
+      "title": "Eurozone Inflation Slows More Than Expected; ECB Rate Hike Remains on Track - Morningstar",
+      "publisher": "Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd1ZpVjZlV0tMbE9VR1I2U0pyR2std1hYODJGTDFzOHJVZzdQclQ5ZERyTFBSekpmOTNqOXRlRlRwVzZJZ1BNWjlGQkdhaFhLZlF4YVF1b3FGd1ZXSzdWYkpwV2tuTV9GTmM0TE5Ga1ZrazZ5dlNpcC1DRzVsd3NwOWRZeXhmaThGcjFaMXhJYVBxNkhjNXlQeWN6N1ViYVBRSVZWOVhEb3F1WGdOQ3NVS1ZNSXZ5a3c?oc=5"
+    },
+    {
+      "title": "ECB’s Stournaras Puts High Odds on December Hike | 3 Dec 2026 - www.tmgm.com",
+      "publisher": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONkxBZ1M3WHhMVWFVTm8ybmhmVlNDMkFmaTN1N0ZpVk5tTkxfNlRjdkFWVGRsRGpYQUltU2FCQmNGMDVaYVVObFQxM09RakVRUHhJcnZHdk5MN2ExLXZUZ2VheGpVLTF6bGJ0SFNjVURERWZYaENHZjJHazlHUklCUg?oc=5"
+    },
+    {
+      "title": "ECB Chief Economist Signals Support for December Rate Hike - Global Banking & Finance Review",
+      "publisher": "Global Banking & Finance Review",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdHZKZDc3MzRMa1o3aHI2dmJLeEp2MGRkZmtpaXpBTktEcXg0RXFTOTdPbUIydkg3ZTlZYnNJR0F3S1ozZGdhZHhKWHJfVVQ3VllkUHFEWWlnblJtOWVlWl90czJGN2liUWhfWGFHV0lnUko3SUJHdjJOMjBYVEMzVjFyNU5vRndGZ1o5WGxRREhEdjRaaTdpSURHbjdjLTQ?oc=5"
+    },
+    {
+      "title": "Eurozone Inflation Falls to 3.7% but Energy Costs Sustain Pressure on the ECB - EU Today",
+      "publisher": "EU Today",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rNklSR0FtUF9TR1MxY2xMU1BVbUJTVEY5R2c3SVZtQng4WDlMNGtqZWZHR2tERFUzYXNfSTMxbG53YzNPbnhTa3daSE1NbmlOaXA1bmRMMFRqYzAzaXZ6eGJsdUhVcTFWOU51Y0tab19pT01LanJz?oc=5"
+    },
+    {
+      "title": "Fed Headlines Dense Central Bank Week; US CPI Due Day After FOMC Decision - TradingView",
+      "publisher": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUhZVmZPQmJCMUloVm9rS29ubnlVMk1LbnZINm40NndlU3BLMHhic0lRZVNfNFVURU5EdEJfNjNaejJpOEt1bVN0aThhaVR3SW1tdjAxMUVIS1kwcEI4eF9QZDVfOTBMR3dRQ1JFQ2ZNN3pjcHZxRks1N1BPLUxTOVZlTWc1Q1pROTFhVnQ0bkVXUmVjTElHTWJUTkxvU0FGZ1doMllqUUQ1VmNQUkVYWjJEejg4cHM5bXo1cFdwR1lET25vaFJOY0dwOHlTUWZ1?oc=5"
+    },
+    {
+      "title": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed - Chase Bank",
+      "publisher": "Chase Bank",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5"
+    },
+    {
+      "title": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5"
+    },
+    {
+      "title": "Fed Expected To Raise Rates In December And Early 2027, Says OECD – Sees US Inflation Returning To Target In 2028 - Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWw3RjR3MGxrYWlWUjdhTFh1ZUFncElRcENhM0Q3eGo3V2FmTHloa3A3STVocWRIM3lDRUs4OU5VQXVMd19OaGZCYi1QQkJpcmY1Wm94MXBBaUNtNXdpWm9jdi1LbXVLcmJVb011Mk56WlNxVDVacUZrTkhqZTFodkdGZGlEOHBVdU9wWHgxRFRyd1BvY0NYWFRQdjhHbHM?oc=5"
+    },
+    {
+      "title": "Apollo’s Slok Says Fed Risks ‘Big Mistake’ With a December Hike - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQODJuWnozZ043VGNoSEx2ZlNLXzVYY3FZMTlFb0Y0TURkS3o3NkVJcW1PNmN6R0VZWk1aTzRPRHpKYmxvNXNWN29FSjV5dDlwdU1kdlMxYk9TcUVST016SFQ1ZjRRM0U4RXdKakVGdjVkS1YwdDlVdS15SExKX1BEUHdRb3czMElhUC1BY0lSMXk2SnJENDdBNmhJSFRwbHl4dnFCMkdseHJCcHNjbC1N?oc=5"
+    },
+    {
+      "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch - WSJ",
+      "publisher": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5"
+    },
+    {
+      "title": "FOCUS: BOJ's expected Dec. rate hike increasingly aimed at defending yen - Japan Wire by Kyodo News",
+      "publisher": "Japan Wire by Kyodo News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfWVg4SGlhWmt1ZjlXUmV4d1ZKWWc4eW1zOU1BM0laOFRuTFJ3c1dDbEJJMXRRUkM0LVYydWF3MXROdFhyWDJ1eEswSHZzbnhDbzhvblQ0Z3d2Zw?oc=5"
+    },
+    {
+      "title": "Bank of Japan tells government it will raise rates to 1.5%, Kyodo reports - Startup Fortune",
+      "publisher": "Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGZ6YmpxVWJmWU9ZMUJsSmhkSEVid3A0aFNQamZzTmlWcVJtaW9LNl9aQ0pzaE5DRmZzTk50QS1UM0ltbk1CYzh2bTdlUTlmbjU1NDE1OWxfZ3AzNjlPaThyTDhwWkI3XzM0WWw0RjBLYXBrZEVpUl9OazloNlRkQTB6cEFDNUJGLUp3QUlxejlVZldvbDJwSUtKM2V3Y2c?oc=5"
+    },
+    {
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uNFQ2b081aWRTVU0wQldTN0tHZmthMTdWRXd1N0dRbjczelgxNnRjUFZndTE0ZXdibFZUY3A1UFd5TWRTWEVDVHV5WXdUdTFLVDJrQWhUb2phVExLaUdodGN1OUlIQUNLUmZhdlRLNkPSAXZBVV95cUxQdEFGVDMzRVJXUTlZeUdBZU1fOEVFbXVaZmdydkhPR3lMbEdCV3podG43ZS12cHM2LXRGRGcxSVVIaGlMRl9NOEFxeXlwT0piTkJCSmlxdnVlbWNjakVEMmw1TVhiVEZmMVNITzc4WUxwRGtvOWl3?oc=5"
+    },
+    {
+      "title": "US private payroll gains below expectations in November, October data revised lower - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmFWMXVCYXhfcHo2ZjNjY2FXbVIwd1l6RU02SGlXZWhfWThFQ0xNQ1FLRzNkTnFKdnJpR0dZN21XUEQxZWlRa281QUxUTC1pTzg5TGlfZTVLTWF4UThQWlgzZ3h5bHZtZDVjYXJMWVRVSnk1cTlybzY2WXc1NmpuSmRxdGRBREM4MTc1TG5wSm1LME1haG5rY3kwdWJzc2V0dHJSMw?oc=5"
+    },
+    {
+      "title": "U.S. labor market unexpectedly shed 6,000 jobs in November, defying forecasts for a gain of 90,000 - CBS News",
+      "publisher": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1FUSVMxeTMxSEdlZURpUEo4Z0ZweWc0NEVHZi1wZFRlX0Z3R09kZE4tM242WEFuMU01b0Z6NkRqV0VEZnJkZUJLdTNVRXRaOElUTVIyR0R1RFh4NGVScW0xZnI2OFlFTDRuVjdiMi1CU0VVR3E5dUNILUo0d2FkQWJrVHI?oc=5"
+    },
+    {
+      "title": "US suffers surprise job losses in November, but labor market not unraveling - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5"
+    },
+    {
+      "title": "China's factory activity contracts for a second month in November as economy falters - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBITG5HSzZWQ3JoQWRJZGVRRHVBRE5XNTRJbk5YZW1qR0lGZU91UVlORTlBYjYtb2FSUFZ1OHYyM2FBRHNXOVN1R09NN1N3OFBLR3RjblJCWHdweFVJYkJVbndpdHlWdWF6U0h0NmV2bmnSAXZBVV95cUxON0g2NkVDUERYWWh4a1ZtQjRUYjF5OGlfMHlmdGVHVmtLMDhyekJVT2JmbnNObUF2ZVJVMFNOamF6SGlWQjNJNjdkcEtXQm54NVdnV0d0TEVVd3RrVlpHY2lYVi1oMnA1WE5uNHQyYWtRcmdGVkNR?oc=5"
+    },
+    {
+      "title": "AI Demand Lifts Eurozone PMI to 53.0, a 54-Month High - shattered.io",
+      "publisher": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUNfOURKeFN6Q1ZfMTlYUlp6S3pTRGl0V2NodWZpSHhSVklEWUduUVJma2dxMUxkQTA2SWZvNEtTZktEdHpsWElwek5PR0NxNUc0SmcwNDZqdUNZV181SnhHa2JsQzVjNGZQR1oyT0NJeTZuMzVTVy15NW1yLWp0YW1DdjRLYVJQTVh0NGdaczVGc1dnWE9NbXU3RUh3cnM?oc=5"
+    },
+    {
+      "title": "China’s Factory Activity Slump Comes With New Deflationary Fears - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclBJTnBRd3hfd1lVYUMwczRJaGpSVFIzWUVoeUd1UEUxMEVrLWZURVF3TUk2cTByUXRoNzlONUV2UTB6V05xSDRXbC1YUE5NVkRtcFNpUVdhbDlyc0h2ZElwcV9OOEJpa0RORkd4SXJWdGZ0QjlDT2UxQWlKVVlWVi1HYnU5R01tMHVwNGVxZTY4N05pSXZIVGN1NDdjelBPSkY0cFpqdDVmc2FyYS1VeHI4dTQ?oc=5"
+    },
+    {
+      "title": "RBI raise the Repo Rate by 50 bps to 6.00% in December, vs. 5.75% expected - FXStreet",
+      "publisher": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUldWLUswaXV2RV8zTkJkUDc5TDBqTGlOQ1JrN0huQTJySjBPTld3Mm9leUI3NXNCeWg1aTNsTUVadW9uaVlCR2Uta1pQVGFrVVB1TXVpYjRnQS15SjhYbXVjbkY0RVUybHRvS0ZKUGFQdWZZVVhfWFdDSHNjSGgzZW1kWUFyd21DWXV2M0xCdV9Qbm1UbFJtV19Rc09McWxnT2RnMmtGQ2phVGU1UG1B?oc=5"
+    },
+    {
+      "title": "Indian lenders raise reserve buffers on rising bets of upsized RBI rate hike - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY2VrZ3p5SnFyRDVtQzNZclpTWlFuYVZ3cUlRdWlqdzVZWHVKY3AxSTM1bGZIY2dmYWE5NE4xaDZ0TGdEbmJjdnU4V0tOVWV4SW5XMTBEYVczT1NocjRndTY1NEQ0S2ZHTlYxYy1Ic2N5N3NVUGJraTRWdXR5ajVQVm9jRW1lYm1PWU5NaTZMVk5tcWR0ci1lMzloV0dBWW1qXzdBNEIxYm5FdFk3LWFBSjJFYnp3UUpfakE?oc=5"
+    },
+    {
+      "title": "Bank of England says firms pay expectations hold steady - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT0xtZHhyTU51S1FsN0JNcWFMZEpCTVhzYkVQU192QnlLeTFWaFdxVXdSTlBHcS1Gc2JmdU5XODJyNGdBTk9pcFBfX0lvWWJldE0ycnlCaHB3YmppUkgydjVUU0Z3N1JfY09XNjMzcU8zTGt1STRtTUhQU2lqWl9wSXhLQnNyaU1mY1RtR201elhnSEI0X1B5eWN0YjlGUQ?oc=5"
+    },
+    {
+      "title": "UK public's inflation expectations rise in November, Citi/YouGov survey shows - Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHJsS29CUlBLTnpuaVZnOGZldTFPclFTdkgtWkpBSXgzbmloRDNGVUtMbEJ2Yk5UZl9McWw1S1BtOEdYcl9UczRwdlJmUFdBb2ZfZFhPaUQyS3p5cGgzZjNOcHp2aWtYeFd1X1hGNnVhS092bnFITy1YYm54UE1DWHNCYWRtaC1fYURtbXY4cXJ5all1NjNiMEJQal9iOE9kMjVlZzZR?oc=5"
+    },
+    {
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain - BBC",
+      "publisher": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IV05ZV0ZYV2dLRzZGSGd6VE1FSGJmcmJVYV80Z1gtWDZoWTZzR3YzdDE3WUp1dDBaUy02RFY2aU1CM3VSbTh6VU05WXpDZmRtVUl6bWRneDlvNUE?oc=5"
+    },
+    {
+      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5"
+    },
+    {
+      "title": "tm2630942d1_ex99-1.htm",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm"
+    },
+    {
+      "title": "tm2630963d1_ex99-1.htm",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm"
+    },
+    {
+      "title": "Congress explores two paths to prevent a government shutdown as deadline nears - NBC News",
+      "publisher": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDg0ZllWV3FpQ0hFZlMyaUlPVkJQbmVTX3l1OV84YjdJdmRibEVJaWNBS3gzb1JxR2t4Nl94U09qTnYzUVY3bVZaVnF1VVBNenNXU1Y2U3dVdUF0LW5aaWJfTE9UN1MyVzNCbWljcDVDbjBZTkllbHFkTThVZWQ0R2Q1TFpBWjNaeDRRRXlwMll2VXYwTGl5bEw2OFRTWFV5cHZsVk44NW9hSHA5aUV4bmhTRnU4UQ?oc=5"
+    },
+    {
+      "title": "Lawmakers weigh broad vs. narrow funding options ahead of Dec. 11 - The Hill",
+      "publisher": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMUV5R0h4NTlHd0NZYUZmck1GSDNabElUM3J6VUpxck9iZWRESWtLVFZGTzdEUFU1Q2xVMUZqSjViWGV2d3lVaWtpdUtoWXpXaDFVdnlRa1o4Z0VtNHJwSkVFY0picHp0NjY5RWlaY1FQMktzUHZqOFVMa1FqQk04aDRJWVFEMTVZVmfSAY8BQVVfeXFMTlpZSVVwWDliRmNRRnNVSldBV2tRZTJROHZvaDNYMnlBeDlRRW83a2ZGV1EyUEc2ZXNRai1KaE9DTVBZYlRkOTJSbjQ2Mkd5dDh5b0M1ZDgtTFN0cE9kRHFBMmZaQ0VHZ0pCS3Z2Z3hxV3lXdmh1LTJ5SmJyV0hvMjNsbEhidVphLWJQc2RSb2c?oc=5"
+    },
+    {
+      "title": "Congress now has 10 days to avoid the fourth shutdown of Trump’s second term, as Treasury’s borrowing room shrinks by about $8 billion a day - Fortune",
+      "publisher": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZlJkZF9sUlhWOUNQdXBJUy04Nk9LR0tXdFVXUjBSVFc0SmF2YlVFMl9oQzVhNlR2SVB2QTlaRXdmT3dGS1J5a1FNeGlSLWNHQXRrYVczRUl3Z0F4dTVfVG1oMUJlU0EyYV9LTGczZDU4bEVnMDBuYm8xbkZxQVBmRFdWQ0JOMGpmdmVUTVVn?oc=5"
+    },
+    {
+      "title": "With a government shutdown deadline looming, Congress struggles to settle a dispute over Iran war funding - Yahoo",
+      "publisher": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1U4d05HQXk4ZFgxYzNFbjRuWGJkUml1WVFOM2lXc1JBYXRYSFFXT2VUSGlya1pMY20ycHQwbjNNWWFmbjdHcEFQa2RPSGxmaEgzaFVUem9DRUxsTnFZS1llVWE4TWhiOGE3WXQtVnRuRVJEaUtkdkJLeUE1YlNEbTI0VXdJUUdld1pSV3hfTDg3SDBLc05SUE1ZM1RsQWhnRmhjLXh6SFVtYi1uUXJVdHN6MXVjc3RhNVY1YTQ1X1RLNExBZG5QY3A3Wml6ZFBvajA0U1VDdUd0cWYtMFVCVXpvaWtZMUs5ZHI1VlF1X3VtdTNEb2c?oc=5"
+    },
+    {
+      "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling - BBC",
+      "publisher": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5"
+    },
+    {
+      "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing - The New York Times",
+      "publisher": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjc5N2M0Sm9MVE5MQVRzYnhxT2pXTGdvbXoybnJHdGt6TzltWVJFbzZxSmhoUnFtUlVGYWIzWldoYkJoal9vdUt3eFM2NnZuX1RXSldwbjNpWmM2QzlmVTB5RURHS0pkMVhiV2tZeXJfeUhGMnJVU2RRQ0JmbHJva0VqV3h3OUJUZk5ua1h3?oc=5"
+    }
+  ],
+  "data": {
+    "markets": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "region": "US",
+        "date": "2026-12-04",
+        "close": 7297.07,
+        "change1w": -0.01,
+        "change1m": -1.08
+      },
+      {
+        "symbol": "^IXIC",
+        "label": "Nasdaq Composite",
+        "region": "US",
+        "date": "2026-12-04",
+        "close": 24186.78,
+        "change1w": 0.24,
+        "change1m": -1.6
+      },
+      {
+        "symbol": "^RUT",
+        "label": "Russell 2000",
+        "region": "US",
+        "date": "2026-12-04",
+        "close": 2772.91,
+        "change1w": 0.82,
+        "change1m": 0.68
+      },
+      {
+        "symbol": "^VIX",
+        "label": "VIX (S&P 500 implied volatility)",
+        "region": "US",
+        "date": "2026-12-04",
+        "close": 21.67,
+        "change1w": -8.99,
+        "change1m": -15.48
+      },
+      {
+        "symbol": "^TNX",
+        "label": "US 10-year yield",
+        "region": "US",
+        "date": "2026-12-04",
+        "close": 5.02,
+        "change1w": 1.74,
+        "change1m": 3.35
+      },
+      {
+        "symbol": "DX-Y.NYB",
+        "label": "US Dollar Index",
+        "region": "US",
+        "date": "2026-12-04",
+        "close": 104.9,
+        "change1w": 0.86,
+        "change1m": 2.54
+      },
+      {
+        "symbol": "^STOXX50E",
+        "label": "Euro Stoxx 50",
+        "region": "Euro",
+        "date": "2026-12-04",
+        "close": 6201.54,
+        "change1w": 1.84,
+        "change1m": 0.5
+      },
+      {
+        "symbol": "^GDAXI",
+        "label": "DAX",
+        "region": "Euro",
+        "date": "2026-12-04",
+        "close": 25917.05,
+        "change1w": 1.87,
+        "change1m": 0.37
+      },
+      {
+        "symbol": "^FCHI",
+        "label": "CAC 40",
+        "region": "Euro",
+        "date": "2026-12-04",
+        "close": 8347.4,
+        "change1w": 2.35,
+        "change1m": 2.56
+      },
+      {
+        "symbol": "^IBEX",
+        "label": "IBEX 35",
+        "region": "Euro",
+        "date": "2026-12-04",
+        "close": 19466.3,
+        "change1w": 0.41,
+        "change1m": 0.5
+      },
+      {
+        "symbol": "^FTSE",
+        "label": "FTSE 100",
+        "region": "Euro",
+        "date": "2026-12-04",
+        "close": 10976.3,
+        "change1w": 2.59,
+        "change1m": 2.83
+      },
+      {
+        "symbol": "EURUSD=X",
+        "label": "EUR/USD",
+        "region": "Euro",
+        "date": "2026-12-04",
+        "close": 1.08,
+        "change1w": -1.45,
+        "change1m": -3.7
+      },
+      {
+        "symbol": "^N225",
+        "label": "Nikkei 225",
+        "region": "Asia",
+        "date": "2026-12-04",
+        "close": 59944.73,
+        "change1w": 2.1,
+        "change1m": 4.37
+      },
+      {
+        "symbol": "^HSI",
+        "label": "Hang Seng",
+        "region": "Asia",
+        "date": "2026-12-04",
+        "close": 22272.52,
+        "change1w": -1.86,
+        "change1m": -9.02
+      },
+      {
+        "symbol": "000001.SS",
+        "label": "Shanghai Composite",
+        "region": "Asia",
+        "date": "2026-12-04",
+        "close": 3618.69,
+        "change1w": 0.34,
+        "change1m": -0.84
+      },
+      {
+        "symbol": "^BSESN",
+        "label": "BSE Sensex",
+        "region": "Asia",
+        "date": "2026-12-04",
+        "close": 83796.94,
+        "change1w": 0.55,
+        "change1m": 3.42
+      },
+      {
+        "symbol": "^KS11",
+        "label": "KOSPI",
+        "region": "Asia",
+        "date": "2026-12-04",
+        "close": 5241.55,
+        "change1w": 6.63,
+        "change1m": 3.59
+      },
+      {
+        "symbol": "JPY=X",
+        "label": "USD/JPY",
+        "region": "Asia",
+        "date": "2026-12-04",
+        "close": 160.93,
+        "change1w": 1.04,
+        "change1m": 2.18
+      },
+      {
+        "symbol": "CNY=X",
+        "label": "USD/CNY",
+        "region": "Asia",
+        "date": "2026-12-06",
+        "close": 6.67,
+        "change1w": 0.08,
+        "change1m": -0.28
+      },
+      {
+        "symbol": "CL=F",
+        "label": "WTI crude oil",
+        "region": "Global",
+        "date": "2026-12-04",
+        "close": 83.15,
+        "change1w": 0.08,
+        "change1m": -8.46
+      },
+      {
+        "symbol": "BZ=F",
+        "label": "Brent crude oil",
+        "region": "Global",
+        "date": "2026-12-04",
+        "close": 91.63,
+        "change1w": -3.99,
+        "change1m": -6.8
+      },
+      {
+        "symbol": "GC=F",
+        "label": "Gold",
+        "region": "Global",
+        "date": "2026-12-04",
+        "close": 3783.3,
+        "change1w": 3.95,
+        "change1m": -7.16
+      },
+      {
+        "symbol": "HG=F",
+        "label": "Copper",
+        "region": "Global",
+        "date": "2026-12-04",
+        "close": 5.66,
+        "change1w": 2.51,
+        "change1m": -9.05
+      },
+      {
+        "symbol": "BTC-USD",
+        "label": "Bitcoin",
+        "region": "Global",
+        "date": "2026-12-06",
+        "close": 45892.65,
+        "change1w": -23.03,
+        "change1m": -39.41
+      }
+    ],
+    "macro": {
+      "US": [
+        {
+          "id": "GDPC1",
+          "label": "Real GDP growth, YoY",
+          "unit": "%",
+          "date": "2026-07-01",
+          "value": 2.29,
+          "prior": {
+            "date": "2026-04-01",
+            "value": 2.19
+          },
+          "stale": false
+        },
+        {
+          "id": "CPIAUCSL",
+          "label": "CPI inflation, YoY",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 4.08,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 4.02
+          },
+          "stale": false
+        },
+        {
+          "id": "CPILFESL",
+          "label": "Core CPI inflation, YoY",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 2.87,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 2.79
+          },
+          "stale": false
+        },
+        {
+          "id": "UNRATE",
+          "label": "Unemployment rate",
+          "unit": "%",
+          "date": "2026-11-01",
+          "value": 4,
+          "prior": {
+            "date": "2026-10-01",
+            "value": 4.1
+          },
+          "stale": false
+        },
+        {
+          "id": "FEDFUNDS",
+          "label": "Fed funds rate",
+          "unit": "%",
+          "date": "2026-11-01",
+          "value": 3.88,
+          "prior": {
+            "date": "2026-10-01",
+            "value": 3.88
+          },
+          "stale": false
+        },
+        {
+          "id": "DGS2",
+          "label": "2-year Treasury yield",
+          "unit": "%",
+          "date": "2026-12-03",
+          "value": 4.86,
+          "prior": {
+            "date": "2026-12-02",
+            "value": 4.86
+          },
+          "stale": false
+        },
+        {
+          "id": "DGS10",
+          "label": "10-year Treasury yield",
+          "unit": "%",
+          "date": "2026-12-03",
+          "value": 5.08,
+          "prior": {
+            "date": "2026-12-02",
+            "value": 5.07
+          },
+          "stale": false
+        },
+        {
+          "id": "T10Y2Y",
+          "label": "10y minus 2y Treasury spread",
+          "unit": "pp",
+          "date": "2026-12-04",
+          "value": 0.22,
+          "prior": {
+            "date": "2026-12-03",
+            "value": 0.22
+          },
+          "stale": false
+        },
+        {
+          "id": "BAMLH0A0HYM2",
+          "label": "High-yield credit spread",
+          "unit": "pp",
+          "date": "2026-12-03",
+          "value": 3.48,
+          "prior": {
+            "date": "2026-12-02",
+            "value": 3.48
+          },
+          "stale": false
+        },
+        {
+          "id": "GFDEGDQ188S",
+          "label": "Federal debt, % of GDP",
+          "unit": "%",
+          "date": "2026-04-01",
+          "value": 121.19,
+          "prior": {
+            "date": "2026-01-01",
+            "value": 122.44
+          },
+          "stale": false
+        },
+        {
+          "id": "FYFSGDA188S",
+          "label": "Federal surplus/deficit, % of GDP",
+          "unit": "%",
+          "date": "2025-01-01",
+          "value": -5.75,
+          "prior": {
+            "date": "2024-01-01",
+            "value": -6.24
+          },
+          "stale": false
+        }
+      ],
+      "Euro": [
+        {
+          "id": "CLVMNACSCAB1GQEA19",
+          "label": "Euro area real GDP growth, YoY",
+          "unit": "%",
+          "date": "2026-07-01",
+          "value": 1.28,
+          "prior": {
+            "date": "2026-04-01",
+            "value": 1.19
+          },
+          "stale": false
+        },
+        {
+          "id": "CP0000EZ19M086NEST",
+          "label": "Euro area HICP inflation, YoY",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 4.01,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 3.76
+          },
+          "stale": false
+        },
+        {
+          "id": "ECBDFR",
+          "label": "ECB deposit facility rate",
+          "unit": "%",
+          "date": "2026-12-04",
+          "value": 2.5,
+          "prior": {
+            "date": "2026-12-03",
+            "value": 2.5
+          },
+          "stale": false
+        },
+        {
+          "id": "IRLTLT01DEM156N",
+          "label": "Germany 10-year yield",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 3.42,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 3.47
+          },
+          "stale": false
+        },
+        {
+          "id": "IRLTLT01ITM156N",
+          "label": "Italy 10-year yield",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 4.68,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 4.36
+          },
+          "stale": false
+        },
+        {
+          "id": "IRLTLT01FRM156N",
+          "label": "France 10-year yield",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 4.89,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 4.44
+          },
+          "stale": false
+        },
+        {
+          "id": "eurostat:une_rt_m",
+          "label": "Euro area unemployment rate",
+          "unit": "%",
+          "date": "2026-10",
+          "value": 6.6,
+          "prior": {
+            "date": "2026-09",
+            "value": 6.5
+          },
+          "stale": false
+        },
+        {
+          "id": "eurostat:gov_10q_ggdebt",
+          "label": "Euro area government debt, % of GDP",
+          "unit": "%",
+          "date": "2026-Q2",
+          "value": 88.8,
+          "prior": {
+            "date": "2026-Q1",
+            "value": 88.4
+          },
+          "stale": false
+        }
+      ],
+      "Asia": [
+        {
+          "id": "IRLTLT01JPM156N",
+          "label": "Japan 10-year yield",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 2.75,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 3.05
+          },
+          "stale": false
+        },
+        {
+          "id": "IR3TIB01CNM156N",
+          "label": "China 3-month interbank rate",
+          "unit": "%",
+          "date": "2026-09-01",
+          "value": 1.51,
+          "prior": {
+            "date": "2026-08-01",
+            "value": 1.49
+          },
+          "stale": false
+        },
+        {
+          "id": "GGGDTAJPA188N",
+          "label": "Japan government debt, % of GDP (IMF)",
+          "unit": "%",
+          "date": "2023-01-01",
+          "value": 239.97,
+          "prior": null,
+          "stale": true
+        },
+        {
+          "id": "GGGDTACNA188N",
+          "label": "China government debt, % of GDP (IMF)",
+          "unit": "%",
+          "date": "2024-01-01",
+          "value": 88.33,
+          "prior": {
+            "date": "2023-01-01",
+            "value": 82.01
+          },
+          "stale": true
+        }
+      ]
+    },
+    "fearAndGreed": {
+      "score": 40,
+      "rating": "fear",
+      "previousWeek": 29,
+      "previousMonth": 34,
+      "date": "2026-12-04"
+    }
+  },
+  "meta": {
+    "model": "claude-opus-5",
+    "generatedAt": "2026-12-06T15:02:34.218Z",
+    "toolCalls": 19,
+    "usage": {
+      "input_tokens": 22,
+      "cache_creation_input_tokens": 48897,
+      "cache_read_input_tokens": 286217,
+      "output_tokens": 6514
+    },
+    "unavailableSources": []
+  },
+  "audio": {
+    "url": "https://github.com/jaudi/financeplots-portal/releases/download/observer-2026-12-06/the-observer-2026-12-06.mp3",
+    "durationSeconds": 598
+  }
+}
