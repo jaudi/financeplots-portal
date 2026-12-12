@@ -86,6 +86,14 @@
     },
     "articles": [
       {
+        "slug": "confirmation-bias-executives-startups",
+        "title": "El sesgo de confirmación en la cúpula: por qué los directivos pagan por oír lo que ya creen",
+        "date": "Diciembre 2026",
+        "description": "Por qué fundadores y directivos miran siempre la parte del negocio que mejor conocen y se les escapa el resto: lo que enseñó Daniel Kahneman sobre el sesgo de confirmación, el exceso de confianza y la visión desde dentro, por qué los líderes inseguros pagan de más a asesores para que les den la razón, y por qué la humildad y el respeto a otros profesionales son una habilidad.",
+        "tag": "Opinión",
+        "published": "2026-12-12"
+      },
+      {
         "slug": "ai-agents-accounting-finance",
         "title": "Agentes de IA para contabilidad y finanzas: seis niveles, de un buen prompt a un agente que trabaja solo",
         "date": "Noviembre 2026",

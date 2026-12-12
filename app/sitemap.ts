@@ -16,6 +16,7 @@ const BLOG_SLUGS = [
   "china-economy-long-game",
   "claude-artifacts-vs-power-bi",
   "claude-products-guide",
+  "confirmation-bias-executives-startups",
   "control-is-the-whole-game",
   "dcf-valuation-guide",
   "ecb-rate-hike-mistake",

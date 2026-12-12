@@ -86,6 +86,14 @@
     },
     "articles": [
       {
+        "slug": "confirmation-bias-executives-startups",
+        "title": "Confirmation Bias at the Top: Why Executives Pay to Hear What They Already Believe",
+        "date": "December 2026",
+        "description": "Why founders and executives keep looking at the part of the business they know best and miss the rest — what Daniel Kahneman taught about confirmation bias, overconfidence and the inside view, why insecure leaders overpay advisers to agree with them, and why humility and respect for other professionals are a skill.",
+        "tag": "Opinion",
+        "published": "2026-12-12"
+      },
+      {
         "slug": "ai-agents-accounting-finance",
         "title": "AI Agents for Accounting and Finance: Six Levels, From a Good Prompt to an Agent That Runs Itself",
         "date": "November 2026",
