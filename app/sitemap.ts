@@ -29,7 +29,6 @@ const BLOG_SLUGS = [
   "investment-portfolio-analysis",
   "junior-sipp-kids",
   "personal-budget-guide",
-  "peter-lynch-invest-in-what-you-know",
   "powerbi-vs-streamlit",
   "python-for-streamlit",
   "real-assets-balance-sheets-opportunities",

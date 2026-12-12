@@ -158,11 +158,9 @@ export default async function ConfirmationBiasExecutives({ params }: Props) {
             )}
           </p>
           <p>
-            {tr("Companies do it too. ", "Las empresas también lo hacen. ")}
-            <Link href="/blog/peter-lynch-invest-in-what-you-know" className={ext}>Peter Lynch</Link>
             {tr(
-              " had a word for it: diworsification. Flush with cash and confident after succeeding in one business, a company buys others it doesn’t understand, usually at a high price, and spends years regretting it. Lynch built a career on investing in what you know; diworsification is what happens when the confidence of knowing one business is spent on another.",
-              " tenía una palabra para ello: diworsification, algo así como «diempeoración». Con caja de sobra y segura de sí misma tras triunfar en un negocio, una empresa compra otros que no entiende, normalmente caros, y pasa años lamentándolo. Lynch construyó su carrera invirtiendo en lo que conocía; la «diempeoración» es lo que pasa cuando la seguridad de conocer un negocio se gasta en otro."
+              "Companies do it too. Peter Lynch had a word for it: diworsification. Flush with cash and confident after succeeding in one business, a company buys others it doesn’t understand, usually at a high price, and spends years regretting it. Lynch built a career on investing in what you know; diworsification is what happens when the confidence of knowing one business is spent on another.",
+              "Las empresas también lo hacen. Peter Lynch tenía una palabra para ello: diworsification, algo así como «diempeoración». Con caja de sobra y segura de sí misma tras triunfar en un negocio, una empresa compra otros que no entiende, normalmente caros, y pasa años lamentándolo. Lynch construyó su carrera invirtiendo en lo que conocía; la «diempeoración» es lo que pasa cuando la seguridad de conocer un negocio se gasta en otro."
             )}
           </p>
 
