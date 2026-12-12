@@ -157,6 +157,14 @@ export default async function ConfirmationBiasExecutives({ params }: Props) {
               "El problema es que la seguridad viaja y la habilidad no. Los fundadores están especialmente expuestos. La experiencia que construyó el producto es real y les ha traído hasta aquí, así que se convierte en la lente para todo. Pero las startups rara vez mueren de aquello en lo que el fundador es bueno. Mueren de lo que lo rodea: la caja que se acaba antes de la siguiente ronda, un mercado más pequeño que el del plan, un contrato que nadie leyó bien, un fichaje clave que no era el adecuado. Justo las áreas que la historia del fundador deja fuera."
             )}
           </p>
+          <p>
+            {tr("Companies do it too. ", "Las empresas también lo hacen. ")}
+            <Link href="/blog/peter-lynch-invest-in-what-you-know" className={ext}>Peter Lynch</Link>
+            {tr(
+              " had a word for it: diworsification. Flush with cash and confident after succeeding in one business, a company buys others it doesn’t understand, usually at a high price, and spends years regretting it. Lynch built a career on investing in what you know; diworsification is what happens when the confidence of knowing one business is spent on another.",
+              " tenía una palabra para ello: diworsification, algo así como «diempeoración». Con caja de sobra y segura de sí misma tras triunfar en un negocio, una empresa compra otros que no entiende, normalmente caros, y pasa años lamentándolo. Lynch construyó su carrera invirtiendo en lo que conocía; la «diempeoración» es lo que pasa cuando la seguridad de conocer un negocio se gasta en otro."
+            )}
+          </p>
 
           <h2 className={h2}>{tr("The insecure executive pays for agreement", "El directivo inseguro paga para que le den la razón")}</h2>
           <p>
