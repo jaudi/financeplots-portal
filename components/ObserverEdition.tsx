@@ -2,7 +2,48 @@ import { Link } from "@/i18n/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import ObserverSignup from "@/components/ObserverSignup";
-import { MOODS, editionKicker, formatDuration, formatEditionDate, type Edition, type Region } from "@/lib/observer";
+import type { Components } from "react-markdown";
+import {
+  MOODS,
+  editionKicker,
+  formatDuration,
+  formatEditionDate,
+  isStoryFormat,
+  moodShift,
+  type Edition,
+  type Region,
+} from "@/lib/observer";
+
+// News links open the publisher in a new tab; internal links (tools, glossary —
+// "/tools/lending", "/glossary#leverage") stay on the site and follow the locale.
+const markdownLink: Components["a"] = ({ href, children }) =>
+  href?.startsWith("/") ? (
+    <Link href={href} className="text-blue-400 hover:text-blue-300 underline underline-offset-2">
+      {children}
+    </Link>
+  ) : (
+    <a href={href} target="_blank" rel="noopener noreferrer nofollow" className="text-blue-400 hover:text-blue-300 underline underline-offset-2">
+      {children}
+    </a>
+  );
+
+const ARTICLE_MARKDOWN: Components = {
+  h2: ({ children }) => <h2 className="text-2xl font-bold text-white mt-12 mb-4">{children}</h2>,
+  h3: ({ children }) => <h3 className="text-lg font-semibold text-white mt-8 mb-3">{children}</h3>,
+  p: ({ children }) => <p className="text-gray-300 leading-relaxed mb-5">{children}</p>,
+  ul: ({ children }) => <ul className="list-disc pl-6 space-y-2 text-gray-300 mb-5">{children}</ul>,
+  ol: ({ children }) => <ol className="list-decimal pl-6 space-y-2 text-gray-300 mb-5">{children}</ol>,
+  strong: ({ children }) => <strong className="text-white font-semibold">{children}</strong>,
+  a: markdownLink,
+  blockquote: ({ children }) => <blockquote className="border-l-2 border-blue-500 pl-4 italic text-gray-400 mb-5">{children}</blockquote>,
+};
+
+// One short Markdown item inside a card: no paragraph margins.
+const INLINE_MARKDOWN: Components = {
+  p: ({ children }) => <>{children}</>,
+  strong: ({ children }) => <strong className="text-white font-semibold">{children}</strong>,
+  a: markdownLink,
+};
 
 // Neutral palette on purpose: an index falling is news, not a warning sign.
 // Text codes rather than flag emoji: Windows renders flag emoji as bare letters.
@@ -83,6 +124,25 @@ function RegionFigure({ edition, kind, id }: { edition: Edition; kind: "market" 
   );
 }
 
+// Neutral words and arrows, like the stock tools: a move towards risk-off is news, not a warning.
+function MoodChange({ edition }: { edition: Edition }) {
+  const shift = moodShift(edition);
+  if (shift === null || !edition.previousMood) return null;
+  const last = edition.previousMood.label;
+  return (
+    <p className="text-gray-500 text-sm">
+      {shift === 0 ? (
+        <>Same as last week</>
+      ) : (
+        <>
+          <span className="text-[10px] mr-1">{shift > 0 ? "▲" : "▼"}</span>
+          {shift > 0 ? "Towards risk-on" : "Towards risk-off"} from <span className="text-gray-300">{last}</span> last week
+        </>
+      )}
+    </p>
+  );
+}
+
 function MoodMeter({ edition }: { edition: Edition }) {
   const active = MOODS.indexOf(edition.mood.label);
   const fg = edition.data.fearAndGreed;
@@ -101,8 +161,9 @@ function MoodMeter({ edition }: { edition: Edition }) {
         <span>Risk-off</span>
         <span>Risk-on</span>
       </div>
-      <p className="text-white text-2xl font-bold mb-2">{edition.mood.label}</p>
-      <p className="text-gray-400 text-sm leading-relaxed">{edition.mood.explanation}</p>
+      <p className="text-white text-2xl font-bold mb-1">{edition.mood.label}</p>
+      <MoodChange edition={edition} />
+      <p className="text-gray-400 text-sm leading-relaxed mt-2">{edition.mood.explanation}</p>
 
       {fg && (
         <div className="mt-6 pt-5 border-t border-gray-800">
@@ -177,7 +238,125 @@ function MarketTable({ edition }: { edition: Edition }) {
   );
 }
 
+function RegionCards({ edition, className }: { edition: Edition; className: string }) {
+  return (
+    <div className={`grid md:grid-cols-3 gap-4 ${className}`}>
+      {edition.regions.map((r) => (
+        <section key={r.region} className={`bg-[#0d1426] border ${REGION_META[r.region].accent} rounded-2xl p-5`}>
+          <p className="flex items-center gap-2 text-gray-400 text-xs font-semibold mb-2">
+            <span className="text-[10px] font-bold text-blue-300 bg-blue-500/10 border border-blue-500/20 rounded px-1.5 py-0.5">
+              {REGION_META[r.region].code}
+            </span>
+            {REGION_META[r.region].name}
+          </p>
+          <h2 className="text-white font-bold leading-snug mb-2">{r.headline}</h2>
+          <p className="text-gray-400 text-sm leading-relaxed mb-4">{r.summary}</p>
+          <div className="grid grid-cols-2 gap-4 pt-4 border-t border-gray-800">
+            {REGION_FIGURES[r.region].map(([kind, id]) => (
+              <RegionFigure key={id} edition={edition} kind={kind} id={id} />
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  );
+}
+
+function Calendar({ edition }: { edition: Edition }) {
+  if (edition.watchNextWeek.length === 0) return null;
+  return (
+    <section className="mt-12 bg-blue-600/5 border border-blue-700/20 rounded-2xl p-6">
+      <p className="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3">On the calendar next week</p>
+      <ul className="space-y-2">
+        {edition.watchNextWeek.map((w) => (
+          <li key={w} className="flex gap-2 text-gray-300 text-sm">
+            <span className="text-blue-400">→</span>
+            {w}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function Sources({ edition }: { edition: Edition }) {
+  if (edition.sources.length === 0) return null;
+  return (
+    <section className="mt-12">
+      <p className="text-gray-500 text-xs font-bold uppercase tracking-widest mb-3">Sources</p>
+      <ol className="space-y-1.5 text-sm list-decimal pl-5 text-gray-500">
+        {edition.sources.map((s) => (
+          <li key={s.url}>
+            <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="text-gray-400 hover:text-blue-300">
+              {s.title}
+            </a>{" "}
+            <span className="text-gray-600">— {s.publisher}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+function AboutNote({ edition }: { edition: Edition }) {
+  return (
+    <p className="mt-12 pt-6 border-t border-gray-800 text-gray-600 text-xs leading-relaxed">
+      {edition.audio && "The audio version is read by Kokoro, an open-source text-to-speech model. "}
+      The Observer is written by an AI agent ({edition.meta.model}) from public data — FRED, Eurostat,
+      Yahoo Finance, SEC EDGAR filings, CNN Fear &amp; Greed, Reddit and news headlines — and reviewed by Javier Audibert
+      before it is published. Market data is as of {formatEditionDate(edition.date)}. It is general commentary, not
+      investment advice or a recommendation to buy or sell anything.
+    </p>
+  );
+}
+
+function OneMinute({ items }: { items: string[] }) {
+  return (
+    <section className="bg-[#0d1426] border border-gray-800 rounded-2xl p-6">
+      <p className="text-blue-400 text-xs font-bold uppercase tracking-widest mb-4">The week in one minute</p>
+      <ul className="space-y-3">
+        {items.map((item) => (
+          <li key={item} className="flex gap-3 text-gray-200 leading-relaxed">
+            <span className="text-blue-400 shrink-0">→</span>
+            {item}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function StoryExtras({ edition }: { edition: Edition }) {
+  return (
+    <>
+      {edition.forYou && edition.forYou.length > 0 && (
+        <section className="mt-12">
+          <h2 className="text-2xl font-bold text-white mb-4">What it means for you</h2>
+          <div className="space-y-4">
+            {edition.forYou.map((p) => (
+              <p key={p} className="text-gray-300 leading-relaxed border-l-2 border-blue-500/40 pl-4">
+                <ReactMarkdown remarkPlugins={[remarkGfm]} components={INLINE_MARKDOWN}>
+                  {p}
+                </ReactMarkdown>
+              </p>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {edition.numberOfTheWeek && (
+        <section className="mt-12 bg-[#0d1426] border border-blue-700/30 rounded-2xl p-6 md:p-8">
+          <p className="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3">Number of the week</p>
+          <p className="text-white text-5xl font-extrabold tabular-nums tracking-tight mb-3">{edition.numberOfTheWeek.figure}</p>
+          <p className="text-gray-300 leading-relaxed">{edition.numberOfTheWeek.caption}</p>
+        </section>
+      )}
+    </>
+  );
+}
+
 export default function ObserverEdition({ edition }: { edition: Edition }) {
+  const story = isStoryFormat(edition);
   return (
     <article className="max-w-5xl mx-auto">
       <Link href="/observer" className="text-blue-400 text-sm hover:text-blue-300 transition mb-8 inline-block">
@@ -190,6 +369,12 @@ export default function ObserverEdition({ edition }: { edition: Edition }) {
         </p>
         <h1 className="text-4xl md:text-5xl font-extrabold leading-tight tracking-tight mb-4">{edition.title}</h1>
         <p className="text-gray-400 text-lg leading-relaxed">{edition.dek}</p>
+        <p className="text-gray-500 text-sm mt-4">
+          Written with Claude, reviewed by{" "}
+          <Link href="/about" className="text-gray-300 hover:text-blue-300 underline underline-offset-2">
+            Javier Audibert
+          </Link>
+        </p>
 
         {edition.audio && (
           <div className="mt-6 bg-[#0d1426] border border-gray-800 rounded-2xl p-4">
@@ -204,96 +389,74 @@ export default function ObserverEdition({ edition }: { edition: Edition }) {
         )}
       </header>
 
-      {/* Region cards */}
-      <div className="grid md:grid-cols-3 gap-4 mb-4">
-        {edition.regions.map((r) => (
-          <section key={r.region} className={`bg-[#0d1426] border ${REGION_META[r.region].accent} rounded-2xl p-5`}>
-            <p className="flex items-center gap-2 text-gray-400 text-xs font-semibold mb-2">
-              <span className="text-[10px] font-bold text-blue-300 bg-blue-500/10 border border-blue-500/20 rounded px-1.5 py-0.5">
-                {REGION_META[r.region].code}
-              </span>
-              {REGION_META[r.region].name}
-            </p>
-            <h2 className="text-white font-bold leading-snug mb-2">{r.headline}</h2>
-            <p className="text-gray-400 text-sm leading-relaxed mb-4">{r.summary}</p>
-            <div className="grid grid-cols-2 gap-4 pt-4 border-t border-gray-800">
-              {REGION_FIGURES[r.region].map(([kind, id]) => (
-                <RegionFigure key={id} edition={edition} kind={kind} id={id} />
-              ))}
-            </div>
-          </section>
-        ))}
-      </div>
+      {story ? (
+        <>
+          <div className="grid md:grid-cols-2 gap-4 mb-6">
+            <MoodMeter edition={edition} />
+            <OneMinute items={edition.oneMinute!} />
+          </div>
+          <ObserverSignup id="subscribe" className="mb-14" />
 
-      <div className="grid md:grid-cols-2 gap-4 mb-14">
-        <MoodMeter edition={edition} />
-        <MarketTable edition={edition} />
-      </div>
+          <div className="max-w-3xl">
+            <ReactMarkdown remarkPlugins={[remarkGfm]} components={ARTICLE_MARKDOWN}>
+              {edition.body}
+            </ReactMarkdown>
+            <StoryExtras edition={edition} />
+          </div>
 
-      {/* Article */}
-      <div className="max-w-3xl">
-        <ReactMarkdown
-          remarkPlugins={[remarkGfm]}
-          components={{
-            h2: ({ children }) => <h2 className="text-2xl font-bold text-white mt-12 mb-4">{children}</h2>,
-            h3: ({ children }) => <h3 className="text-lg font-semibold text-white mt-8 mb-3">{children}</h3>,
-            p: ({ children }) => <p className="text-gray-300 leading-relaxed mb-5">{children}</p>,
-            ul: ({ children }) => <ul className="list-disc pl-6 space-y-2 text-gray-300 mb-5">{children}</ul>,
-            ol: ({ children }) => <ol className="list-decimal pl-6 space-y-2 text-gray-300 mb-5">{children}</ol>,
-            strong: ({ children }) => <strong className="text-white font-semibold">{children}</strong>,
-            a: ({ href, children }) => (
-              <a href={href} target="_blank" rel="noopener noreferrer nofollow" className="text-blue-400 hover:text-blue-300 underline underline-offset-2">
-                {children}
-              </a>
-            ),
-            blockquote: ({ children }) => (
-              <blockquote className="border-l-2 border-blue-500 pl-4 italic text-gray-400 mb-5">{children}</blockquote>
-            ),
-          }}
-        >
-          {edition.body}
-        </ReactMarkdown>
+          <h2 className="text-2xl font-bold text-white mt-14 mb-4">Around the world</h2>
+          <RegionCards edition={edition} className="mb-4" />
 
-        {edition.watchNextWeek.length > 0 && (
-          <section className="mt-12 bg-blue-600/5 border border-blue-700/20 rounded-2xl p-6">
-            <p className="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3">On the calendar next week</p>
-            <ul className="space-y-2">
-              {edition.watchNextWeek.map((w) => (
-                <li key={w} className="flex gap-2 text-gray-300 text-sm">
-                  <span className="text-blue-400">→</span>
-                  {w}
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
+          <div className="max-w-3xl">
+            {edition.alsoThisWeek && edition.alsoThisWeek.length > 0 && (
+              <section className="mt-12">
+                <h2 className="text-2xl font-bold text-white mb-4">Also this week</h2>
+                <ul className="space-y-3">
+                  {edition.alsoThisWeek.map((item) => (
+                    <li key={item} className="flex gap-3 text-gray-300 leading-relaxed">
+                      <span className="text-blue-400 shrink-0">•</span>
+                      <span>
+                        <ReactMarkdown remarkPlugins={[remarkGfm]} components={INLINE_MARKDOWN}>
+                          {item}
+                        </ReactMarkdown>
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            <Calendar edition={edition} />
+          </div>
 
-        <ObserverSignup id="subscribe" className="mt-12" />
+          <div className="mt-12">
+            <MarketTable edition={edition} />
+          </div>
 
-        {edition.sources.length > 0 && (
-          <section className="mt-12">
-            <p className="text-gray-500 text-xs font-bold uppercase tracking-widest mb-3">Sources</p>
-            <ol className="space-y-1.5 text-sm list-decimal pl-5 text-gray-500">
-              {edition.sources.map((s) => (
-                <li key={s.url}>
-                  <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="text-gray-400 hover:text-blue-300">
-                    {s.title}
-                  </a>{" "}
-                  <span className="text-gray-600">— {s.publisher}</span>
-                </li>
-              ))}
-            </ol>
-          </section>
-        )}
+          <div className="max-w-3xl">
+            <Sources edition={edition} />
+            <AboutNote edition={edition} />
+          </div>
+        </>
+      ) : (
+        <>
+          <RegionCards edition={edition} className="mb-4" />
 
-        <p className="mt-12 pt-6 border-t border-gray-800 text-gray-600 text-xs leading-relaxed">
-          {edition.audio && "The audio version is read by Kokoro, an open-source text-to-speech model. "}
-          The Observer is written by an AI agent ({edition.meta.model}) from public data — FRED, Eurostat,
-          Yahoo Finance, SEC EDGAR filings, CNN Fear &amp; Greed, Reddit and news headlines — and reviewed before it is published.
-          Market data is as of {formatEditionDate(edition.date)}. It is general commentary, not investment advice
-          or a recommendation to buy or sell anything.
-        </p>
-      </div>
+          <div className="grid md:grid-cols-2 gap-4 mb-14">
+            <MoodMeter edition={edition} />
+            <MarketTable edition={edition} />
+          </div>
+
+          <div className="max-w-3xl">
+            <ReactMarkdown remarkPlugins={[remarkGfm]} components={ARTICLE_MARKDOWN}>
+              {edition.body}
+            </ReactMarkdown>
+            <Calendar edition={edition} />
+            <ObserverSignup id="subscribe" className="mt-12" />
+            <Sources edition={edition} />
+            <AboutNote edition={edition} />
+          </div>
+        </>
+      )}
     </article>
   );
 }

@@ -15,6 +15,7 @@ import en from "@/messages/en.json";
 import es from "@/messages/es.json";
 import type { Edition } from "@/lib/observer";
 
+const REGION_HEADLINE = (e: Edition) => e.regions[0].headline;
 const KEY = "test-key";
 const NOW = Date.UTC(2026, 10, 2, 12);
 
@@ -111,8 +112,10 @@ describe("edition email", () => {
   });
 
   it("escapes what the agent wrote", () => {
+    // The earlier format, where region headlines reach the email.
     const hostile = {
       ...edition,
+      oneMinute: undefined,
       title: `<script>alert(1)</script>`,
       regions: edition.regions.map((r) => ({ ...r, headline: `A & B "quoted"` })),
     };
@@ -155,6 +158,41 @@ describe("edition email", () => {
       Object.fromEntries((m.blog.articles as { slug: string; published?: string }[]).filter((a) => a.published).map((a) => [a.slug, a.published]));
     expect(dated(es as typeof en)).toEqual(dated(en));
     for (const d of Object.values(dated(en))) expect(d).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+
+  describe("story format", () => {
+    const story: Edition = {
+      ...edition,
+      mood: { label: "Nervous", explanation: "The VIX eased." },
+      previousMood: { label: "Risk-off", date: "2026-12-06", fearAndGreed: 29 },
+      oneMinute: ["US payrolls fell by 6,000.", "The ECB signalled a hike.", "The yen passed 160."],
+      numberOfTheWeek: { figure: "−6,000", caption: "US jobs lost in November, against 90,000 expected." },
+      forYou: ["Mortgage rates start from the [10-year yield](/tools/lending)."],
+      body: "So the US [lost jobs](https://example.com/a) in November.\n\n## Why is the Fed hiking?\n\nBecause inflation.",
+    };
+    const mail = editionEmail(story);
+
+    it("leads with the mood change, the week in one minute and the number of the week", () => {
+      expect(mail.html).toContain("The week in one minute");
+      expect(mail.html).toContain("▲ Towards risk-on from Risk-off last week");
+      expect(mail.html).toContain("−6,000");
+      expect(mail.text).toContain("- The yen passed 160.");
+      expect(mail.previewText).toBe("US payrolls fell by 6,000.");
+    });
+
+    it("carries the story's opening as plain text and leaves the rest on the page", () => {
+      expect(mail.html).toContain("So the US lost jobs in November.");
+      expect(mail.html).not.toContain("example.com/a");
+      expect(mail.html).not.toContain("Why is the Fed hiking?");
+      expect(mail.html).toContain("Read the full story");
+      expect(mail.html).not.toContain("10-year yield");
+      expect(mail.html).not.toContain(REGION_HEADLINE(edition));
+    });
+
+    it("still says it is not investment advice", () => {
+      expect(mail.html).toMatch(/not investment advice/);
+      expect(mail.text).toMatch(/not investment advice/);
+    });
   });
 
   it("reads dates as calendar dates", () => {

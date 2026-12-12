@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ObserverEdition from "@/components/ObserverEdition";
-import { getEdition, listEditions } from "@/lib/observer";
+import { editionSearchTitle, getEdition, listEditions } from "@/lib/observer";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -19,8 +19,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const edition = getEdition(slug);
   if (!edition) return {};
   const url = `https://www.financeplots.com/observer/${slug}`;
+  // Story-format editions name the week's events and date for search; the H1 and
+  // share cards keep the editorial headline. `absolute` skips "| FinancePlots".
+  const searchTitle = editionSearchTitle(edition);
   return {
-    title: `${edition.title} — The Observer`,
+    title: searchTitle ? { absolute: searchTitle } : `${edition.title} — The Observer`,
     description: edition.dek,
     // Editions are English-only; the /es route renders the same page.
     alternates: { canonical: url },
@@ -55,7 +58,8 @@ export default async function ObserverEditionPage({ params }: Props) {
     datePublished: edition.date,
     url: `https://www.financeplots.com/observer/${slug}`,
     image: "https://www.financeplots.com/og-image.png",
-    author: { "@type": "Organization", name: "FinancePlots" },
+    // Written by an AI agent and reviewed by Javier before publication, as the page says.
+    author: { "@type": "Person", name: "Javier Audibert", url: "https://www.financeplots.com/about" },
     publisher: {
       "@type": "Organization",
       name: "FinancePlots",

@@ -44,6 +44,7 @@ const SPOKEN = [
   [/\bVIX\b/g, "the VIX"],
   [/the the VIX/gi, "the VIX"],
   [/\bAI\b/g, "A I"],
+  [/(^|[\s(])[−-](?=\d)/g, "$1minus "], // "−6,000", the number of the week
   [/(\d),(\d{3})/g, "$1$2"], // 7,551 → 7551 so digits are read as one number
   [/—|–/g, ", "],
   [/&/g, " and "],
@@ -59,10 +60,26 @@ function toSpeech(markdown) {
 }
 
 // Paragraphs, with headings kept as their own short paragraph so they get a pause.
+// Story-format editions (from 13 December 2026) are read in the page's order:
+// the week in one minute, the mood, the story, then what it means for you.
+const story = Array.isArray(edition.oneMinute) && edition.oneMinute.length > 0;
+const endWithStop = (s) => (/[.!?]$/.test(s.trim()) ? s.trim() : `${s.trim()}.`);
 const sections = [
   `The Observer. ${edition.title}.`,
   edition.dek,
+  ...(story
+    ? [
+        "The week in one minute",
+        ...edition.oneMinute.map(endWithStop),
+        `The market mood this week: ${edition.mood.label}. ${edition.mood.explanation}`,
+      ]
+    : []),
   ...edition.body.split(/\n\s*\n/),
+  ...(story && edition.forYou?.length ? ["What it means for you", ...edition.forYou] : []),
+  story && edition.numberOfTheWeek
+    ? `The number of the week: ${edition.numberOfTheWeek.figure}. ${endWithStop(edition.numberOfTheWeek.caption)}`
+    : "",
+  ...(story && edition.alsoThisWeek?.length ? ["Also this week", ...edition.alsoThisWeek.map(endWithStop)] : []),
   edition.watchNextWeek?.length ? `On the calendar next week: ${edition.watchNextWeek.join(". ")}.` : "",
   "This edition of The Observer was written by an A I agent from public data and news, and reviewed before publication. It is general commentary, not investment advice.",
 ]

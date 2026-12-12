@@ -49,6 +49,48 @@ export interface Edition {
   /** Kokoro read-aloud MP3, hosted as a GitHub Release asset. Absent if audio failed that week. */
   audio?: { url: string; durationSeconds: number };
   meta: { model: string; generatedAt: string };
+
+  // ── Story format, weekly editions from 13 December 2026 ──
+  // All optional: earlier editions (and special editions) have none of them and
+  // render as before. `body` is then one story under question headings, not
+  // nine sections by region.
+  /** Three short sentences: the week for someone who reads nothing else. Plain text. */
+  oneMinute?: string[];
+  /** Two or three short Markdown paragraphs on what the week does to readers' costs and pay. May hold internal links. */
+  forYou?: string[];
+  numberOfTheWeek?: { figure: string; caption: string };
+  /** Up to three one-sentence Markdown items outside the big story. */
+  alsoThisWeek?: string[];
+  /** Named events for the <title>, e.g. "Fed hike, US jobs fall, yen past 160". The page adds the date and brand. */
+  searchTitle?: string;
+  /** The mood of the previous weekly edition, written in when this one was generated. */
+  previousMood?: { label: MoodLabel; date: string; fearAndGreed: number | null };
+}
+
+/** An edition written in the story format (one story, "the week in one minute", "what it means for you"). */
+export function isStoryFormat(edition: Edition): boolean {
+  return Boolean(edition.oneMinute?.length);
+}
+
+/** "Week of 6 Dec 2026: Fed hike, US jobs fall | The Observer" — the search-result title; null for editions without one. */
+export function editionSearchTitle(edition: Pick<Edition, "date" | "searchTitle" | "special">): string | null {
+  if (!edition.searchTitle || edition.special) return null;
+  const date = new Date(`${edition.date}T12:00:00Z`).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+  return `Week of ${date}: ${edition.searchTitle} | The Observer`;
+}
+
+/** How this week's mood sits against last week's: -1 towards risk-off, 0 the same, 1 towards risk-on. */
+export function moodShift(edition: Pick<Edition, "mood" | "previousMood">): -1 | 0 | 1 | null {
+  if (!edition.previousMood) return null;
+  const now = MOODS.indexOf(edition.mood.label);
+  const before = MOODS.indexOf(edition.previousMood.label);
+  if (now < 0 || before < 0) return null;
+  return now === before ? 0 : now > before ? 1 : -1;
 }
 
 export function formatDuration(seconds: number): string {
