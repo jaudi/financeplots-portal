@@ -1,0 +1,762 @@
+{
+  "slug": "2026-12-13",
+  "date": "2026-12-13",
+  "title": "The Fed hiked into falling inflation, and markets stopped arguing",
+  "dek": "US inflation eased to 3.7% in November, the Fed raised rates anyway and pencilled in two more for 2027, and shares fell almost everywhere.",
+  "mood": {
+    "label": "Risk-off",
+    "explanation": "The VIX closed Friday at 23.25, up from 21.67 a week ago, and CNN's Fear & Greed index fell to 24 — extreme fear — from 40 last week. Reddit chatter thinned out sharply across the big AI names while mentions of short-dated Treasury and broad index funds crept up, a step beyond last week's merely nervous tone."
+  },
+  "regions": [
+    {
+      "region": "US",
+      "headline": "Rates to 4%-4.25% as banks slide and AI credit cracks",
+      "summary": "The Fed raised by a quarter point and projected two more hikes in 2027, even as November CPI eased to 3.7% and unemployment slipped to 4.0%. Shares fell hard, with the S&P 500 down 3.2% on the week and large bank stocks entering a bear market. Thirty-year mortgage rates sat at 7.23% on 10 December."
+    },
+    {
+      "region": "Euro",
+      "headline": "A hiking ECB and a split Bank of England, both deciding 17 December",
+      "summary": "Euro-area inflation was 4.0% in October and Bundesbank president Nagel said another increase may be needed, with the ECB expected to move on 17 December. The Bank of England decides the same day, and economists are split between a hold at 4.00% and a rise. The Euro Stoxx 50 fell 2.0% and the FTSE 100 1.7%."
+    },
+    {
+      "region": "Asia",
+      "headline": "India hikes 50bp to 6%, Japan's turn comes next week",
+      "summary": "India's central bank raised its repo rate by half a point to 6% after inflation topped its target band, and the Bank of Japan is expected to tighten at this week's meeting. The yen stayed near 161.6 per dollar despite intervention warnings from Tokyo. The Nikkei fell 4.0%, while Shanghai and the Sensex edged higher."
+    }
+  ],
+  "watchNextWeek": [
+    "European Central Bank rate decision, Thursday 17 December",
+    "Bank of England rate decision, Thursday 17 December",
+    "Bank of Japan policy meeting and the yen's reaction",
+    "US producer prices and retail sales",
+    "Rate decisions in the Philippines, Indonesia and Taiwan",
+    "G20 summit in Miami"
+  ],
+  "searchTitle": "Fed hike to 4.25%, US CPI 3.7%, oil slides",
+  "oneMinute": [
+    "The Federal Reserve raised its target range to 4%-4.25% on Wednesday and signalled two more increases in 2027.",
+    "US consumer price inflation eased to 3.7% in November as petrol prices fell, but core inflation stayed near 2.9%.",
+    "Shares fell worldwide on rate and AI-funding worries, with the S&P 500 down 3.2% on the week."
+  ],
+  "forYou": [
+    "Mortgage pricing follows expectations, not just today's policy rate. The Fed signalling two more hikes keeps longer-term borrowing costs sticky: US 30-year fixed deals were 7.23% on 10 December. If you are remortgaging in 2027, that is the starting point lenders work from — our [loan calculator](/tools/lending) shows what a quarter point does to a payment.",
+    "Fuel is the one bill moving your way. Brent fell 9.4% in a week to about $83, its lowest settle since August, and cheaper petrol is exactly what dragged US headline inflation down to 3.7% in November. Forecourt and freight costs lag crude by weeks, so the relief lands slowly.",
+    "For a business, the week's real signal was credit. High-yield spreads widened to 3.76 points as lenders backed away from AI-related borrowing, and that caution spreads to ordinary corporate refinancing and overdraft pricing. Tracking rates alongside inflation is easier on the [US macro dashboard](/tools/macro-dashboard)."
+  ],
+  "numberOfTheWeek": {
+    "figure": "4%-4.25%",
+    "caption": "The Fed's new target range after Wednesday's hike, its second of 2026, with two more projected for 2027."
+  },
+  "alsoThisWeek": [
+    "Canada signed a trade deal with India as Prime Minister Carney looks for alternatives to US ties, [NBC reported](https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5).",
+    "Utility Dive reported that most data centres planned in Texas have no end-use customer under contract, a detail feeding the week's AI funding doubts.",
+    "US banks are lobbying against a proposed cap on credit card interest rates as Washington weighs a crackdown, [AP reported](https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3VGS05yQ2dXZVkxQUpibU52Rm16cVBYWkhkbzNyRjRIUWdORklaeUpaQm5HTUNoUzhvU2pWanI4VWY4TUJHbTZKcnF2M0FxLUpNY0UwN2I2S19YTkxuNWotUk9mNVc1M3BZMTYwS2hyMVJWSTVqZzlWMktFbHBEblc2Q0x2M2JFMzhIRkZxV0gzeTVfTGE5SUE3RHRuV3dpSzZMRDl2OA?oc=5)."
+  ],
+  "previousMood": {
+    "label": "Nervous",
+    "date": "2026-12-06",
+    "fearAndGreed": 40
+  },
+  "body": "Inflation came down in November. The Fed raised rates the next day anyway, and told everyone to expect two more increases in 2027. Within hours the Dow had its worst day in five weeks, eight of America's biggest banks slipped into a bear market, and the fear gauge dropped to its lowest reading since the autumn. The week's lesson was blunt: the tightening cycle that markets had quietly written off is still running.\n\n## Why did the Fed raise rates when inflation just fell to 3.7%?\n\nBecause the fall was almost entirely petrol. Headline CPI eased to 3.7% in November from 4.1% in October, [helped by cheaper fuel](https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5), but core inflation — stripping out food and energy — edged up to 2.93%, still above the 2% target. Chair Kevin Warsh said plainly that inflation is too high.\n\nThe committee moved its target range to 4%-4.25%, the second increase of 2026, and its projections now point to [two more hikes next year](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOem1mT0dlejFJQVFLM1BscFRQXzhPdm9aQ1d4eGU5Rng3RUhOUEVpS3JhRVBpOWprWVFqSGllWlVzNXUxR0VuWTJGMTBZcG50M1FDaHd1RnZkcXN1TExHVG1BWkRYdVJoY2NhOVFTbW80Q01BSk9EMXNHdVhzRWJzazNsd0JrMDIycVphQlc5NzNkTnhGbE9RU2dWQmNXdXE5SF9yRDhWQko?oc=5). Unemployment at 4.0% gave it room. President Trump, who had called for a \"giant\" cut, accused the Fed of trying to kill the economy; Warsh said the White House emails went to his colleagues, not to him.\n\n## What frightened markets more, the Fed or AI debt?\n\nThe two arrived together, which is why the selling was broad. Thursday's drop of around 3% on Wall Street came as investors worked out that the companies building data centres are borrowing enormous sums into a market where [lenders are suddenly asking harder questions](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5).\n\nHigher-for-longer rates make that borrowing dearer and slower to arrange. High-yield spreads — the extra interest riskier companies pay over the government — widened to 3.76 points by Wednesday. Bank shares were hit hardest, which is a signal worth watching: banks fall when the market doubts credit, not just technology. The S&P 500 ended the week down 3.2%, the Nikkei 4.0%, the Russell 2000 4.6%.\n\n## Is every central bank tightening now?\n\nNearly. India's Reserve Bank raised its repo rate by half a point to 6% after inflation broke above the top of its target band, New Zealand went to 3.0%, and the ECB, the Bank of England and the Bank of Japan all meet on or around 17 December with [increases widely expected](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5). Bundesbank president Joachim Nagel said another European hike may be needed.\n\nEuro-area inflation was 4.0% in October, well above the US rate. This is the first time since the early 2020s that the rich world has been raising rates in unison.\n\n## So why is oil falling while Hormuz is mined?\n\nSupply. Brent dropped 9.4% on the week to about $83, its lowest settle since August, on expectations that Middle East crude will flow more freely — even as Iran said three tankers struck [mines in the Strait of Hormuz](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5).\n\nThat slide is the one disinflationary force in the picture, and it is why November's CPI looked kind. Core inflation says the rest of the job is not done.\n\nCheaper fuel at the pump, dearer money everywhere else: that is the trade this week set up for your household budget and your firm's next refinancing.",
+  "sources": [
+    {
+      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+    },
+    {
+      "title": "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
+      "publisher": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5"
+    },
+    {
+      "title": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts - CBS News",
+      "publisher": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkEzV2hPSGdoTW8wcm81QVB0ejBBMmsya21FQ2lfQXBYZ3RMZ2xSbWdCQjVlNFNYRGZLbzVRVEdIMnVaU05zNUpKcnd0ZFdiSkg1dkhHVGttdXl3TUkxYmM0ZWFIc2FncjhRLUxrN0RFMEQ0S2YzYVBQbnJmQWxZRWczdFFVcGtJT0hn?oc=5"
+    },
+    {
+      "title": "Fed Raises Rates to 4%-4.25% as Inflation Remains Elevated - ABF Journal",
+      "publisher": "ABF Journal",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPakU5Wk5jWWl5d2VfVlpaSzZheEVFQ3ZIMlE4SDF1T3c4blR5TWY5VUpscTRsS3B1Q1hOc1NCX1padm1uOWpNZGhSMS1hRUoteUtoUk13YjVPRkdLQl95UDZsSG1jcGprcjZqUWVXWS1QQnVSNEFUbnNDUmxBOXVfSU05N2VTSGdkTTBnZw?oc=5"
+    },
+    {
+      "title": "Fed Raises Rates, Projects Two Additional Hikes in 2027 - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOem1mT0dlejFJQVFLM1BscFRQXzhPdm9aQ1d4eGU5Rng3RUhOUEVpS3JhRVBpOWprWVFqSGllWlVzNXUxR0VuWTJGMTBZcG50M1FDaHd1RnZkcXN1TExHVG1BWkRYdVJoY2NhOVFTbW80Q01BSk9EMXNHdVhzRWJzazNsd0JrMDIycVphQlc5NzNkTnhGbE9RU2dWQmNXdXE5SF9yRDhWQko?oc=5"
+    },
+    {
+      "title": "Fed Chair Warsh says he didn’t get Trump email, but his colleagues did - WXLV",
+      "publisher": "WXLV",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcTcwamFwTWc0OWY1VmNOc0JMbjZFeDU4dlVVZE5CMEVQVnI3ZGl0V0x4N296UWpHeVh1WDg4WUNwaVFKWHJJUHhPNjdaak43TGl1S09rdmxwSkhMZVZkWGZBaW11VV9sRzlVd2dJYWdQNHpfYlBmajBLRVBDUVVoX1pPem1jOXE0TUNrVzkxdlJfbUhsMGk1ZWlCWDVsb2ZwTVVVa3lvRWZPdU5lOFkwM3Buc3RoSFZEdkY0eW5xa1pBM3ppWndv?oc=5"
+    },
+    {
+      "title": "Trump Accuses Fed of Trying to ‘Kill’ U.S. Economy After Rate Hike - Newsweek",
+      "publisher": "Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjlNTmRtZkcyNnpUNzdWVHN0cUdZUXZjMlNRLXQtaWE1TVdTRGx2RUljUnI4d1NSNUtIVGNZaGQzVVYwMGVLVElfTWM5V2RWU2lpUU1vOW9uWmZPZ0xPMFhxQUE2MWltNlBnbzhBcHhyRm91MWYwMWNUTTBRU0NKT2lFZHlIaElqR1JEdXlQcw?oc=5"
+    },
+    {
+      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
+      "publisher": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5"
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7% - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92THdnQWZqbTVEUE9wVl9nUXJZLVpiNXZ5dnJMenhySjZRYmxnQ0JBRm0yREpLYXlBcWJablU5MmR6dmZ0RFRKU1R0VlZhd2dNWXBQVmRMMm9GVHlhMEx2dWNuMkJTX1J4LXJqckM2TGRkRnFYODZuTENOONIBgAFBVV95cUxPeUxHM1AyWUh0NGFWSlNPYjhjOF91cnM5andNM1l1SnRYWDJ3dy1QVzVncFFtT3ktVDdxXy1FcmpYQ3dERjNjLUJKRDFaeUJac09Eb1FsdXhkMHlDTWljZ2dCMllKcmw3RFhQZlhjcWNmbXRGbEE3Q3R1YXBPbkRKRQ?oc=5"
+    },
+    {
+      "title": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5"
+    },
+    {
+      "title": "VIEW Soft inflation report does little to reduce inflation concerns - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS1peW93emF5NlBsc2kxbTdOZWQ2djVnSlZpcHZ1QzJuZUNxcVNkQUFKUTR4bWpSS0p1bW9VdlNOc0RSelZhTUdwd2ZiSWVaQlhaeG1xN2xBTlZLaURWSW5JMnFFcTUxN1RxcTBwRjRDQndhbk9nd1pVMjdRbWIwWk5qMi1pX2FEMmhrT09GOWdDS0haellWcUc5SFpleC1PbEVVOVBZZFBuekRZNmhMbg?oc=5"
+    },
+    {
+      "title": "AI debt binge is starting to rattle credit markets - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5"
+    },
+    {
+      "title": "The debt market is slamming the brakes on the AI trade - Business Insider",
+      "publisher": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0h3dUpVakh2Qlp4OGVWQi1mSElqS1Uyc3cycVJ1WVJvV1I0ZkN5YmdUbE1EMGxtNThJY1ZOVF91aWNDaml1VTZCdjVhd3Jzb2tUTkZoVE93MDhJaXdzMEo4N1oxZFA5TWhwNkFCZm5DcW11Y1VqRTduazFxTnhfX0JTTWV3bmp2aFFN?oc=5"
+    },
+    {
+      "title": "Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. - Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdXlLTWJndFVSVm1UMTl5em1LeEpxQ0dpZWFSeFVqcVI2SlJFYUJ5bmR6b0FmSGNucURuWnExRDg4MnpRQXdQcnNwa3BXV05nOW5qaXRXamZWVVdOc1JRdzVNWWtUdTlEcUdfZ2lhUUh3VGZLQnpfMXQ3MXIzLXoyVWNNTGZBbGdadVBVUWh1R3BkUDRJTWYwSkNkRlNfVVRfLU92bXBObVhRQkhDcGoxb1FXOHliTFdLcEVKRTF5Y3MyQnBBV2c4b1Y0ajZNVG8?oc=5"
+    },
+    {
+      "title": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5"
+    },
+    {
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXp2MWVhTTI1U1JBbFFpc05tUEpxSFRiQmd0VTBSXzB2R3gxZm5WN0dBeV9Pd3hkcUdsVXlCcjk0SXlXWXdrdTVac3JxNDV0V1BQMHVPYVBSTFpPR2k0VUgxVmtEMklaR2xXbUEwRXBMTE5NMHdWdXJKLTJOZWtLVzA5dlJkX1lzWFlraGhhNVNkbGFkS2lN?oc=5"
+    },
+    {
+      "title": "Stocks sell off with AI shares, bonds get safe-haven bid - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5"
+    },
+    {
+      "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5"
+    },
+    {
+      "title": "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026 - www.tmgm.com",
+      "publisher": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVFzWVNUSzlqbzhRNWo2R0ZNSm0yR3dUbGdzYXNkWmZIQk9vVTJjSElZM251cGhnOVdkVms2b2RHSGNGaVlZVFg5U1djaDBIV0RjWjFyUUp2bVczRHVqRzhTV3o3Y0RsMFM2Ni01cG9ZWW5VZXFwT1pCVDVlcmZPaA?oc=5"
+    },
+    {
+      "title": "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQREd4SGhUZXEzaWRiLU1ZX0lpRUx1NGF1aUlDVGU1YkhjMDdtVE1WUjluMEFCWmdtaDg5ckFCWHFGMmVlRmVoakJIZ2NCVW1XTGZTeE9rNEVQamJDR1FHaHM2SHl6Qkx0dXJHSldUVGdHeFhRMHRZTC1yUlR5aDVSa3ZsaGV6cktLeXFhNnF4bW9JNENsUkZyR3Zpa3ZPcS1maGJOMF8zMA?oc=5"
+    },
+    {
+      "title": "ECB Decision 17 December 2026 Preview: An Expected Hike to 2.75% at One of Lagarde's Last Meetings - Admirals",
+      "publisher": "Admirals",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUi04NWxaWGZWdVVRR2x6VGlzMWxFNzNqX2Ntc1p4T2s0QUEyTGNnOGFSSElpYVM3NWViZDVONGk1RVJaNVNZZGRFd0JnaWFNQmNHRUJVRG5NN1FxWHdBaVhRWnd5dkxaVUhrSTdfalZRbDdSaFhxS3VjZndDR05FbW9uelNSeFRTSnB2VUhsUWtxNTQzaGZnMEVta1dMZWlDX20wSWZMWQ?oc=5"
+    },
+    {
+      "title": "India’s RBI doubles down with 50bp hike to 6% as inflation breaks through the top of its target band - Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbDBtM0NvOV9XRGxZN2VDazVvLUI4ak5tR2x3QVBGWThRYlgtTDdRT0U5SHRSMTk4YmNvdnZlaURKZVRsbzN2YnhkQ052LUlzS0JlZDhaOEJENkNfMzZMc0FnZFNwVTJveGxyX3g3eWhTdXFISUgwWkt2STAzMjB1MHYwdTRLUFBNZFpBYXVmZXVaN0hJMFBR?oc=5"
+    },
+    {
+      "title": "RBI Hikes Repo Rate by 50 Bps to 6% in December 2026 Amid Rising Inflation - SCC Online",
+      "publisher": "SCC Online",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTzlXSWJCY2owZE9rU0Fwbmo3LTQyVi1EZnFJV3MtTG9aQmxELXNqUEFDRWszMHRLcGNDa0l5aXQyV2ZkWU9MN2lpdjVKTW5wQVM1MXlqbURjT1JWS2tfRlNHTExlby03OEhoNU54WEVBaWJWdXlYV0lzZEIwYVNhQlVkS21feEwtSFd6NnhfRUc4VG8?oc=5"
+    },
+    {
+      "title": "Daily Financial Breakfast 9 December 2026: Nagel Says ECB May Need Another Hike While RBNZ Raises Rate to 3.0% - www.tmgm.com",
+      "publisher": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xeExSVG8wSHZtRU9aS2ZRdnFRWFM2VlJGbnlMNU81WjF0Ny1TTkNhMkxUZEJLOHRxRjlaNl9LNXJ2ZXVDa3Z4TGlfS3duTzB5Sy0tMUdkN0xkQnVEa1VKZFF6ZU5zVzQ4czlCTVFYX3pmeVdYODQ1UlRMdnA?oc=5"
+    },
+    {
+      "title": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5"
+    },
+    {
+      "title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczVPWW1zak91VE9zQmtJZDdIbHZ0RnUyVl9ZRHZPVHNpbnQzZEl1T1BueWZYQUdydElVaUlLZmx6SG1YakhrZGw3NGlDalBrSU5lMEI0VTh2dDlybnY1bGVBRFQ2cnhKZmlRcHhlc0NWQjluV1lhSDdfRTFtdHRyTjBBZ1FTVE45RTZmcWtpQm9RZVFyZEFTa2d3SDN2bHFwZFQtWl96SmtaWFU5OUp3?oc=5"
+    },
+    {
+      "title": "Oil Price Today: Brent $84.77, Lowest Settle Since August - FinanceFeeds",
+      "publisher": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSng5dWh3QWZXWnBEOHAwQUJqd0ZXU2pwZGxtZGdzY3ltV0lZV1QtcDI5R1QweDNxWW9zMkJpX3FqU3JsQk5VLUZpMlNJQ2laVDlDR2V2MGxEUWw1WnVOV2Z6N1JLbURxZlJXQXdSYUZZc2tRTGVmUFhuejFSNGw2NExwNEwwQVRDY1pkV3h1LTAxWjNLSENvTm40d2QxS1pLNWoza25LekNBbEJaNVRKR1BLa0J6VjNSelE?oc=5"
+    },
+    {
+      "title": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery - Crude Oil Prices Today | OilPrice.com",
+      "publisher": "Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMktrQ3lFMUJqczF6MVdBNmNvOG42WnFWR2NfV1RCWWdYRzlWSjN6dXVQaHR4QzdBTFotaEZaNzh4ZDlHWlgwdGVfVjNqeFp4YXZMemI4MGNrRnJPMkEwR01BZ2dPZmozLTBJY3hqVjQ4b09XMlhBYjZJTXh1eVNqZlRvaUVxaUYyNjFVY1dMckRUOWlWVHYzdXlIakk3c0Q3WUloYVh5QWxWbWx4R3Q0ajB5Q1d0OHpjZmdMbNIBwgFBVV95cUxOTlJ0TS1nWXZHOUJndFpMdk5UeURtRnN4eFRjZElwVEhzZENLbVBaWWVzdW04THpZTHFxVjltbFY0VzM1Vl82dzF3UVZIZFdpZS1KNUd2QVBiQ1FTN0NuMW05blpLSkQtdGhINmVlTUxXcExtUXBnMzZXQzRYSmY3Y21jMnFEX2ZwQzU5UktfcGRJajZxOWd0UllDX3hMbHp5M3lsSVY5dGVydmpsc2ZNOGhNUHBLcmQyNkV1ZkE3d1p4UQ?oc=5"
+    },
+    {
+      "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5"
+    },
+    {
+      "title": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties - NBC News",
+      "publisher": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5"
+    },
+    {
+      "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown - AP News",
+      "publisher": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3VGS05yQ2dXZVkxQUpibU52Rm16cVBYWkhkbzNyRjRIUWdORklaeUpaQm5HTUNoUzhvU2pWanI4VWY4TUJHbTZKcnF2M0FxLUpNY0UwN2I2S19YTkxuNWotUk9mNVc1M3BZMTYwS2hyMVJWSTVqZzlWMktFbHBEblc2Q0x2M2JFMzhIRkZxV0gzeTVfTGE5SUE3RHRuV3dpSzZMRDl2OA?oc=5"
+    },
+    {
+      "title": "Most data centers planned in Texas ‘have no end-use customer under contract’ - Utility Dive",
+      "publisher": "Utility Dive",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1VHREpadEF1U1B2Rnlwby1OMjJmVFRjV3d0UTJ0ZTlyaVJNbXAxS2d1SUI0SmNjRlpuNzQ5SkZGSkViOHBxN1c2RGtjUURpaFhEa0R4ZWhRdlA4bk9BTE9OX0oyTk4wVkVqM0NMQUlGV25mS3pDZ2tmSHZWS3dCOUd4Q3hrRUVsLXNIdV9tOFU5Wmk3XzRITzFhQ2hPTFhPZ3JTdUdjTTdFUVIzajZoak1XUQ?oc=5"
+    },
+    {
+      "title": "Asia week ahead: Rate decisions in Japan, Philippines, Indonesia, Taiwan - ING Think",
+      "publisher": "ING Think",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfT1YzdWdjcHdLRmNkUUxXUjRfTGFFZWd2NDh0b1BBUkwwN0FkNHBjbkRtekxnMWRNbm1zZXc4TmZkODQ1RUxUVEpmSXVKVGwxWjJzZWN6OVh5UTV0aEhrZmtXamg?oc=5"
+    },
+    {
+      "title": "Weekly Outlook | U.S. PPI and retail sales are due! The G20 summit is being held in Miami; Oracle and Micron's earnings reports test the AI market, and U.S. stocks face the year's final \"quadruple witching\" day; the U.S. Commerce Secretary will testify on NVIDI - 富途牛牛",
+      "publisher": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONkg2ZkFxV1lrT0VvanljUFh1S3c0LXVCSi1IcjlvLXZpcEo0R3QyZkd6T2ZVRmVXNThQMDA4bWlETnRDTEZRdDIzNE1Vem8tWjcwM3FqUWxVUXhVVHB0UW14RTRyUHV1bU1JeFlBZVB6N3lldGxGUVNTdnU2SjAteVlvUTRwMXY0Y0VHNzlkWmZWZUxxTDhUeA?oc=5"
+    },
+    {
+      "title": "Dollar Heads for Seventh Weekly Gain After Fed Rate Hike as Tokyo Steps Up Yen Warnings - TipRanks",
+      "publisher": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlBzZFA1U0JIVVVPUk9nZEt4Z0gwWTdhVlBXV0VOY2VyZzNDTWdwQy1vWVp4YzR2VmhKV0xXQUNJWTFLNFkySFR0MEhhVm15TklUNnEzRjNOOTZCUnEtUHZOUUVMNDZERHkzcy1aV2tSSlZRNFdtVi12dzJ0LW5CbHdMaFRWMnFabFJwTGx0UVRMMWZkUGNYbTdaVVo0X1ZtNFB2QWJ4Z1dHcEJlNHlsekx6ZF96MmV1?oc=5"
+    }
+  ],
+  "data": {
+    "markets": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "region": "US",
+        "date": "2026-12-11",
+        "close": 7066.17,
+        "change1w": -3.16,
+        "change1m": -6.55
+      },
+      {
+        "symbol": "^IXIC",
+        "label": "Nasdaq Composite",
+        "region": "US",
+        "date": "2026-12-11",
+        "close": 23587.96,
+        "change1w": -2.48,
+        "change1m": -6.16
+      },
+      {
+        "symbol": "^RUT",
+        "label": "Russell 2000",
+        "region": "US",
+        "date": "2026-12-11",
+        "close": 2646.16,
+        "change1w": -4.57,
+        "change1m": -5.17
+      },
+      {
+        "symbol": "^VIX",
+        "label": "VIX (S&P 500 implied volatility)",
+        "region": "US",
+        "date": "2026-12-11",
+        "close": 23.25,
+        "change1w": 7.29,
+        "change1m": 20.47
+      },
+      {
+        "symbol": "^TNX",
+        "label": "US 10-year yield",
+        "region": "US",
+        "date": "2026-12-11",
+        "close": 4.88,
+        "change1w": -2.77,
+        "change1m": -5.26
+      },
+      {
+        "symbol": "DX-Y.NYB",
+        "label": "US Dollar Index",
+        "region": "US",
+        "date": "2026-12-11",
+        "close": 105.51,
+        "change1w": 0.58,
+        "change1m": 2.03
+      },
+      {
+        "symbol": "^STOXX50E",
+        "label": "Euro Stoxx 50",
+        "region": "Euro",
+        "date": "2026-12-11",
+        "close": 6075.43,
+        "change1w": -2.03,
+        "change1m": -4.88
+      },
+      {
+        "symbol": "^GDAXI",
+        "label": "DAX",
+        "region": "Euro",
+        "date": "2026-12-11",
+        "close": 25315.6,
+        "change1w": -2.32,
+        "change1m": -5.36
+      },
+      {
+        "symbol": "^FCHI",
+        "label": "CAC 40",
+        "region": "Euro",
+        "date": "2026-12-11",
+        "close": 8230.29,
+        "change1w": -1.4,
+        "change1m": -1.66
+      },
+      {
+        "symbol": "^IBEX",
+        "label": "IBEX 35",
+        "region": "Euro",
+        "date": "2026-12-11",
+        "close": 19042.4,
+        "change1w": -2.18,
+        "change1m": -4.88
+      },
+      {
+        "symbol": "^FTSE",
+        "label": "FTSE 100",
+        "region": "Euro",
+        "date": "2026-12-11",
+        "close": 10790.9,
+        "change1w": -1.69,
+        "change1m": -1.02
+      },
+      {
+        "symbol": "EURUSD=X",
+        "label": "EUR/USD",
+        "region": "Euro",
+        "date": "2026-12-11",
+        "close": 1.08,
+        "change1w": -0.47,
+        "change1m": -2.61
+      },
+      {
+        "symbol": "^N225",
+        "label": "Nikkei 225",
+        "region": "Asia",
+        "date": "2026-12-11",
+        "close": 57564.61,
+        "change1w": -3.97,
+        "change1m": -5.85
+      },
+      {
+        "symbol": "^HSI",
+        "label": "Hang Seng",
+        "region": "Asia",
+        "date": "2026-12-11",
+        "close": 22227.41,
+        "change1w": -0.2,
+        "change1m": -5.97
+      },
+      {
+        "symbol": "000001.SS",
+        "label": "Shanghai Composite",
+        "region": "Asia",
+        "date": "2026-12-11",
+        "close": 3629.1,
+        "change1w": 0.29,
+        "change1m": -0.14
+      },
+      {
+        "symbol": "^BSESN",
+        "label": "BSE Sensex",
+        "region": "Asia",
+        "date": "2026-12-11",
+        "close": 84605.19,
+        "change1w": 0.96,
+        "change1m": 3.69
+      },
+      {
+        "symbol": "^KS11",
+        "label": "KOSPI",
+        "region": "Asia",
+        "date": "2026-12-11",
+        "close": 5064.32,
+        "change1w": -3.38,
+        "change1m": -4.28
+      },
+      {
+        "symbol": "JPY=X",
+        "label": "USD/JPY",
+        "region": "Asia",
+        "date": "2026-12-11",
+        "close": 161.56,
+        "change1w": 0.39,
+        "change1m": 1.05
+      },
+      {
+        "symbol": "CNY=X",
+        "label": "USD/CNY",
+        "region": "Asia",
+        "date": "2026-12-13",
+        "close": 6.68,
+        "change1w": 0.09,
+        "change1m": 0.09
+      },
+      {
+        "symbol": "CL=F",
+        "label": "WTI crude oil",
+        "region": "Global",
+        "date": "2026-12-11",
+        "close": 77.2,
+        "change1w": -7.16,
+        "change1m": -12.83
+      },
+      {
+        "symbol": "BZ=F",
+        "label": "Brent crude oil",
+        "region": "Global",
+        "date": "2026-12-11",
+        "close": 83.04,
+        "change1w": -9.37,
+        "change1m": -13.36
+      },
+      {
+        "symbol": "GC=F",
+        "label": "Gold",
+        "region": "Global",
+        "date": "2026-12-11",
+        "close": 3743.7,
+        "change1w": -1.05,
+        "change1m": -3.67
+      },
+      {
+        "symbol": "HG=F",
+        "label": "Copper",
+        "region": "Global",
+        "date": "2026-12-11",
+        "close": 5.46,
+        "change1w": -2.04,
+        "change1m": -10.12
+      },
+      {
+        "symbol": "BTC-USD",
+        "label": "Bitcoin",
+        "region": "Global",
+        "date": "2026-12-13",
+        "close": 47831.83,
+        "change1w": 1.13,
+        "change1m": -29.92
+      }
+    ],
+    "macro": {
+      "US": [
+        {
+          "id": "GDPC1",
+          "label": "Real GDP growth, YoY",
+          "unit": "%",
+          "date": "2026-07-01",
+          "value": 2.29,
+          "prior": {
+            "date": "2026-04-01",
+            "value": 2.19
+          },
+          "stale": false
+        },
+        {
+          "id": "CPIAUCSL",
+          "label": "CPI inflation, YoY",
+          "unit": "%",
+          "date": "2026-11-01",
+          "value": 3.73,
+          "prior": {
+            "date": "2026-10-01",
+            "value": 4.08
+          },
+          "stale": false
+        },
+        {
+          "id": "CPILFESL",
+          "label": "Core CPI inflation, YoY",
+          "unit": "%",
+          "date": "2026-11-01",
+          "value": 2.93,
+          "prior": {
+            "date": "2026-10-01",
+            "value": 2.87
+          },
+          "stale": false
+        },
+        {
+          "id": "UNRATE",
+          "label": "Unemployment rate",
+          "unit": "%",
+          "date": "2026-11-01",
+          "value": 4,
+          "prior": {
+            "date": "2026-10-01",
+            "value": 4.1
+          },
+          "stale": false
+        },
+        {
+          "id": "FEDFUNDS",
+          "label": "Fed funds rate",
+          "unit": "%",
+          "date": "2026-11-01",
+          "value": 3.88,
+          "prior": {
+            "date": "2026-10-01",
+            "value": 3.88
+          },
+          "stale": false
+        },
+        {
+          "id": "DGS2",
+          "label": "2-year Treasury yield",
+          "unit": "%",
+          "date": "2026-12-10",
+          "value": 4.78,
+          "prior": {
+            "date": "2026-12-09",
+            "value": 4.78
+          },
+          "stale": false
+        },
+        {
+          "id": "DGS10",
+          "label": "10-year Treasury yield",
+          "unit": "%",
+          "date": "2026-12-10",
+          "value": 4.93,
+          "prior": {
+            "date": "2026-12-09",
+            "value": 4.92
+          },
+          "stale": false
+        },
+        {
+          "id": "T10Y2Y",
+          "label": "10y minus 2y Treasury spread",
+          "unit": "pp",
+          "date": "2026-12-11",
+          "value": 0.14,
+          "prior": {
+            "date": "2026-12-10",
+            "value": 0.15
+          },
+          "stale": false
+        },
+        {
+          "id": "BAMLH0A0HYM2",
+          "label": "High-yield credit spread",
+          "unit": "pp",
+          "date": "2026-12-10",
+          "value": 3.76,
+          "prior": {
+            "date": "2026-12-09",
+            "value": 3.65
+          },
+          "stale": false
+        },
+        {
+          "id": "GFDEGDQ188S",
+          "label": "Federal debt, % of GDP",
+          "unit": "%",
+          "date": "2026-04-01",
+          "value": 121.19,
+          "prior": {
+            "date": "2026-01-01",
+            "value": 122.44
+          },
+          "stale": false
+        },
+        {
+          "id": "FYFSGDA188S",
+          "label": "Federal surplus/deficit, % of GDP",
+          "unit": "%",
+          "date": "2025-01-01",
+          "value": -5.75,
+          "prior": {
+            "date": "2024-01-01",
+            "value": -6.24
+          },
+          "stale": false
+        }
+      ],
+      "Euro": [
+        {
+          "id": "CLVMNACSCAB1GQEA19",
+          "label": "Euro area real GDP growth, YoY",
+          "unit": "%",
+          "date": "2026-07-01",
+          "value": 1.27,
+          "prior": {
+            "date": "2026-04-01",
+            "value": 1.19
+          },
+          "stale": false
+        },
+        {
+          "id": "CP0000EZ19M086NEST",
+          "label": "Euro area HICP inflation, YoY",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 4.01,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 3.76
+          },
+          "stale": false
+        },
+        {
+          "id": "ECBDFR",
+          "label": "ECB deposit facility rate",
+          "unit": "%",
+          "date": "2026-12-11",
+          "value": 2.5,
+          "prior": {
+            "date": "2026-12-10",
+            "value": 2.5
+          },
+          "stale": false
+        },
+        {
+          "id": "IRLTLT01DEM156N",
+          "label": "Germany 10-year yield",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 3.42,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 3.47
+          },
+          "stale": false
+        },
+        {
+          "id": "IRLTLT01ITM156N",
+          "label": "Italy 10-year yield",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 4.68,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 4.36
+          },
+          "stale": false
+        },
+        {
+          "id": "IRLTLT01FRM156N",
+          "label": "France 10-year yield",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 4.89,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 4.44
+          },
+          "stale": false
+        },
+        {
+          "id": "eurostat:une_rt_m",
+          "label": "Euro area unemployment rate",
+          "unit": "%",
+          "date": "2026-10",
+          "value": 6.6,
+          "prior": {
+            "date": "2026-09",
+            "value": 6.5
+          },
+          "stale": false
+        },
+        {
+          "id": "eurostat:gov_10q_ggdebt",
+          "label": "Euro area government debt, % of GDP",
+          "unit": "%",
+          "date": "2026-Q2",
+          "value": 88.8,
+          "prior": {
+            "date": "2026-Q1",
+            "value": 88.4
+          },
+          "stale": false
+        }
+      ],
+      "Asia": [
+        {
+          "id": "IRLTLT01JPM156N",
+          "label": "Japan 10-year yield",
+          "unit": "%",
+          "date": "2026-10-01",
+          "value": 2.75,
+          "prior": {
+            "date": "2026-09-01",
+            "value": 3.05
+          },
+          "stale": false
+        },
+        {
+          "id": "IR3TIB01CNM156N",
+          "label": "China 3-month interbank rate",
+          "unit": "%",
+          "date": "2026-09-01",
+          "value": 1.51,
+          "prior": {
+            "date": "2026-08-01",
+            "value": 1.49
+          },
+          "stale": false
+        },
+        {
+          "id": "GGGDTAJPA188N",
+          "label": "Japan government debt, % of GDP (IMF)",
+          "unit": "%",
+          "date": "2023-01-01",
+          "value": 239.97,
+          "prior": null,
+          "stale": true
+        },
+        {
+          "id": "GGGDTACNA188N",
+          "label": "China government debt, % of GDP (IMF)",
+          "unit": "%",
+          "date": "2024-01-01",
+          "value": 88.33,
+          "prior": {
+            "date": "2023-01-01",
+            "value": 82.01
+          },
+          "stale": true
+        }
+      ]
+    },
+    "fearAndGreed": {
+      "score": 24,
+      "rating": "extreme fear",
+      "previousWeek": 34,
+      "previousMonth": 36,
+      "date": "2026-12-11"
+    }
+  },
+  "meta": {
+    "model": "claude-opus-5",
+    "generatedAt": "2026-12-13T16:02:40.461Z",
+    "toolCalls": 25,
+    "usage": {
+      "input_tokens": 12,
+      "cache_creation_input_tokens": 42167,
+      "cache_read_input_tokens": 145703,
+      "output_tokens": 9632
+    },
+    "unavailableSources": []
+  },
+  "audio": {
+    "url": "https://github.com/jaudi/financeplots-portal/releases/download/observer-2026-12-13/the-observer-2026-12-13.mp3",
+    "durationSeconds": 467
+  }
+}
