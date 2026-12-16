@@ -86,6 +86,14 @@
     },
     "articles": [
       {
+        "slug": "how-to-read-company-ratios",
+        "title": "Cómo leer los ratios de una empresa: Apple, cifra a cifra",
+        "date": "Diciembre 2026",
+        "description": "Un recorrido para principiantes por los catorce ratios de una ficha de empresa —valoración, rentabilidad, deuda y crecimiento— con las cifras publicadas de Apple: qué divide cada uno, qué significa «más alto que el 80% del S&P 500», por qué un ROE por encima del 100% no es una errata y cinco hábitos para leer cualquier empresa.",
+        "tag": "Guía",
+        "published": "2026-12-16"
+      },
+      {
         "slug": "confirmation-bias-executives-startups",
         "title": "El sesgo de confirmación en la cúpula: por qué los directivos pagan por oír lo que ya creen",
         "date": "Diciembre 2026",

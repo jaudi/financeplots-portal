@@ -86,6 +86,14 @@
     },
     "articles": [
       {
+        "slug": "how-to-read-company-ratios",
+        "title": "How to Read a Company's Ratios: Apple, One Number at a Time",
+        "date": "December 2026",
+        "description": "A beginner's walk through the fourteen ratios on a company page — valuation, profitability, debt and growth — using Apple's published figures: what each one divides, what “higher than 80% of the S&P 500” means, why an ROE above 100% isn't a typo, and five habits for reading any company.",
+        "tag": "Guide",
+        "published": "2026-12-16"
+      },
+      {
         "slug": "confirmation-bias-executives-startups",
         "title": "Confirmation Bias at the Top: Why Executives Pay to Hear What They Already Believe",
         "date": "December 2026",
