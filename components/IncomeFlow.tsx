@@ -64,7 +64,8 @@ export default function IncomeFlow({ flow, source }: { flow: Flow; source: strin
         >
           {layout.links.map((l) => (
             <path key={`${l.source}-${l.target}`} d={l.path} fill={COLOURS[l.kind]} fillOpacity={0.28}>
-              <title>{`${formatUsd(l.value)} (${pct(l.value)} of revenue)`}</title>
+              {/* A band into a cost carries all of it: same % as the cost's label. */}
+              <title>{`${formatUsd(l.value)} (${pct(l.value, l.kind === "cost" ? l.target : undefined)} of revenue)`}</title>
             </path>
           ))}
           {layout.nodes.map((n) => (
