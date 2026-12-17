@@ -10,7 +10,9 @@ import StocksNav from "@/components/StocksNav";
 import PositionBar from "@/components/PositionBar";
 import { getCompanyProfile, getCompanyProfiles, INDEX_LABELS, plainSentence, type CompanyProfile } from "@/lib/company";
 import { headquartersOf } from "@/lib/company-map";
-import { tryFinancialHistory } from "@/lib/edgar";
+import { tryFinancialHistory, tryIncomeFlow } from "@/lib/edgar";
+import IncomeFlow from "@/components/IncomeFlow";
+import { Suspense } from "react";
 import { normaliseSymbol } from "@/lib/price-types";
 import { formatMetric, MAX_VS } from "@/lib/stock-metrics";
 
@@ -42,6 +44,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     canonical: indexable,
     robots: { index: indexable, follow: true },
   });
+}
+
+/** The latest year's income statement as flows. Streamed in its own Suspense
+ *  boundary: it needs a dozen more SEC requests the first time a company is
+ *  opened in a week, and the rest of the page shouldn't wait for them. */
+async function IncomeFlowSection({ ticker, source }: { ticker: string; source: string }) {
+  const flow = await tryIncomeFlow(ticker);
+  return flow && flow !== "unavailable" ? <IncomeFlow flow={flow} source={source} /> : null;
 }
 
 /** One snowflake layer per company with figures, in the order typed. */
@@ -127,6 +137,12 @@ export default async function CompanyPage({ params, searchParams }: Props) {
               )}
 
               <StockAnalysis initialSymbol={ticker} initialRange="1y" fixed />
+
+              {history && history !== "unavailable" && (
+                <Suspense fallback={null}>
+                  <IncomeFlowSection ticker={ticker} source={history.source} />
+                </Suspense>
+              )}
 
               {history === "unavailable" ? (
                 <p className="mt-10 text-sm text-gray-500">Figures from the annual reports are unavailable right now — please try again in a minute.</p>

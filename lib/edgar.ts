@@ -8,6 +8,8 @@
 // switch tags over time, so each series tries tags in order and anything not
 // current is left out rather than shown stale.
 
+import { buildIncomeFlow, type IncomeFlow, type IncomeStatement } from "@/lib/income-flow";
+
 const UA = process.env.SEC_USER_AGENT || "FinancePlots (https://www.financeplots.com)";
 const WEEK = 60 * 60 * 24 * 7;
 
@@ -179,6 +181,68 @@ async function concept(cik: string, tag: string): Promise<SecFact[]> {
   // Usually a list, but the SEC sends {} for some filers (JCI, 2026-11) — treat that as no data.
   const usd = data?.units?.USD;
   return Array.isArray(usd) ? usd : [];
+}
+
+// ── One year's income statement, for the "where the revenue went" Sankey ──
+
+const INCOME_TAGS = {
+  // CostOfRevenue first: where a company tags both, CostOfGoodsSold is often only the product part.
+  costOfRevenue: ["CostOfRevenue", "CostOfGoodsAndServicesSold", "CostOfGoodsSold", "CostOfServices"],
+  grossProfit: ["GrossProfit"],
+  researchAndDevelopment: ["ResearchAndDevelopmentExpense", "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost"],
+  sellingGeneralAdmin: ["SellingGeneralAndAdministrativeExpense"],
+  sellingMarketing: ["SellingAndMarketingExpense"],
+  generalAdmin: ["GeneralAndAdministrativeExpense"],
+  operatingIncome: ["OperatingIncomeLoss"],
+  pretaxIncome: [
+    "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments",
+  ],
+  incomeTax: ["IncomeTaxExpenseBenefit"],
+} as const;
+
+type IncomeField = keyof typeof INCOME_TAGS;
+
+/** A value for this fiscal year end, or one a few days off (52/53-week years). */
+export function valueNear(m: Map<string, number>, end: string): number | null {
+  if (m.has(end)) return m.get(end)!;
+  for (const [d, v] of m) if (Math.abs(Date.parse(d) - Date.parse(end)) <= 7 * DAY) return v;
+  return null;
+}
+
+/** The latest fiscal year's income statement as tagged in the 10-K, or null
+ *  for a company with no SEC filings. Revenue is the largest of the revenue
+ *  tags for that year: some companies tag only part of it under one of them
+ *  (Walmart's contract revenue leaves out membership income), and the costs
+ *  only add up against the total. */
+export async function getIncomeStatement(ticker: string): Promise<IncomeStatement | null> {
+  const cik = await getCik(ticker);
+  if (!cik) return null;
+  // The same requests as the history (cached), plus one per income tag.
+  const revenueByTag = await Promise.all(TAGS.revenue.map(async (tag) => annualValues(await concept(cik, tag), "flow")));
+  const netIncome = mergeTags(await Promise.all(TAGS.netIncome.map(async (tag) => annualValues(await concept(cik, tag), "flow"))));
+  const ends = [...new Set(revenueByTag.flatMap((m) => [...m.keys()]))].sort();
+  const end = ends.at(-1);
+  if (!end) return null;
+  const revenues = revenueByTag.map((m) => valueNear(m, end)).filter((v): v is number => v !== null);
+
+  const out = {} as Record<IncomeField, number | null>;
+  for (const field of Object.keys(INCOME_TAGS) as IncomeField[]) {
+    const perTag = await Promise.all(INCOME_TAGS[field].map(async (tag) => annualValues(await concept(cik, tag), "flow")));
+    out[field] = valueNear(mergeTags(perTag), end);
+  }
+  return { end, revenue: revenues.length ? Math.max(...revenues) : null, netIncome: valueNear(netIncome, end), ...out };
+}
+
+/** For pages: the flow, null when there is none to draw, or "unavailable" when the SEC didn't answer. */
+export async function tryIncomeFlow(ticker: string): Promise<IncomeFlow | null | "unavailable"> {
+  try {
+    const statement = await getIncomeStatement(ticker);
+    return statement ? buildIncomeFlow(statement) : null;
+  } catch (e) {
+    if (e instanceof SecUnavailableError) return "unavailable";
+    throw e;
+  }
 }
 
 export async function getFinancialHistory(ticker: string): Promise<FinancialHistory | null> {
