@@ -48,6 +48,7 @@ const TOOL_SLUGS = [
   "bull-or-bear",
   "cap-table",
   "cash-flow",
+  "cfo-pack",
   "company-map",
   "compound-interest",
   "financial-model",
