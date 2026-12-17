@@ -125,3 +125,16 @@ describe("layoutFlow", () => {
     expect(l.links.every((x) => x.path.startsWith("M") && x.path.endsWith("Z"))).toBe(true);
   });
 });
+
+describe("share card", () => {
+  it("draws a 1200×630 PNG for a company with a flow", async () => {
+    const { incomeShareImage } = await import("@/lib/share-image");
+    const res = incomeShareImage("Apple Inc.", "AAPL", buildIncomeFlow(APPLE)!);
+    const png = new Uint8Array(await res.arrayBuffer());
+    expect(res.headers.get("content-type")).toBe("image/png");
+    // PNG signature, then the IHDR width and height.
+    expect([...png.slice(1, 4)].map((c) => String.fromCharCode(c)).join("")).toBe("PNG");
+    const view = new DataView(png.buffer);
+    expect([view.getUint32(16), view.getUint32(20)]).toEqual([1200, 630]);
+  }, 30_000);
+});

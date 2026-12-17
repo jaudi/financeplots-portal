@@ -2,6 +2,7 @@ import { ImageResponse } from "next/og";
 import { TAX_YEAR } from "@/lib/calculators";
 import { gbp, perHundred, salaryPage } from "@/lib/salary-pages";
 import { HEADLINE_RATE_PCT, HEADLINE_YEARS, mortgagePage } from "@/lib/mortgage-pages";
+import { formatUsd, layoutFlow, LAYOUT, perHundred as perHundredFlow, type FlowKind, type IncomeFlow } from "@/lib/income-flow";
 
 // Share cards (Open Graph / X) for the "£45,000 after tax" and "£200,000
 // mortgage" pages: one big number, one bar, the page's address. Drawn per page
@@ -59,6 +60,83 @@ function Card({ kicker, from, big, sub, parts, barCaption, url }: {
 
       <div style={{ display: "flex", marginTop: 18, fontSize: 22, color: FAINT }}>{url}</div>
     </div>
+  );
+}
+
+// ── Company pages: "where the revenue went" ──────────────────────────────
+// The page's own Sankey (same layoutFlow) under the company's name, so a
+// company page shared on X shows where its $100 of revenue went. Shapes are
+// SVG; every label is a positioned div, because Satori draws SVG text without
+// a font. Same neutral colours as the page.
+
+const FLOW_COLOURS: Record<FlowKind, string> = { revenue: "#3b82f6", profit: "#60a5fa", cost: "#64748b", income: "#a5b4fc" };
+const FLOW_W = 1088;
+const FLOW_LAYOUT = { ...LAYOUT, width: FLOW_W, plot: 290, top: 8, bottom: 20, left: 120, right: 180, nodeWidth: 12, pad: 14, labelGap: 50 };
+
+export function incomeShareImage(name: string, ticker: string, flow: IncomeFlow) {
+  const l = layoutFlow(flow, FLOW_LAYOUT);
+  const { lines, kept, extra, netProfit } = perHundredFlow(flow);
+  const shares = new Map(lines.map((x) => [x.key, x.dollars]));
+  if (extra === 0) shares.set("net", kept);
+  const pct = (n: { key: string; value: number }) => `${shares.get(n.key) ?? Math.round((n.value / flow.revenue) * 100)}%`;
+  const fy = `FY${flow.end.slice(0, 4)}`;
+  const net = extra > 0 ? netProfit : kept;
+  return new ImageResponse(
+    (
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", background: BG, padding: "44px 56px 36px", color: "#ffffff" }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 28 }}>
+          <div style={{ display: "flex" }}>
+            <span>Finance</span>
+            <span style={{ color: "#60a5fa" }}>Plots</span>
+          </div>
+          <div style={{ display: "flex", color: MUTED, fontSize: 24 }}>{`Where the revenue went · ${fy}`}</div>
+        </div>
+
+        <div style={{ display: "flex", alignItems: "baseline", marginTop: 26 }}>
+          <div style={{ display: "flex", fontSize: 54, letterSpacing: -1 }}>{name}</div>
+          <div style={{ display: "flex", fontSize: 30, color: "#60a5fa", marginLeft: 16 }}>{ticker}</div>
+        </div>
+        <div style={{ display: "flex", fontSize: 28, color: MUTED, marginTop: 6 }}>
+          {`Of every $100 of revenue, $${net} ended as net profit`}
+        </div>
+
+        <div style={{ display: "flex", position: "relative", width: FLOW_W, height: l.height, marginTop: 22 }}>
+          <svg width={FLOW_W} height={l.height} viewBox={`0 0 ${FLOW_W} ${l.height}`} style={{ position: "absolute", left: 0, top: 0 }}>
+            {l.links.map((k) => (
+              <path key={`${k.source}-${k.target}`} d={k.path} fill={FLOW_COLOURS[k.kind]} fillOpacity={0.3} />
+            ))}
+            {l.nodes.map((n) => (
+              <rect key={n.key} x={n.x} y={n.y} width={FLOW_LAYOUT.nodeWidth} height={n.height} rx={2} fill={FLOW_COLOURS[n.kind]} />
+            ))}
+          </svg>
+          {l.nodes.map((n) => (
+            <div
+              key={`label-${n.key}`}
+              style={{
+                position: "absolute",
+                top: n.labelY - 25,
+                ...(n.labelAnchor === "end" ? { left: n.labelX - 240, width: 240, alignItems: "flex-end" } : { left: n.labelX, width: 260 }),
+                display: "flex",
+                flexDirection: "column",
+                textShadow: `0 0 6px ${BG}, 0 0 3px ${BG}`,
+              }}
+            >
+              {/* 20px keeps "Research & development" clear of the next column's labels. */}
+              <div style={{ display: "flex", fontSize: 20, lineHeight: 1.15 }}>{n.label}</div>
+              <div style={{ display: "flex", fontSize: 19, lineHeight: 1.15, color: MUTED }}>
+                {n.kind === "revenue" ? formatUsd(n.value) : `${formatUsd(n.value)} · ${pct(n)}`}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div style={{ display: "flex", justifyContent: "space-between", marginTop: "auto", fontSize: 20, color: FAINT }}>
+          <span>{`financeplots.com/tools/stocks/${ticker}`}</span>
+          <span>{`Annual report (10-K), year to ${new Date(`${flow.end}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })} · figures, not advice`}</span>
+        </div>
+      </div>
+    ),
+    SHARE_SIZE,
   );
 }
 

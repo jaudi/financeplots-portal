@@ -11,7 +11,7 @@ import PositionBar from "@/components/PositionBar";
 import { getCompanyProfile, getCompanyProfiles, INDEX_LABELS, plainSentence, type CompanyProfile } from "@/lib/company";
 import { headquartersOf } from "@/lib/company-map";
 import { tryFinancialHistory, tryIncomeFlow } from "@/lib/edgar";
-import IncomeFlow from "@/components/IncomeFlow";
+import IncomeFlow, { incomeFlowSentence } from "@/components/IncomeFlow";
 import { Suspense } from "react";
 import { normaliseSymbol } from "@/lib/price-types";
 import { formatMetric, MAX_VS } from "@/lib/stock-metrics";
@@ -37,7 +37,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const indexable =
     profile !== null &&
     (history === "unavailable" ? !ticker.includes(".") : history !== null && history.years.length >= 3);
+  // Its own share card when there's a flow to draw (the page asks for the same
+  // SEC figures, so the requests are shared): X shows where the revenue went.
+  const flow = profile && history && history !== "unavailable" ? await tryIncomeFlow(ticker) : null;
+  const image =
+    flow && flow !== "unavailable"
+      ? { url: `/api/share-image/income/${encodeURIComponent(ticker)}`, alt: `${name}: where the revenue went in FY${flow.end.slice(0, 4)}. ${incomeFlowSentence(flow)}` }
+      : undefined;
   return pageMetadata({
+    image,
     title: `${name} (${ticker}) — Price History and Key Figures`,
     description: `${name}: share price history, valuation, profitability, debt and growth figures, each shown against the rest of its index. Figures only — not a recommendation.`,
     path: `/tools/stocks/${encodeURIComponent(ticker)}`,
