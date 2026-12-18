@@ -16,7 +16,7 @@ import { TAX_YEAR } from "@/lib/calculators";
 import { BASE } from "@/lib/page-metadata";
 
 // The homepage, laid out as a landing page (2026-10-03): one promise and one
-// action above the fold, then proof, the two audiences, the weekly writing with
+// action above the fold, then proof, what's new (2026-12-18), the two audiences, the weekly writing with
 // its sign-up (moved up 2026-12-06), what makes the site different, then why to
 // trust the numbers and common questions (2026-12-18, for search: author,
 // sources, FAQPage).
@@ -135,6 +135,40 @@ export default async function Home() {
             </div>
           ))}
         </dl>
+      </section>
+
+      {/* ── What's new: the latest tool, right under the promise (2026-12-18).
+          Swap the copy in `home.new*` when the next tool ships. ── */}
+      <section className="px-4 sm:px-6 pt-4 pb-4">
+        <div className="max-w-6xl mx-auto">
+          <Link
+            href="/tools/cfo-pack"
+            className="group grid lg:grid-cols-[1.3fr_1fr] gap-6 lg:gap-10 items-center bg-gradient-to-br from-emerald-900/25 via-[#0d1426] to-[#0d1426] border border-emerald-700/40 hover:border-emerald-500/70 rounded-2xl p-6 md:p-8 transition"
+          >
+            <div>
+              <div className="flex items-center gap-3 mb-3 flex-wrap">
+                <p className="text-emerald-400 text-xs font-bold uppercase tracking-widest">{t("newLabel")}</p>
+                <span className="text-[10px] font-bold uppercase tracking-wider border border-amber-500/40 bg-amber-500/15 text-amber-300 px-2 py-0.5 rounded-full">
+                  {t("newBadge")}
+                </span>
+                <span className="text-gray-500 text-xs">{t("newDate")}</span>
+              </div>
+              <h2 className="text-2xl md:text-3xl font-extrabold mb-3 group-hover:text-emerald-300 transition">{t("newTitle")}</h2>
+              <p className="text-gray-400 leading-relaxed mb-4">{t("newDesc")}</p>
+              <p className="text-gray-500 text-sm">🔒 {t("newPrivacy")}</p>
+            </div>
+            <div>
+              <ul className="flex flex-wrap gap-2 mb-6">
+                {(t.raw("newOutputs") as string[]).map((o) => (
+                  <li key={o} className="text-sm text-gray-200 bg-black/25 border border-gray-700/70 rounded-lg px-3 py-1.5">{o}</li>
+                ))}
+              </ul>
+              <span className="inline-block bg-emerald-500 group-hover:bg-emerald-400 text-[#0a0f1e] font-bold px-6 py-3 rounded-xl transition">
+                {t("newCta")} →
+              </span>
+            </div>
+          </Link>
+        </div>
       </section>
 
       {/* ── Two audiences ── */}

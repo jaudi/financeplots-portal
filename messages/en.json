@@ -108,7 +108,23 @@
         "q": "Can I use the tools in Claude or ChatGPT?",
         "a": "Yes. Add FinancePlots as a connector and your assistant runs the same formulas as this site, then draws the chart. It's free and needs no key."
       }
-    ]
+    ],
+    "newLabel": "What's new",
+    "newBadge": "New · Beta",
+    "newDate": "December 2026",
+    "newTitle": "Trial balance → CFO pack, in seconds",
+    "newDesc": "Drop in a trial balance from Xero, QuickBooks, Sage, QuickFile or any accounting package. You get the report a CFO would put together, ready to download as an Excel pack.",
+    "newOutputs": [
+      "P&L",
+      "Balance sheet",
+      "12 key ratios",
+      "Break-even",
+      "Cash runway",
+      "Indicative value",
+      "Excel pack"
+    ],
+    "newPrivacy": "Read in your browser: nothing is uploaded or stored. No sign-up.",
+    "newCta": "Try it with your trial balance"
   },
   "blog": {
     "title": "Blog",

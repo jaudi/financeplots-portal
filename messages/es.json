@@ -108,7 +108,23 @@
         "q": "¿Puedo usar las herramientas en Claude o ChatGPT?",
         "a": "Sí. Añade FinancePlots como conector y tu asistente usará las mismas fórmulas que esta web y dibujará el gráfico. Es gratis y no necesita clave."
       }
-    ]
+    ],
+    "newLabel": "Novedades",
+    "newBadge": "Nuevo · Beta",
+    "newDate": "Diciembre de 2026",
+    "newTitle": "Del balance de comprobación al informe del CFO, en segundos",
+    "newDesc": "Suelta el balance de sumas y saldos de A3, Holded, Sage, Xero o cualquier programa contable. Obtienes el informe que prepararía un CFO, listo para descargar en Excel.",
+    "newOutputs": [
+      "Cuenta de resultados",
+      "Balance",
+      "12 ratios clave",
+      "Umbral de rentabilidad",
+      "Autonomía de caja",
+      "Valor orientativo",
+      "Informe en Excel"
+    ],
+    "newPrivacy": "Se lee en tu navegador: no se sube ni se guarda nada. Sin registro.",
+    "newCta": "Pruébalo con tu balance"
   },
   "blog": {
     "title": "Blog",
