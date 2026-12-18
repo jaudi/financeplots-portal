@@ -4,7 +4,7 @@ import ToolFeedback from "@/components/ToolFeedback";
 const ALL_TOOLS: { slug: string; icon: string; name: string }[] = [
   { slug: "financial-planner",         icon: "🗺️", name: "Personal Financial Planner" },
   { slug: "financial-planner-company", icon: "🏢", name: "Financial Journey — Companies" },
-  { slug: "cfo-pack",                  icon: "🧾", name: "Trial Balance → CFO Pack" },
+  { slug: "cfo-pack",                  icon: "🧾", name: "Trial Balance → CFO Pack (beta)" },
   { slug: "break-even",                icon: "⚖️", name: "Break-Even Analysis" },
   { slug: "financial-model",           icon: "📈", name: "5-Year Financial Model" },
   { slug: "annual-budget",             icon: "💰", name: "Annual Budget" },

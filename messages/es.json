@@ -430,7 +430,7 @@
       },
       "cfo-pack": {
         "icon": "🧾",
-        "name": "Balance de comprobación → Informe del CFO",
+        "name": "Balance de comprobación → Informe del CFO (beta)",
         "desc": "Suelta el balance de sumas y saldos de A3, Holded, Sage, Xero o cualquier programa contable y obtén cuenta de resultados, balance, ratios, umbral de rentabilidad, autonomía de caja y un valor orientativo en segundos. No se sube nada."
       }
     }
@@ -2598,6 +2598,9 @@
     "pageTitle": "Balance de comprobación → Informe del CFO",
     "pageSubtitle": "Cuenta de resultados, balance, ratios, umbral de rentabilidad, autonomía de caja y valor desde un solo archivo",
     "intro": "Exporta el balance de comprobación (sumas y saldos) desde Xero, QuickBooks, Sage, A3, Holded o cualquier otro programa contable y suéltalo aquí. En segundos tienes un informe de director financiero: cuenta de resultados, balance, ratios clave, umbral de rentabilidad, autonomía de caja y un valor orientativo. El archivo se lee en tu navegador y nunca se sube.",
+    "betaBadge": "Beta",
+    "betaNote": "Esta herramienta es nueva y aún está aprendiendo a leer las exportaciones de cada programa contable. Comprueba las cifras con tu propia contabilidad. Si no lee tu archivo o clasifica mal alguna cuenta, dinos qué nombres de cuenta falló (nunca tus cifras):",
+    "betaContact": "hello@financeplots.com",
     "dropTitle": "Suelta aquí tu balance de comprobación",
     "dropHelp": "CSV o Excel (.xlsx), con el nombre o código de cada cuenta y columnas de debe y haber (o saldo deudor y acreedor), o una sola columna de saldo.",
     "chooseFile": "⬆ Elegir archivo",
