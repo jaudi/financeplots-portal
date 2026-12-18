@@ -12,15 +12,14 @@ import HeroSnowflake from "@/components/HeroSnowflake";
 import ToolFinderChat from "@/components/ToolFinderChat";
 import ContactLink from "@/components/ContactLink";
 import ObserverSignup from "@/components/ObserverSignup";
-import HomeTakeHome from "@/components/HomeTakeHome";
 import { TAX_YEAR } from "@/lib/calculators";
 import { BASE } from "@/lib/page-metadata";
 
 // The homepage, laid out as a landing page (2026-10-03): one promise and one
-// action above the fold, then proof, a first result to try (English only,
-// 2026-12-18), the two audiences, the weekly writing with its sign-up (moved
-// up 2026-12-06), what makes the site different, then why to trust the numbers
-// and common questions (2026-12-18, for search: author, sources, FAQPage).
+// action above the fold, then proof, the two audiences, the weekly writing with
+// its sign-up (moved up 2026-12-06), what makes the site different, then why to
+// trust the numbers and common questions (2026-12-18, for search: author,
+// sources, FAQPage).
 // Copy lives in the `home` namespace of the message files.
 //
 // UK MAR (CLAUDE.md): the homepage names no share. The hero snowflake is an
@@ -119,11 +118,7 @@ export default async function Home() {
             </p>
           </div>
 
-          {/* Decorative, so desktop only (2026-12-18): on a phone it filled the
-              whole second screen and pushed the first real result further down. */}
-          <div className="hidden lg:block">
-            <HeroSnowflake caption={t("heroSnowflakeCaption")} />
-          </div>
+          <HeroSnowflake caption={t("heroSnowflakeCaption")} />
         </div>
 
         {/* Proof strip */}
@@ -141,16 +136,6 @@ export default async function Home() {
           ))}
         </dl>
       </section>
-
-      {/* ── Try it now: a first result before choosing a tool (2026-12-18).
-          English only — UK tax (components/HomeTakeHome.tsx). ── */}
-      {locale === "en" && (
-        <section className="px-4 sm:px-6 pt-4 pb-4">
-          <div className="max-w-6xl mx-auto">
-            <HomeTakeHome />
-          </div>
-        </section>
-      )}
 
       {/* ── Two audiences ── */}
       <section className="px-4 sm:px-6 py-16">
