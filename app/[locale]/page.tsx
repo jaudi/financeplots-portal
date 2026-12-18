@@ -99,6 +99,9 @@ export default async function Home() {
         <div className="absolute -top-20 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
         <div className="relative max-w-6xl mx-auto grid lg:grid-cols-[1.05fr_1fr] gap-10 items-center">
           <div>
+            <p className="text-sm text-gray-300 leading-relaxed max-w-xl mb-5">
+              {t.rich("heroAbout", { b: (chunks) => <strong className="text-white font-semibold">{chunks}</strong> })}
+            </p>
             <p className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold text-blue-300 bg-blue-500/10 border border-blue-500/25 rounded-full px-3.5 py-1.5 mb-6">
               {t("heroEyebrow")}
             </p>
