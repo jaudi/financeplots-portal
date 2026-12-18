@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/page-metadata";
+import { companyMeta } from "@/lib/company-meta";
 import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import StockAnalysis from "@/components/StockAnalysis";
@@ -44,10 +45,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     flow && flow !== "unavailable"
       ? { url: `/api/share-image/income/${encodeURIComponent(ticker)}`, alt: `${name}: where the revenue went in FY${flow.end.slice(0, 4)}. ${incomeFlowSentence(flow)}` }
       : undefined;
+  const { title, description } = companyMeta(
+    name,
+    ticker,
+    history && history !== "unavailable" ? history : null,
+    profile ? INDEX_LABELS[profile.index] : undefined,
+  );
   return pageMetadata({
     image,
-    title: `${name} (${ticker}) — Price History and Key Figures`,
-    description: `${name}: share price history, valuation, profitability, debt and growth figures, each shown against the rest of its index. Figures only — not a recommendation.`,
+    title,
+    description,
     path: `/tools/stocks/${encodeURIComponent(ticker)}`,
     canonical: indexable,
     robots: { index: indexable, follow: true },

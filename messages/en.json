@@ -28,10 +28,11 @@
     "contactDesc": "Questions, custom dashboard requests, or feedback — we reply within 24 hours.",
     "footerTagline": "Free finance tools for individuals, businesses and founders",
     "footerCopyright": "© 2026 FinancePlots · Not financial advice",
+    "heroAbout": "<b>What is FinancePlots?</b> A free, independent toolbox for personal and business finance: calculators, planners and company charts that turn numbers into pictures, built by an ACCA-qualified accountant.",
     "heroEyebrow": "No signup · No ads · Works in Claude",
-    "heroLine1": "Free finance tools",
+    "heroLine1": "Free finance calculators",
     "heroLine2": "you can actually see.",
-    "heroSub": "Free tools for your own money and for your company, plus a visual page for every S&P 500, Nasdaq-100, FTSE 100 and IBEX 35 company — the shape of its figures, in 3D.",
+    "heroSub": "Work out your take-home pay, a budget, a mortgage or what a business is worth — with live charts, plain English and Excel export. Plus a visual page for every S&P 500, Nasdaq-100, FTSE 100 and IBEX 35 company.",
     "heroSearchLabel": "See the shape of a company",
     "heroSearchPlaceholder": "Type a company name or ticker",
     "heroSearchCta": "Show me →",
@@ -66,12 +67,65 @@
     "mcpChatReply": "Here's the monthly breakdown — income tax, National Insurance, pension and what lands in your account — with a chart of where each pound goes.",
     "mcpChatMore": "+ {count} more",
     "contactCtaShort": "Email us →",
-    "metaTitle": "Free Finance Tools & Calculators You Can See | FinancePlots",
-    "metaDescription": "Free finance tools for your money and your company — budgets, cash flow, valuation, take-home pay — plus a visual page for every S&P 500, Nasdaq-100, FTSE 100 and IBEX 35 company. No signup, no ads. Works inside Claude.",
+    "metaTitle": "Free Finance Calculators & Company Charts | FinancePlots",
+    "metaDescription": "Free budget, cash-flow, mortgage and valuation calculators, plus 10-year charts for 500+ US-listed companies. No signup, no ads, Excel and PDF export.",
     "gameLabel": "Take a break · New game",
     "gameTitle": "Bull or Bear? Can you read the market?",
     "gameDesc": "A hidden stretch of 100 years of the S&P 500. Was it higher or lower a year later? 10 rounds, 2 minutes.",
-    "gameCta": "Play →"
+    "gameCta": "Play →",
+    "trustLabel": "Why trust the numbers",
+    "trustTitle": "Real formulas, public sources, a named author",
+    "trustAuthor": "Built and checked by Javier Audibert, ACCA, a finance professional with 20+ years in the field.",
+    "trustAuthorCta": "About the author",
+    "trustSourcesTitle": "Where the figures come from",
+    "trustSources": [
+      "Company financials: SEC EDGAR, from each 10-K filing",
+      "US economy: FRED, Federal Reserve Bank of St. Louis",
+      "UK tax: GOV.UK rates and thresholds for {taxYear}",
+      "Industry multiples: Aswath Damodaran, NYU Stern (January 2026)",
+      "Prices: Yahoo Finance"
+    ],
+    "trustNote": "Every tool shows its assumptions and explains its terms in plain English. Nothing here is advice or a recommendation.",
+    "faqLabel": "Questions",
+    "faqTitle": "Common questions",
+    "faq": [
+      {
+        "q": "Is FinancePlots really free?",
+        "a": "Yes. Every tool is free, with no account, no ads and no paid tier. You can export your figures to Excel or PDF."
+      },
+      {
+        "q": "Do you store what I type?",
+        "a": "No. Nothing you type into a tool is stored. Most calculations run in your browser, and the few that ask our server, such as company search, keep nothing. Only The Observer sign-up keeps an email address, with our email provider."
+      },
+      {
+        "q": "Are the tools only for the UK?",
+        "a": "Take-home pay, pensions and the mortgage pages use UK rules. The budgeting, cash-flow, modelling, valuation and company tools work in pounds, dollars or euros."
+      },
+      {
+        "q": "Where do the company figures come from?",
+        "a": "Ten years of figures from each US company's 10-K filings with the SEC, and valuation, profitability, debt and growth ratios from a weekly snapshot. They are figures only, never a score or a tip."
+      },
+      {
+        "q": "Can I use the tools in Claude or ChatGPT?",
+        "a": "Yes. Add FinancePlots as a connector and your assistant runs the same formulas as this site, then draws the chart. It's free and needs no key."
+      }
+    ],
+    "newLabel": "What's new",
+    "newBadge": "New · Beta",
+    "newDate": "December 2026",
+    "newTitle": "Trial balance → CFO pack, in seconds",
+    "newDesc": "Drop in a trial balance from Xero, QuickBooks, Sage, QuickFile or any accounting package. You get the report a CFO would put together, ready to download as an Excel pack.",
+    "newOutputs": [
+      "P&L",
+      "Balance sheet",
+      "12 key ratios",
+      "Break-even",
+      "Cash runway",
+      "Indicative value",
+      "Excel pack"
+    ],
+    "newPrivacy": "Read in your browser: nothing is uploaded or stored. No sign-up.",
+    "newCta": "Try it with your trial balance"
   },
   "blog": {
     "title": "Blog",

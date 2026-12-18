@@ -42,7 +42,9 @@ export function pageMetadata({ title, description, path, locale = "en", localize
     ...(canonical && {
       alternates: {
         canonical: url,
-        ...(localized && { languages: { en: `${BASE}${path}`, es: `${BASE}/es${path}` } }),
+        // x-default tells search engines which version to show a searcher
+        // whose language is neither English nor Spanish: the English page.
+        ...(localized && { languages: { en: `${BASE}${path}`, es: `${BASE}/es${path}`, "x-default": `${BASE}${path}` } }),
       },
     }),
     openGraph: {
