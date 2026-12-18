@@ -444,7 +444,7 @@
       },
       "cfo-pack": {
         "icon": "🧾",
-        "name": "Trial Balance → CFO Pack",
+        "name": "Trial Balance → CFO Pack (beta)",
         "desc": "Drop in a trial balance from Xero, QuickBooks, Sage or any accounting package and get the P&L, balance sheet, ratios, break-even, cash runway and an indicative value in seconds. Nothing is uploaded."
       }
     }
@@ -2612,6 +2612,9 @@
     "pageTitle": "Trial Balance → CFO Pack",
     "pageSubtitle": "P&L, balance sheet, ratios, break-even, runway and value from one file",
     "intro": "Export a trial balance from Xero, QuickBooks, Sage, QuickFile or any other accounting package and drop it here. In seconds you get a CFO-style pack: profit and loss, balance sheet, key ratios, break-even, cash runway and an indicative value. Your file is read in your browser and never uploaded.",
+    "betaBadge": "Beta",
+    "betaNote": "This tool is new and still learning to read every accounting package's export. Check the figures against your own accounts. If it can't read your file or maps an account wrongly, tell us which account names it got wrong (never your figures):",
+    "betaContact": "hello@financeplots.com",
     "dropTitle": "Drop your trial balance here",
     "dropHelp": "CSV or Excel (.xlsx), with an account name or code and either debit and credit columns or one balance column.",
     "chooseFile": "⬆ Choose a file",
