@@ -19,7 +19,11 @@ describe("pageMetadata", () => {
     const m = pageMetadata({ title: "T", description: "D", path: "/tools/lending", locale: "es", localized: true });
     expect(m.alternates).toEqual({
       canonical: "https://www.financeplots.com/es/tools/lending",
-      languages: { en: "https://www.financeplots.com/tools/lending", es: "https://www.financeplots.com/es/tools/lending" },
+      languages: {
+        en: "https://www.financeplots.com/tools/lending",
+        es: "https://www.financeplots.com/es/tools/lending",
+        "x-default": "https://www.financeplots.com/tools/lending",
+      },
     });
     expect(m.openGraph).toMatchObject({ title: "T", description: "D", url: "https://www.financeplots.com/es/tools/lending" });
     expect((m.openGraph as { images: unknown[] }).images).toHaveLength(1);

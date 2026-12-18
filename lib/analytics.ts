@@ -22,6 +22,7 @@ export type AppEvent =
   | "video_play" // an explainer video opened (VideoTeaser)
   | "email_signup" // asked for The Observer by email (a confirmation link was sent)
   | "email_confirm" // clicked through and confirmed it
+  | "home_handoff" // the homepage's "Try it now" calculator opened its full tool (no amount sent)
   | "contact_click";
 
 type Props = Record<string, string | number | boolean>;

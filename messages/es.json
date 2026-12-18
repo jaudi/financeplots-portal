@@ -29,9 +29,9 @@
     "footerTagline": "Herramientas financieras gratuitas para particulares, empresas y emprendedores",
     "footerCopyright": "© 2026 FinancePlots · No es asesoramiento financiero",
     "heroEyebrow": "Sin registro · Sin anuncios · Funciona en Claude",
-    "heroLine1": "Herramientas financieras gratis",
+    "heroLine1": "Calculadoras financieras gratis",
     "heroLine2": "que por fin se pueden ver.",
-    "heroSub": "Herramientas gratuitas para tu dinero y para tu empresa, y una página visual para cada empresa del S&P 500, el Nasdaq-100, el FTSE 100 y el IBEX 35: la forma de sus cifras, en 3D.",
+    "heroSub": "Haz tu presupuesto, calcula un préstamo o lo que vale un negocio, con gráficos en vivo, explicaciones claras y exportación a Excel. Y una página visual para cada empresa del S&P 500, el Nasdaq-100, el FTSE 100 y el IBEX 35.",
     "heroSearchLabel": "Mira la forma de una empresa",
     "heroSearchPlaceholder": "Escribe el nombre o el ticker de una empresa",
     "heroSearchCta": "Ver →",
@@ -66,12 +66,49 @@
     "mcpChatReply": "Aquí tienes el desglose mensual (impuesto sobre la renta, National Insurance, pensión y lo que llega a tu cuenta) con un gráfico de adónde va cada libra.",
     "mcpChatMore": "+ {count} más",
     "contactCtaShort": "Escríbenos →",
-    "metaTitle": "Herramientas y calculadoras financieras gratis | FinancePlots",
-    "metaDescription": "Herramientas financieras gratuitas para tu dinero y tu empresa —presupuesto, caja, valoración, préstamos, interés compuesto— y una página visual para cada empresa del S&P 500, el Nasdaq-100, el FTSE 100 y el IBEX 35. Sin registro y sin anuncios.",
+    "metaTitle": "Calculadoras financieras gratis y gráficos de empresas | FinancePlots",
+    "metaDescription": "Calculadoras gratis de presupuesto, préstamos, interés compuesto y valoración, y gráficos de 10 años de más de 500 empresas cotizadas. Sin registro ni anuncios.",
     "gameLabel": "Tómate un respiro · Juego nuevo",
     "gameTitle": "¿Toro u oso? ¿Sabes leer el mercado?",
     "gameDesc": "Un tramo oculto de 100 años del S&P 500. ¿Estaba más alto o más bajo un año después? 10 rondas, 2 minutos.",
-    "gameCta": "Jugar →"
+    "gameCta": "Jugar →",
+    "trustLabel": "Por qué fiarse de las cifras",
+    "trustTitle": "Fórmulas reales, fuentes públicas y un autor con nombre",
+    "trustAuthor": "Creado y revisado por Javier Audibert, ACCA, profesional de las finanzas con más de 20 años de experiencia.",
+    "trustAuthorCta": "Sobre el autor",
+    "trustSourcesTitle": "De dónde salen las cifras",
+    "trustSources": [
+      "Cuentas de empresas: SEC EDGAR, de cada informe anual 10-K",
+      "Economía de EE. UU.: FRED, Reserva Federal de San Luis",
+      "Impuestos del Reino Unido: tipos y umbrales de GOV.UK para {taxYear}",
+      "Múltiplos por sector: Aswath Damodaran, NYU Stern (enero de 2026)",
+      "Precios: Yahoo Finance"
+    ],
+    "trustNote": "Cada herramienta muestra sus supuestos y explica sus términos con palabras sencillas. Nada de esto es asesoramiento ni una recomendación.",
+    "faqLabel": "Preguntas",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿FinancePlots es gratis de verdad?",
+        "a": "Sí. Todas las herramientas son gratis, sin cuenta, sin anuncios y sin versión de pago. Puedes exportar tus cifras a Excel o PDF."
+      },
+      {
+        "q": "¿Guardáis lo que escribo?",
+        "a": "No. Nada de lo que escribes en una herramienta se guarda. Casi todos los cálculos se hacen en tu navegador, y los pocos que consultan nuestro servidor, como la búsqueda de empresas, no conservan nada. Solo la suscripción a The Observer guarda un correo, en nuestro proveedor de email."
+      },
+      {
+        "q": "¿Las herramientas son solo para el Reino Unido?",
+        "a": "El sueldo neto, las pensiones y las páginas de hipotecas siguen las reglas británicas. Las de presupuesto, caja, modelos, valoración y empresas funcionan en libras, dólares o euros."
+      },
+      {
+        "q": "¿De dónde salen las cifras de las empresas?",
+        "a": "Diez años de cifras de los informes 10-K que cada empresa estadounidense presenta a la SEC, y ratios de valoración, rentabilidad, deuda y crecimiento de una foto semanal. Son solo cifras, nunca una nota ni un consejo."
+      },
+      {
+        "q": "¿Puedo usar las herramientas en Claude o ChatGPT?",
+        "a": "Sí. Añade FinancePlots como conector y tu asistente usará las mismas fórmulas que esta web y dibujará el gráfico. Es gratis y no necesita clave."
+      }
+    ]
   },
   "blog": {
     "title": "Blog",

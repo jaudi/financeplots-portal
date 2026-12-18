@@ -133,7 +133,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     changeFrequency: "yearly" as const,
   }));
 
-  return [
+  const pages = [
     ...staticPages,
     ...blogPages,
     ...observerPages,
@@ -141,12 +141,33 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...salaryPages,
     ...mortgagePages,
     ...companyPages,
-  ].map((page: { url: string; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"]; priority: number; lastModified?: Date }) => ({
-    url: page.url,
-    // Only a real date: every page used to say "changed now" on every crawl,
-    // which teaches Google to ignore lastmod for the whole site.
-    ...(page.lastModified && { lastModified: page.lastModified }),
-    changeFrequency: page.changeFrequency,
-    priority: page.priority,
-  }));
+  ];
+  const listed = new Set(pages.map((p) => p.url));
+
+  return pages.map((page: { url: string; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"]; priority: number; lastModified?: Date }) => {
+    const languages = languagePair(page.url, listed);
+    return {
+      url: page.url,
+      // Only a real date: every page used to say "changed now" on every crawl,
+      // which teaches Google to ignore lastmod for the whole site.
+      ...(page.lastModified && { lastModified: page.lastModified }),
+      changeFrequency: page.changeFrequency,
+      priority: page.priority,
+      // hreflang in the sitemap, as on the pages themselves (lib/page-metadata.ts).
+      ...(languages && { alternates: { languages } }),
+    };
+  });
+}
+
+/** The en/es/x-default alternates of a sitemap URL, when both language
+ *  versions are listed. English-only pages (salary, mortgage, company pages,
+ *  Observer editions) have no /es entry here, so they get none. */
+function languagePair(url: string, listed: Set<string>): Record<string, string> | null {
+  const path = url.slice(BASE.length);
+  const isEs = path === "/es" || path.startsWith("/es/");
+  const enPath = isEs ? path.slice(3) : path;
+  const en = `${BASE}${enPath}`;
+  const es = `${BASE}/es${enPath}`;
+  if (!listed.has(en) || !listed.has(es)) return null;
+  return { en, es, "x-default": en };
 }
