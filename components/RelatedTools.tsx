@@ -4,6 +4,7 @@ import ToolFeedback from "@/components/ToolFeedback";
 const ALL_TOOLS: { slug: string; icon: string; name: string }[] = [
   { slug: "financial-planner",         icon: "🗺️", name: "Personal Financial Planner" },
   { slug: "financial-planner-company", icon: "🏢", name: "Financial Journey — Companies" },
+  { slug: "cfo-pack",                  icon: "🧾", name: "Trial Balance → CFO Pack" },
   { slug: "break-even",                icon: "⚖️", name: "Break-Even Analysis" },
   { slug: "financial-model",           icon: "📈", name: "5-Year Financial Model" },
   { slug: "annual-budget",             icon: "💰", name: "Annual Budget" },
@@ -47,7 +48,8 @@ const RELATED: Record<string, string[]> = {
   "stocks":                    ["company-map", "bull-or-bear", "compound-interest"],
   "company-map":               ["stocks", "stock-screener", "stock-comparison"],
   "bull-or-bear":              ["compound-interest", "investment-return", "stocks"],
-  "bookkeeping":               ["break-even", "cash-flow", "financial-model"],
+  "bookkeeping":               ["cfo-pack", "break-even", "cash-flow"],
+  "cfo-pack":                  ["break-even", "cash-flow", "valuation"],
   "portfolio-analysis":        ["stocks", "stock-comparison", "stock-screener"],
   "stock-comparison":          ["stocks", "stock-analysis", "stock-screener"],
   "stock-analysis":            ["stock-screener", "stock-comparison", "portfolio-analysis"],
