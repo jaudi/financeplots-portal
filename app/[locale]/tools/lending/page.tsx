@@ -9,6 +9,7 @@ import MortgageAmountLinks from "@/components/MortgageAmountLinks";
 import CurrencyPicker, { useCurrency } from "@/components/CurrencyPicker";
 import LendingChat from "./LendingChat";
 import MultiLoans, { DEFAULT_LOANS, type LoanRow } from "@/components/MultiLoans";
+import MortgageCompare, { DEFAULT_OFFERS, type OfferRow } from "@/components/MortgageCompare";
 import { buildSchedule, overpaymentPlan, termMonths, type LumpSum } from "@/lib/calculators";
 import {
   AreaChart, Area, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend,
@@ -89,7 +90,7 @@ function TermInput({ label, years, months, onYears, onMonths, yearsLabel, months
   );
 }
 
-type Tab = "loan" | "mortgage" | "loans";
+type Tab = "loan" | "mortgage" | "compare" | "loans";
 
 export default function LendingPage() {
   const [currency] = useCurrency();
@@ -110,6 +111,9 @@ export default function LendingPage() {
   const [mMonths, setMMonths] = useState(0);
   const [loans, setLoans] = useState<LoanRow[]>(() => DEFAULT_LOANS(es));
   const [loansExtra, setLoansExtra] = useState(0);
+  const [cmpAmount, setCmpAmount] = useState(250000);
+  const [offers, setOffers] = useState<OfferRow[]>(() => DEFAULT_OFFERS(es));
+  const [cmpPeriod, setCmpPeriod] = useState(60);
   const [mSavRate, setMSavRate] = useState(6.0);
   const [mExtra, setMExtra] = useState(100);
   const [mLumps, setMLumps] = useState<LumpSum[]>([]);
@@ -119,7 +123,7 @@ export default function LendingPage() {
 
   // ?tab=mortgage&amount=&rate=&years=&months= opens the calculator filled
   // in: the "£200,000 mortgage" pages link here with their example figures.
-  // ?tab=loans opens the several-loans tab.
+  // ?tab=loans and ?tab=compare open the several-loans and compare tabs.
   useEffect(() => {
     const q = new URLSearchParams(window.location.search);
     const num = (k: string, min: number, max: number) => {
@@ -131,6 +135,7 @@ export default function LendingPage() {
     const years = num("years", 0, 50);
     const months = num("months", 0, 11);
     if (q.get("tab") === "loans") setTab("loans");
+    if (q.get("tab") === "compare") setTab("compare");
     if (q.get("tab") === "mortgage") {
       setTab("mortgage");
       if (amount !== null) setMAmount(amount);
@@ -209,6 +214,13 @@ export default function LendingPage() {
     setTab("loans");
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
+  // "Compare with other offers": the mortgage on screen becomes the first offer.
+  const toCompare = () => {
+    setCmpAmount(mAmount);
+    setOffers(os => [{ ...os[0], name: es ? "Mi hipoteca" : "My mortgage", fees: 0, addFees: false, ratePct: mRate, years: Math.floor(mN / 12), months: mN % 12 }, ...os.slice(1)]);
+    setTab("compare");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
 
   const pieData = [
     { name: "Principal", value: activeAmount },
@@ -271,7 +283,7 @@ export default function LendingPage() {
             <h1 className="text-white font-bold text-sm sm:text-base truncate">{t("title")}</h1>
           </div>
           <CurrencyPicker label={tc("currency")} hideLabel className="ml-auto" />
-          <button onClick={handleExportPdf} disabled={isExporting || tab === "loans"} className="flex items-center gap-2 shrink-0 whitespace-nowrap bg-blue-600 hover:bg-blue-500 disabled:opacity-40 text-white font-semibold px-4 py-2 rounded-lg text-sm transition">
+          <button onClick={handleExportPdf} disabled={isExporting || tab === "loans" || tab === "compare"} className="flex items-center gap-2 shrink-0 whitespace-nowrap bg-blue-600 hover:bg-blue-500 disabled:opacity-40 text-white font-semibold px-4 py-2 rounded-lg text-sm transition">
             {isExporting ? tc("generating") : <><span className="sm:hidden">📄 PDF</span><span className="hidden sm:inline">{tc("exportPdf")}</span></>}
           </button>
         </div>
@@ -281,7 +293,7 @@ export default function LendingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           {/* Tabs */}
           <div className="flex flex-wrap items-center gap-2 mb-6">
-            {([{ id: "loan", label: t("tabLoan") }, { id: "mortgage", label: t("tabMortgage") }, { id: "loans", label: t("tabLoans") }] as { id: Tab; label: string }[]).map(tb => (
+            {([{ id: "loan", label: t("tabLoan") }, { id: "mortgage", label: t("tabMortgage") }, { id: "compare", label: t("tabCompare") }, { id: "loans", label: t("tabLoans") }] as { id: Tab; label: string }[]).map(tb => (
               <button key={tb.id} onClick={() => setTab(tb.id)}
                 className={`px-5 py-2 rounded-lg text-sm font-semibold transition ${tab === tb.id ? "bg-blue-600 text-white" : "bg-[#0d1426] text-gray-400 border border-gray-800 hover:text-white"}`}>
                 {tb.label}
@@ -299,7 +311,9 @@ export default function LendingPage() {
             />
           </div>
 
-          {tab === "loans" ? (
+          {tab === "compare" ? (
+            <MortgageCompare currency={currency} amount={cmpAmount} setAmount={setCmpAmount} offers={offers} setOffers={setOffers} period={cmpPeriod} setPeriod={setCmpPeriod} />
+          ) : tab === "loans" ? (
             <MultiLoans currency={currency} loans={loans} setLoans={setLoans} extra={loansExtra} setExtra={setLoansExtra} />
           ) : (
           <div className="flex flex-col lg:flex-row gap-6">
@@ -333,7 +347,8 @@ export default function LendingPage() {
                       <TermInput label={t(mMode === "current" ? "labelTimeLeft" : "labelDuration")} years={mYears} months={mMonths} onYears={setMYears} onMonths={setMMonths} yearsLabel={t("unitYears")} monthsLabel={t("unitMonths")} />
                       <SliderInput label={t("labelSavingsRate")} value={mSavRate} onChange={setMSavRate} min={0.1} max={20} />
                     </div>
-                    <button onClick={toLoans} className="mt-4 text-xs font-semibold text-blue-400 hover:text-blue-300 transition text-left">{t("addOtherLoans")}</button>
+                    <button onClick={toCompare} className="mt-4 block text-xs font-semibold text-blue-400 hover:text-blue-300 transition text-left">{t("compareOffers")}</button>
+                    <button onClick={toLoans} className="mt-2 block text-xs font-semibold text-blue-400 hover:text-blue-300 transition text-left">{t("addOtherLoans")}</button>
                   </div>
                 )}
                 {tab === "mortgage" && (
@@ -577,7 +592,7 @@ export default function LendingPage() {
           ))}
         </div>
       </div>
-            {tab !== "loans" && <LendingChat
+            {(tab === "loan" || tab === "mortgage") && <LendingChat
               currency={currency}
               api={{
                 tab, setTab,

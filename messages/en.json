@@ -129,9 +129,9 @@
     "newLoans": {
       "badge": "Updated",
       "date": "December 2026",
-      "title": "Your real mortgage, and all your loans together",
-      "desc": "Enter your mortgage as it is today: what you still owe, your exact rate and the time left in years and months. Then add your car loan or personal loan, each at its real rate, to see the monthly total, the interest still to pay, when you're debt-free, and what paying a bit extra would change.",
-      "cta": "Add your loans"
+      "title": "Your real mortgage, mortgage offers side by side, and all your loans together",
+      "desc": "Enter your mortgage as it is today: what you still owe, your exact rate and the time left in years and months. Compare up to four mortgage offers — rate, term and fees — over a 2- or 5-year fix or the whole term. Or add your car loan and personal loan, each at its real rate, to see the monthly total, the interest still to pay and when you're debt-free.",
+      "cta": "Compare and add your loans"
     }
   },
   "blog": {
@@ -992,6 +992,37 @@
       "lineOwn": "Each loan on its own schedule",
       "strategyNote": "Assumes fixed rates and that each lender accepts extra payments without a charge; many fixed-rate deals cap what you can overpay each year. Figures, not advice.",
       "sameOrder": "Here both orders are the same — the dearest loan is also the smallest — so the two lines overlap."
+    },
+    "tabCompare": "Compare mortgages",
+    "compareOffers": "Compare it with other mortgage offers →",
+    "compare": {
+      "title": "Compare mortgage offers",
+      "help": "The same amount, two to four offers side by side: each with its rate, term and fees. Pick the period you'd keep the deal — a 2- or 5-year fix, or the whole term — to see what each costs over it.",
+      "amount": "Amount to borrow (or still owed)",
+      "period": "Compare over",
+      "wholeTerm": "The whole term",
+      "offerN": "Offer {n}",
+      "name": "Name",
+      "remove": "Remove",
+      "rate": "Rate",
+      "fees": "Fees",
+      "years": "Years",
+      "months": "+ months",
+      "addFees": "Add the fees to the mortgage",
+      "add": "+ Add an offer",
+      "tableTitle": "Side by side",
+      "rowPayment": "Monthly payment",
+      "rowPeriodCost": "Cost over {period}",
+      "rowPeriodCostTerm": "Cost over the whole term",
+      "rowPeriodCostHelp": "Interest plus fees",
+      "rowBalance": "Still owed after {period}",
+      "rowBalanceTerm": "Still owed at the end",
+      "rowTotalInterest": "Interest over the whole term",
+      "rowTotalCost": "Total paid over the whole term",
+      "rowTotalCostHelp": "Every payment plus fees paid up front",
+      "lowest": "lowest",
+      "note": "Fixed rates for the whole term, monthly payments. A fee added to the mortgage is paid back with interest. After a fixed period most deals move to a different rate, which isn't modelled here: compare over the fixed period. Figures, not advice.",
+      "chartTitle": "Balance still owed"
     }
   },
   "annualBudget": {

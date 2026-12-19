@@ -129,9 +129,9 @@
     "newLoans": {
       "badge": "Actualizado",
       "date": "Diciembre de 2026",
-      "title": "Tu hipoteca real, y todos tus préstamos juntos",
-      "desc": "Mete tu hipoteca tal como está hoy: el capital pendiente, tu tipo exacto y el plazo restante en años y meses. Después añade el préstamo del coche o uno personal, cada uno a su tipo real, y verás la cuota total, los intereses por pagar, cuándo terminas y qué cambia si pagas algo más cada mes.",
-      "cta": "Añade tus préstamos"
+      "title": "Tu hipoteca real, ofertas una al lado de otra, y todos tus préstamos juntos",
+      "desc": "Mete tu hipoteca tal como está hoy: el capital pendiente, tu tipo exacto y el plazo restante en años y meses. Compara hasta cuatro ofertas de hipoteca —tipo, plazo y comisiones— a 2 o 5 años o en todo el plazo. O añade el préstamo del coche y uno personal, cada uno a su tipo real, y verás la cuota total, los intereses por pagar y cuándo terminas.",
+      "cta": "Compara y añade tus préstamos"
     }
   },
   "blog": {
@@ -978,6 +978,37 @@
       "lineOwn": "Cada préstamo con su plazo",
       "strategyNote": "Supone tipos fijos y que cada banco acepta pagos extra sin comisión; muchas hipotecas a tipo fijo limitan lo que puedes amortizar cada año. Son cifras, no un consejo.",
       "sameOrder": "Aquí los dos órdenes coinciden —el préstamo más caro es también el más pequeño—, así que las dos líneas se superponen."
+    },
+    "tabCompare": "Comparar hipotecas",
+    "compareOffers": "Compárala con otras ofertas de hipoteca →",
+    "compare": {
+      "title": "Comparar ofertas de hipoteca",
+      "help": "El mismo importe y de dos a cuatro ofertas una al lado de otra, cada una con su tipo, plazo y comisiones. Elige el periodo que mantendrías la oferta —un tipo fijo a 2 o 5 años, o el plazo entero— y verás lo que cuesta cada una.",
+      "amount": "Importe a pedir (o capital pendiente)",
+      "period": "Comparar durante",
+      "wholeTerm": "El plazo entero",
+      "offerN": "Oferta {n}",
+      "name": "Nombre",
+      "remove": "Quitar",
+      "rate": "Tipo",
+      "fees": "Comisiones",
+      "years": "Años",
+      "months": "+ meses",
+      "addFees": "Sumar las comisiones a la hipoteca",
+      "add": "+ Añadir una oferta",
+      "tableTitle": "Una al lado de otra",
+      "rowPayment": "Cuota mensual",
+      "rowPeriodCost": "Coste en {period}",
+      "rowPeriodCostTerm": "Coste en todo el plazo",
+      "rowPeriodCostHelp": "Intereses más comisiones",
+      "rowBalance": "Pendiente tras {period}",
+      "rowBalanceTerm": "Pendiente al final",
+      "rowTotalInterest": "Intereses en todo el plazo",
+      "rowTotalCost": "Total pagado en todo el plazo",
+      "rowTotalCostHelp": "Todas las cuotas más las comisiones pagadas al principio",
+      "lowest": "más bajo",
+      "note": "Tipo fijo durante todo el plazo y cuotas mensuales. Una comisión sumada a la hipoteca se devuelve con intereses. En las hipotecas mixtas o variables el tipo cambia tras el periodo inicial, y eso no se calcula aquí: compara durante ese periodo. Son cifras, no un consejo.",
+      "chartTitle": "Capital pendiente"
     }
   },
   "annualBudget": {

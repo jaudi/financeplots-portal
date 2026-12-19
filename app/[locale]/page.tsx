@@ -173,7 +173,7 @@ export default async function Home() {
           </Link>
           {/* A smaller second card for an update to an existing tool (2026-12-19). */}
           <Link
-            href={{ pathname: "/tools/lending", query: { tab: "loans" } }}
+            href={{ pathname: "/tools/lending", query: { tab: "compare" } }}
             className="group mt-4 flex flex-col md:flex-row md:items-center gap-4 md:gap-8 bg-[#0d1426] border border-blue-700/40 hover:border-blue-500/70 rounded-2xl p-5 md:p-6 transition"
           >
             <div className="flex-1">
