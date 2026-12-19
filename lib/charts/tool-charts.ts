@@ -2,6 +2,7 @@ import { takeHomePay, type CompoundRow, type TakeHomeInputs } from "@/lib/calcul
 import { formatValue, type ChartSpec } from "@/lib/charts/spec";
 import type { RadarSpec } from "@/lib/charts/radar";
 import { INDEX_LABELS, type CompanyProfile } from "@/lib/company";
+import type { LoanRun, MultiLoanPlan } from "@/lib/multi-loan";
 import type { PricePoint } from "@/lib/price-types";
 import { formatMetric } from "@/lib/stock-metrics";
 
@@ -50,6 +51,36 @@ export function loanCharts(yearly: { year: number; interest: number; principal: 
       y: { format: "money" },
       series: [{ name: "Balance", type: "area", values: [amount, ...yearly.map((y) => y.closing_balance)] }],
       note: SOURCE,
+    },
+  ];
+}
+
+/** Several loans: each loan's balance by year (stacked), and the total owed on
+ *  their own schedules against the two payoff orders. Colours by position. */
+export function multiLoanCharts(names: string[], plan: Pick<MultiLoanPlan, "baseline" | "highestRate" | "smallestBalance" | "totalBalance">): ChartSpec[] {
+  const base = plan.baseline.yearly;
+  const years = Math.max(base.length, plan.highestRate.yearly.length, plan.smallestBalance.yearly.length);
+  const totalAt = (run: LoanRun, y: number) => Math.round((run.yearly[y] ?? run.yearly.at(-1) ?? []).reduce((s, b) => s + b, 0));
+  return [
+    {
+      title: "What is owed on each loan",
+      subtitle: `${formatValue(plan.totalBalance, "money")} owed today, each loan on its own schedule`,
+      x: { labels: base.map((_, y) => String(y)), title: "Year" },
+      y: { format: "money" },
+      series: names.map((name, i) => ({ name, type: "bar" as const, stack: "b", slot: i, values: base.map((row) => Math.round(row[i] ?? 0)) })),
+      note: SOURCE,
+    },
+    {
+      title: "Total owed: same monthly total, two orders",
+      subtitle: "A cleared loan's payment moves on to the next",
+      x: { labels: Array.from({ length: years }, (_, y) => String(y)), title: "Year" },
+      y: { format: "money" },
+      series: [
+        { name: "Each on its own schedule", type: "line", values: Array.from({ length: years }, (_, y) => totalAt(plan.baseline, y)) },
+        { name: "Highest rate first", type: "line", values: Array.from({ length: years }, (_, y) => totalAt(plan.highestRate, y)) },
+        { name: "Smallest balance first", type: "line", values: Array.from({ length: years }, (_, y) => totalAt(plan.smallestBalance, y)) },
+      ],
+      note: `${SOURCE} · fixed rates; figures, not advice`,
     },
   ];
 }

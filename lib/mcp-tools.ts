@@ -6,6 +6,7 @@
 export const MCP_TOOL_NAMES = [
   "take_home_pay",
   "loan_repayment",
+  "multiple_loans",
   "compound_interest",
   "investment_return",
   "life_plan",

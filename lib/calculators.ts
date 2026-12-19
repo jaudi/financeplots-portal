@@ -6,9 +6,15 @@
 
 // ── Loans and mortgages ─────────────────────────────────────────────────────
 
+/** Number of monthly payments in a term of `years`, which may carry a
+ *  fraction for a remaining term such as 18 years 7 months (18 + 7/12). */
+export function termMonths(years: number) {
+  return Math.max(1, Math.round(years * 12));
+}
+
 export function monthlyPayment(rate: number, years: number, amount: number) {
   const r = rate / 12;
-  const n = years * 12;
+  const n = termMonths(years);
   if (r === 0) return amount / n;
   return (amount * r) / (1 - Math.pow(1 + r, -n));
 }
@@ -26,7 +32,8 @@ export function buildSchedule(rate: number, years: number, amount: number): Sche
   const pmt = monthlyPayment(rate, years, amount);
   let balance = amount;
   const rows: ScheduleRow[] = [];
-  for (let i = 1; i <= years * 12; i++) {
+  const n = termMonths(years);
+  for (let i = 1; i <= n; i++) {
     const interest = balance * r;
     const principal = pmt - interest;
     balance = Math.max(balance - principal, 0);
@@ -74,7 +81,7 @@ export interface OverpaymentYear {
  *  an overpayment never exceeds what is still owed. */
 export function overpaymentPlan(rate: number, years: number, amount: number, extraMonthly: number, lumps: LumpSum[] = []) {
   const r = rate / 12;
-  const n = years * 12;
+  const n = termMonths(years);
   const pmt = monthlyPayment(rate, years, amount);
   const lumpAt = new Map<number, number>();
   for (const l of lumps) {
@@ -109,7 +116,7 @@ export function overpaymentPlan(rate: number, years: number, amount: number, ext
   }
 
   const yearly: OverpaymentYear[] = [];
-  for (let y = 0; y < years; y++) {
+  for (let y = 0; y < Math.ceil(n / 12); y++) {
     const slice = rows.slice(y * 12, y * 12 + 12);
     const openingBalance = y === 0 ? amount : rows[y * 12 - 1].balance;
     const overpaid = slice.reduce((s, m) => s + m.overpaid, 0);

@@ -1,10 +1,10 @@
 import { RESOURCE_MIME_TYPE, registerAppResource } from "@modelcontextprotocol/ext-apps/server";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { breakEven, buildSchedule, compoundGrowth, grossForTakeHome, INDUSTRIES, overpaymentPlan, realValue, startupValuation, STUDENT_LOAN_THRESHOLDS, TAX_YEAR, takeHomePay, valuation, youngCompanyDcf, type StudentLoanPlan } from "@/lib/calculators";
+import { breakEven, buildSchedule, compoundGrowth, termMonths, grossForTakeHome, INDUSTRIES, overpaymentPlan, realValue, startupValuation, STUDENT_LOAN_THRESHOLDS, TAX_YEAR, takeHomePay, valuation, youngCompanyDcf, type StudentLoanPlan } from "@/lib/calculators";
 import { chartPng } from "@/lib/charts/png";
 import { CHARTS_META_KEY, type AnyChartSpec } from "@/lib/charts/spec";
-import { breakEvenChart, companyHistoryChart, companySnowflakeChart, compoundChart, financialPlanCharts, investmentReturnChart, lifePlanCharts, loanCharts, pensionPotCharts, portfolioCharts, priceChart, startupCharts, takeHomeChart, valuationChart } from "@/lib/charts/tool-charts";
+import { breakEvenChart, companyHistoryChart, companySnowflakeChart, compoundChart, financialPlanCharts, investmentReturnChart, lifePlanCharts, loanCharts, multiLoanCharts, pensionPotCharts, portfolioCharts, priceChart, startupCharts, takeHomeChart, valuationChart } from "@/lib/charts/tool-charts";
 import { encodePlan, financialPlan, FP_DEFAULTS, SCENARIO_LABELS, type FactFind } from "@/lib/financial-plan";
 import { pensionPot } from "@/lib/pension-pot";
 import { PLANNING_SESSION_PROMPT } from "@/lib/planning-prompt";
@@ -15,6 +15,7 @@ import { checkFlows, encodeFlows, investmentReturn, netInvestedSteps, rangeFor, 
 import { cleanPlan, DEFAULT_ASSUMPTIONS, encodeShared, MAX_EVENTS, MAX_HORIZON, project, todaysMoney, type Plan } from "@/lib/life-plan";
 import { CHART_VIEW_HTML } from "@/lib/mcp-app/chart-view-html.generated";
 import { getMarketQuotes } from "@/lib/markets";
+import { MAX_LOAN_MONTHS, MAX_LOANS, multiLoanPlan, type LoanRun } from "@/lib/multi-loan";
 import { analysePortfolio, convertPoints, majorCurrency } from "@/lib/portfolio-stats";
 import { getPriceHistory, isUnknownSymbol, normaliseSymbol, PRICE_RANGES, thin } from "@/lib/prices";
 import { englishKey, MAX_VS, METRIC_ALIASES, METRIC_KEYS, METRICS, resolveMetric } from "@/lib/stock-metrics";
@@ -32,7 +33,7 @@ import { getUniverse, UNCLASSIFIED, UNIVERSE_SCREENS } from "@/lib/universe";
 const SITE = "https://www.financeplots.com";
 
 const INSTRUCTIONS = `FinancePlots (${SITE}) — free finance and FP&A tools.
-Calculators: take_home_pay (UK salary after tax, NI, pension and student loan; or the salary needed for a take-home target), loan_repayment, compound_interest, investment_return (the real annual return, XIRR, on dated deposits and withdrawals, optionally replayed in an index the user names), life_plan (a household's savings, homes, debts and net worth year by year with life events — a home, a baby, a career break, retirement — and an optional Plan B), pension_pot (a UK pension pot to retirement and the income it can pay with the State Pension), financial_plan (a full financial plan from a fact-find: asks its questions first, always stress-tests, links to a report page with charts and a PDF; use the planning_session prompt), break_even, business_valuation (with industry_multiples), startup_valuation (Damodaran's DCF for young or loss-making companies, revenue multiple, funding-round price, cash runway).
+Calculators: take_home_pay (UK salary after tax, NI, pension and student loan; or the salary needed for a take-home target), loan_repayment (a new loan or one already running, with the time left in years and months), multiple_loans (several loans at their real rates and time left, added up, and an extra amount paid highest-rate-first or smallest-balance-first), compound_interest, investment_return (the real annual return, XIRR, on dated deposits and withdrawals, optionally replayed in an index the user names), life_plan (a household's savings, homes, debts and net worth year by year with life events — a home, a baby, a career break, retirement — and an optional Plan B), pension_pot (a UK pension pot to retirement and the income it can pay with the State Pension), financial_plan (a full financial plan from a fact-find: asks its questions first, always stress-tests, links to a report page with charts and a PDF; use the planning_session prompt), break_even, business_valuation (with industry_multiples), startup_valuation (Damodaran's DCF for young or loss-making companies, revenue multiple, funding-round price, cash runway).
 Data: us_macro_indicators (FRED), market_snapshot, price_history and portfolio_analysis (Yahoo Finance), screen_stocks and screener_metrics (S&P 500, Nasdaq-100, FTSE 100 and IBEX 35 fundamentals, refreshed weekly), company_profile (one company's ratios against its index, plus up to ten years of annual-report figures for US listings from SEC EDGAR), company_snowflake (those ratios drawn as a snowflake, for one company or two on the same shape).
 All figures are for education and planning. Nothing returned is investment advice or a recommendation: the stock screener only filters by criteria the user sets and lists matches alphabetically.`;
 
@@ -180,11 +181,12 @@ export function createFinancePlotsServer() {
     {
       title: "Loan / mortgage repayment",
       description:
-        "Repayment schedule for a fixed-rate, fully amortising loan or mortgage with monthly payments. Returns the monthly payment, total interest and a year-by-year summary of interest, principal and remaining balance, with charts of each year's interest and capital and of the balance owed. With `extra_monthly_payment` and/or `lump_sums`, also how many months and how much interest overpaying saves, assuming the lender keeps the payment and shortens the term, plus what was overpaid each year as a share of the balance at the start of that year (many UK fixed-rate deals allow about 10% a year without an early repayment charge).",
+        "Repayment schedule for a fixed-rate, fully amortising loan or mortgage with monthly payments — a new one, or one already running: give what is still owed, the rate paid now and the time left as `years` plus `months` (e.g. 18 years 7 months). Returns the monthly payment, total interest and a year-by-year summary of interest, principal and remaining balance, with charts of each year's interest and capital and of the balance owed. With `extra_monthly_payment` and/or `lump_sums`, also how many months and how much interest overpaying saves, assuming the lender keeps the payment and shortens the term, plus what was overpaid each year as a share of the balance at the start of that year (many UK fixed-rate deals allow about 10% a year without an early repayment charge).",
       inputSchema: {
         amount: z.number().positive().describe("Amount borrowed"),
         annual_rate_pct: z.number().min(0).max(100).describe("Annual interest rate in percent, e.g. 4.5"),
-        years: z.number().int().min(1).max(50).describe("Term in years"),
+        years: z.number().int().min(0).max(50).describe("Term in years; for a loan already running, the whole years left"),
+        months: z.number().int().min(0).max(11).optional().describe("Months on top of `years`, 0–11, for a remaining term such as 18 years 7 months"),
         extra_monthly_payment: z.number().positive().optional().describe("Amount overpaid every month on top of the scheduled payment"),
         lump_sums: z
           .array(
@@ -202,10 +204,13 @@ export function createFinancePlotsServer() {
       annotations: readOnly,
       _meta: chartUi,
     },
-    async ({ amount, annual_rate_pct, years, extra_monthly_payment, lump_sums, chart }) => {
+    async ({ amount, annual_rate_pct, years: wholeYears, months, extra_monthly_payment, lump_sums, chart }) => {
+      const n = wholeYears * 12 + (months ?? 0);
+      if (n < 1) return error("The term must be at least one month: give `years`, `months` or both.");
+      const years = n / 12;
       const schedule = buildSchedule(annual_rate_pct / 100, years, amount);
       const yearly = [];
-      for (let y = 0; y < years; y++) {
+      for (let y = 0; y < Math.ceil(termMonths(years) / 12); y++) {
         const rows = schedule.slice(y * 12, y * 12 + 12);
         yearly.push({
           year: y + 1,
@@ -219,6 +224,7 @@ export function createFinancePlotsServer() {
       const extra = overpaying ? overpaymentPlan(annual_rate_pct / 100, years, amount, extra_monthly_payment ?? 0, lump_sums ?? []) : null;
       const result = json({
         monthly_payment: round2(schedule[0].payment),
+        months_to_repay: schedule.length,
         total_paid: round2(schedule.reduce((s, r) => s + r.payment, 0)),
         total_interest: round2(totalInterest),
         ...(extra && {
@@ -226,7 +232,7 @@ export function createFinancePlotsServer() {
             extra_monthly_payment: extra_monthly_payment ?? 0,
             monthly_payment: round2(schedule[0].payment + (extra_monthly_payment ?? 0)),
             months_to_repay: extra.months,
-            months_saved: years * 12 - extra.months,
+            months_saved: termMonths(years) - extra.months,
             total_interest: round2(extra.totalInterest),
             interest_saved: round2(totalInterest - extra.totalInterest),
             total_overpaid: round2(extra.totalOverpaid),
@@ -239,6 +245,84 @@ export function createFinancePlotsServer() {
         tool_page: `${SITE}/tools/lending`,
       });
       return withCharts(result, loanCharts(yearly, amount), chart);
+    },
+  );
+
+  server.registerTool(
+    "multiple_loans",
+    {
+      title: "Several loans together",
+      description:
+        "Several fixed-rate repayment loans at once — a mortgage, a car loan, a personal loan — each at its own real rate and with its own time left. Returns each loan's monthly payment, interest still to pay and when it ends, the totals (monthly payments, amount owed, interest, months until debt-free), and a year-by-year table of balances. " +
+        "Also measures paying the same monthly total (plus `extra_monthly_payment`, if given) in two orders — highest rate first and smallest balance first — where a cleared loan's payment moves on to the next: months and interest saved for each, and the order. Both are reported as effects, not recommendations; lenders may charge for or cap overpayments. With charts of each loan's balance and of the total owed under each order.",
+      inputSchema: {
+        loans: z
+          .array(
+            z.object({
+              name: z.string().max(40).optional().describe("The user's own name for it, e.g. \"Car\""),
+              balance: z.number().min(0).describe("Amount still owed"),
+              annual_rate_pct: z.number().min(0).max(100).describe("Annual interest rate in percent, e.g. 7.9"),
+              years: z.number().int().min(0).max(50).describe("Whole years left"),
+              months: z.number().int().min(0).max(11).optional().describe("Months left on top of `years`, 0–11"),
+            }),
+          )
+          .min(1)
+          .max(MAX_LOANS)
+          .describe(`The loans, at most ${MAX_LOANS}`),
+        extra_monthly_payment: z.number().min(0).optional().describe("Paid every month on top of all the scheduled payments, in both orders"),
+        chart: chartParam,
+      },
+      annotations: readOnly,
+      _meta: chartUi,
+    },
+    async ({ loans, extra_monthly_payment, chart }) => {
+      const terms = loans.map((l) => l.years * 12 + (l.months ?? 0));
+      const short = terms.findIndex((n) => n < 1);
+      if (short >= 0) return error(`Loan ${short + 1} has no time left: give it at least one month in \`years\` or \`months\`.`);
+      const plan = multiLoanPlan(
+        loans.map((l, i) => ({ name: l.name, balance: l.balance, ratePct: l.annual_rate_pct, months: Math.min(MAX_LOAN_MONTHS, terms[i]) })),
+        extra_monthly_payment ?? 0,
+      );
+      const names = loans.map((l, i) => l.name?.trim() || `Loan ${i + 1}`);
+      const strategy = (run: LoanRun) => ({
+        months_to_debt_free: run.months,
+        months_saved: plan.baseline.months - run.months,
+        total_interest: round2(run.totalInterest),
+        interest_saved: round2(plan.baseline.totalInterest - run.totalInterest),
+        order: run.order.map((i) => names[i]),
+        loans: run.order.map((i) => ({ name: names[i], months_to_repay: run.loans[i].monthsToClear, interest: round2(run.loans[i].interest) })),
+      });
+      const yearly = plan.baseline.yearly.map((row, year) => ({
+        year,
+        // In the order of `loans` (names can repeat, so not keyed by name).
+        balances: row.map(round2),
+        total: round2(row.reduce((s, b) => s + b, 0)),
+      }));
+      const result = json({
+        loans: plan.loans.map((l, i) => ({
+          name: names[i],
+          balance: l.balance,
+          annual_rate_pct: l.ratePct,
+          months_left: l.months,
+          monthly_payment: round2(plan.payments[i]),
+          interest_to_pay: round2(plan.baseline.loans[i].interest),
+          months_to_repay: plan.baseline.loans[i].monthsToClear,
+        })),
+        total_balance: round2(plan.totalBalance),
+        total_monthly_payment: round2(plan.totalMonthlyPayment),
+        total_interest: round2(plan.baseline.totalInterest),
+        months_to_debt_free: plan.baseline.months,
+        same_monthly_total: {
+          extra_monthly_payment: plan.extraMonthly,
+          monthly_total: round2(plan.totalMonthlyPayment + plan.extraMonthly),
+          highest_rate_first: strategy(plan.highestRate),
+          smallest_balance_first: strategy(plan.smallestBalance),
+        },
+        yearly,
+        assumptions: "Fixed rates, monthly payments; each payment clears what is owed over the time left. In the two orders, a cleared loan's payment moves to the next loan and overpayments carry no charge. Figures, not advice.",
+        tool_page: `${SITE}/tools/lending?tab=loans`,
+      });
+      return withCharts(result, multiLoanCharts(names, plan), chart);
     },
   );
 

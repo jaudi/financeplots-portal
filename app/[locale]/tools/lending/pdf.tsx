@@ -34,14 +34,15 @@ interface Props {
   mode: "loan" | "mortgage";
   amount: number;
   rate: number;
-  years: number;
+  /** The term as words, e.g. "18 years 7 months". */
+  term: string;
   monthlyPayment: number;
   totalPaid: number;
   totalInterest: number;
   schedule: AmorRow[];
 }
 
-export default function LendingPDF({ currency, mode, amount, rate, years, monthlyPayment, totalPaid, totalInterest, schedule }: Props) {
+export default function LendingPDF({ currency, mode, amount, rate, term, monthlyPayment, totalPaid, totalInterest, schedule }: Props) {
   const date = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   const title = mode === "loan" ? "Loan Calculator" : "Mortgage Calculator";
   const preview = schedule.slice(0, 24);
@@ -52,7 +53,7 @@ export default function LendingPDF({ currency, mode, amount, rate, years, monthl
         <View style={styles.header}>
           <View>
             <Text style={styles.headerTitle}>{title}</Text>
-            <Text style={styles.headerSub}>{currency}{fmt(amount)} · {rate}% · {years} years</Text>
+            <Text style={styles.headerSub}>{currency}{fmt(amount)} · {rate}% · {term}</Text>
           </View>
           <View style={{ alignItems: "flex-end" }}>
             <Text style={styles.headerMeta}>Generated {date}</Text>
@@ -65,7 +66,7 @@ export default function LendingPDF({ currency, mode, amount, rate, years, monthl
           <View style={styles.kpiCard}>
             <Text style={styles.kpiLabel}>Monthly Payment</Text>
             <Text style={styles.kpiValue}>{currency}{fmtM(monthlyPayment)}</Text>
-            <Text style={styles.kpiSub}>{years}-year term</Text>
+            <Text style={styles.kpiSub}>{term}</Text>
           </View>
           <View style={styles.kpiCard}>
             <Text style={styles.kpiLabel}>Total Repayment</Text>
