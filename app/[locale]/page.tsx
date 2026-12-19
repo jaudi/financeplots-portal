@@ -171,6 +171,25 @@ export default async function Home() {
               </span>
             </div>
           </Link>
+          {/* A smaller second card for an update to an existing tool (2026-12-19). */}
+          <Link
+            href={{ pathname: "/tools/lending", query: { tab: "loans" } }}
+            className="group mt-4 flex flex-col md:flex-row md:items-center gap-4 md:gap-8 bg-[#0d1426] border border-blue-700/40 hover:border-blue-500/70 rounded-2xl p-5 md:p-6 transition"
+          >
+            <div className="flex-1">
+              <div className="flex items-center gap-3 mb-2 flex-wrap">
+                <span className="text-[10px] font-bold uppercase tracking-wider border border-blue-500/40 bg-blue-500/15 text-blue-300 px-2 py-0.5 rounded-full">
+                  {t("newLoans.badge")}
+                </span>
+                <span className="text-gray-500 text-xs">{t("newLoans.date")}</span>
+              </div>
+              <h3 className="text-lg md:text-xl font-bold mb-1 group-hover:text-blue-300 transition">{t("newLoans.title")}</h3>
+              <p className="text-gray-400 text-sm leading-relaxed">{t("newLoans.desc")}</p>
+            </div>
+            <span className="shrink-0 self-start md:self-center bg-blue-600 group-hover:bg-blue-500 text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition">
+              {t("newLoans.cta")} →
+            </span>
+          </Link>
         </div>
       </section>
 

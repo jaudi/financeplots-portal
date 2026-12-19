@@ -125,7 +125,14 @@
       "Excel pack"
     ],
     "newPrivacy": "Read in your browser: nothing is uploaded or stored. No sign-up.",
-    "newCta": "Try it with your trial balance"
+    "newCta": "Try it with your trial balance",
+    "newLoans": {
+      "badge": "Updated",
+      "date": "December 2026",
+      "title": "Your real mortgage, and all your loans together",
+      "desc": "Enter your mortgage as it is today: what you still owe, your exact rate and the time left in years and months. Then add your car loan or personal loan, each at its real rate, to see the monthly total, the interest still to pay, when you're debt-free, and what paying a bit extra would change.",
+      "cta": "Add your loans"
+    }
   },
   "blog": {
     "title": "Blog",

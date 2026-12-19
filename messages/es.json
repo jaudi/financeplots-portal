@@ -125,7 +125,14 @@
       "Informe en Excel"
     ],
     "newPrivacy": "Se lee en tu navegador: no se sube ni se guarda nada. Sin registro.",
-    "newCta": "Pruébalo con tu balance"
+    "newCta": "Pruébalo con tu balance",
+    "newLoans": {
+      "badge": "Actualizado",
+      "date": "Diciembre de 2026",
+      "title": "Tu hipoteca real, y todos tus préstamos juntos",
+      "desc": "Mete tu hipoteca tal como está hoy: el capital pendiente, tu tipo exacto y el plazo restante en años y meses. Después añade el préstamo del coche o uno personal, cada uno a su tipo real, y verás la cuota total, los intereses por pagar, cuándo terminas y qué cambia si pagas algo más cada mes.",
+      "cta": "Añade tus préstamos"
+    }
   },
   "blog": {
     "title": "Blog",
