@@ -147,6 +147,14 @@
     },
     "articles": [
       {
+        "slug": "financeplots-2026-year-in-review",
+        "title": "FinancePlots en 2026: 24 herramientas, 32 artículos y un gracias",
+        "date": "Diciembre 2026",
+        "description": "Todo lo que se ha construido y escrito en FinancePlots en 2026: 24 herramientas financieras gratuitas, 32 artículos, 15 ediciones de The Observer y un conector para Claude, con cifras de visitas honestas, bots incluidos.",
+        "tag": "Resumen del año",
+        "published": "2026-12-24"
+      },
+      {
         "slug": "how-to-read-company-ratios",
         "title": "Cómo leer los ratios de una empresa: Apple, cifra a cifra",
         "date": "Diciembre 2026",
