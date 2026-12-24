@@ -147,6 +147,14 @@
     },
     "articles": [
       {
+        "slug": "financeplots-2026-year-in-review",
+        "title": "FinancePlots in 2026: 24 Tools, 32 Posts and a Thank You",
+        "date": "December 2026",
+        "description": "Everything built and written on FinancePlots in 2026: 24 free finance tools, 32 blog posts, 15 editions of The Observer and a Claude connector, with honest visitor numbers, bots included.",
+        "tag": "Year in review",
+        "published": "2026-12-24"
+      },
+      {
         "slug": "how-to-read-company-ratios",
         "title": "How to Read a Company's Ratios: Apple, One Number at a Time",
         "date": "December 2026",

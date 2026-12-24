@@ -22,6 +22,7 @@ const BLOG_SLUGS = [
   "ecb-rate-hike-mistake",
   "famous-investor-playbooks",
   "finance-dashboard-problem",
+  "financeplots-2026-year-in-review",
   "financeplots-mcp-claude",
   "financial-forecasting",
   "how-to-read-company-ratios",
